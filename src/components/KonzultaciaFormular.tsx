@@ -215,7 +215,7 @@ export default function KonzultaciaFormular() {
 
           <label className="mc-label" style={{ display: 'flex', gap: 10, alignItems: 'flex-start', marginTop: 12 }}>
             <input type="checkbox" checked={newsletter} onChange={(e) => setNewsletter(e.target.checked)} />
-            <span><strong>Pošlite mi aj newsletter Tajomstvo efektívnych ambulancií</strong> (nepovinné). {SUHLAS_NEWSLETTER}</span>
+            <span><strong>Pošlite mi aj newsletter Efektívna ambulancia</strong> (nepovinné). {SUHLAS_NEWSLETTER}</span>
           </label>
 
           {chybaSprava && <div className="mc-error-msg" style={{ display: 'block' }}>{chybaSprava}</div>}

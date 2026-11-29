@@ -3,7 +3,7 @@ import { zapisDoCrm, SUHLAS_NEWSLETTER } from "@/lib/crm";
 import { UtmSchema } from "@/lib/utm";
 
 /**
- * Newsletter „Tajomstvo efektívnych ambulancií“ (jednotný názov od 24. 11. 2026).
+ * Newsletter „Efektívna ambulancia“ (jednotný názov od 29. 11. 2026, predtým „Tajomstvo efektívnych ambulancií“).
  *
  * E-mail sa zapisuje do CRM Ordevia spolu so súhlasom. Do SmartEmailingu
  * (zoznam 83 „Mediconect Newsletter z webu“) ho pošle nočná synchronizácia
@@ -24,6 +24,7 @@ export async function POST(request: Request) {
         const { ok } = await zapisDoCrm({
             typ: "NEWSLETTER",
             email,
+            meno: typeof telo?.meno === "string" ? telo.meno : null,
             stranka: request.headers.get("referer"),
             marketing_suhlas: true,
             marketing_suhlas_text: SUHLAS_NEWSLETTER,
@@ -37,7 +38,7 @@ export async function POST(request: Request) {
             );
         }
 
-        return NextResponse.json({ success: true, message: "Ďakujeme, ste prihlásený na odber." });
+        return NextResponse.json({ success: true, message: "Ďakujeme, prihlásenie sme prijali." });
     } catch (error) {
         console.error("Newsletter API Error:", error instanceof Error ? error.message : error);
         return NextResponse.json(

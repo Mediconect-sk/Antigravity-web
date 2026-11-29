@@ -1,3 +1,15 @@
+## 2026-11-29 – Stránka /newsletter: prihlásenie na newsletter Efektívna ambulancia (Ordevia #5231)
+
+**Čo sa zmenilo**: Nová stránka `/newsletter` (`src/app/(marketing)/newsletter/`) s formulárom `NewsletterPrihlasenie` (meno nepovinné, e-mail, súhlas). Formulár volá existujúce `/api/newsletter`, ktoré po novom prijíma aj meno a zapíše ho do CRM (`web_mediconect_formular`). Po odoslaní stránka žiada potvrdiť odber v e-maile. Záznam v `ROUTES` (`src/lib/seo.ts`) pridáva stránku do sitemap, llms.txt a drobčekov.
+
+**Prečo**: Viktor 29. 11. 2026 („postav“) – e-mailový newsletter Efektívna ambulancia potrebuje verejnú adresu na prihlásenie s potvrdením e-mailu (double opt-in). Na túto adresu odkazuje e-mail newslettra (`newsletter_prihlasenie_url` v CRM).
+
+**Čo treba doplniť ručne**: Nič. Potvrdzovací e-mail posiela CRM Ordevia; web sa nasadzuje až keď CRM prihlásenia z webu spracúva.
+
+**Zjednotený názov**: Viktor 29. 11. 2026 („zjednoť“) – newsletter sa na celom webe volá „Efektívna ambulancia“ (rovnako ako e-mail a LinkedIn). Zmenené: nadpis sekcie na domovskej stránke (`HomeContent.tsx`), zaškrtávacie políčko vo formulári konzultácie (`KonzultaciaFormular.tsx`) a previerky webu (`PrevierkaWebu.tsx`), komentár v `/api/newsletter`.
+
+**Pozor na**: Merge do `main` až po zlúčení Ordevia #5371 – dovtedy CRM potvrdzovací e-mail neposiela a stránka by ho sľubovala zbytočne.
+
 ## 2026-11-29 – Meta Pixel po súhlase s marketingovými cookies
 
 **Čo sa zmenilo**: Pribudol komponent `MetaPixel` (zapojený v `Analytics.tsx`). Načíta Meta Pixel až vtedy, keď je v `localStorage` `cookie_consent` uložený súhlas `marketing: true`, a reaguje aj na neskoršiu zmenu súhlasu (udelenie aj odvolanie). Posiela `PageView` a udalosť `Lead` pri odoslaní formulára (`dopyt_odoslany`, `kontakt_odoslany`, `konzultacia_odoslana`, `previerka_odoslana` v `trackEvent` v `src/lib/track.ts`), bez akýchkoľvek údajov z formulára. Do cookie zásad (`zasady-cookies`) pribudla veta o Meta Pixeli.

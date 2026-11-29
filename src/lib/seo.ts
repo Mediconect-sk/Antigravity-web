@@ -510,6 +510,15 @@ export const ROUTES: Record<string, RouteMeta> = {
         priority: 0.8,
         changeFrequency: "yearly",
     },
+    "/newsletter": {
+        label: "Newsletter",
+        title: "Newsletter Efektívna ambulancia",
+        description:
+            "Praktické postupy pre lekárov, ktorí vedú ambulanciu aj ako firmu. Jedna téma v každom čísle, priamo do e-mailu. Odhlásenie jedným kliknutím.",
+        parent: "/",
+        priority: 0.5,
+        changeFrequency: "yearly",
+    },
     "/ordinacny-index": {
         label: "Ordinačný index",
         title: "Ordinačný index ambulancie – mapa ambulancie ako firmy",
