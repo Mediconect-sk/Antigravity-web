@@ -133,6 +133,7 @@ export default function CookiePolicyPage() {
                                         <li>• vyhodnocovanie efektivity kampaní</li>
                                     </ul>
                                 </div>
+                                <p className="text-white/70 text-sm mb-4">Ak udelíte súhlas s marketingovými cookies, načíta sa Meta Pixel (poskytovateľ Meta Platforms Ireland Ltd.). Odovzdáva len anonymnú informáciu, že ste navštívili stránku alebo odoslali formulár. Nepreberá meno, e-mail ani obsah formulára. Bez vášho súhlasu sa nenačíta a súhlas môžete kedykoľvek odvolať.</p>
                                 <p className="text-white/40 text-[11px]">Právny základ: čl. 6 ods. 1 písm. a) GDPR – súhlas</p>
                             </div>
                         </div>
