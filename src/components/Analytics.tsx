@@ -6,6 +6,7 @@ import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { trackEvent } from "../lib/track";
 import Clarity from "./Clarity";
+import MetaPixel from "./MetaPixel";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
@@ -51,6 +52,7 @@ export default function SiteAnalytics() {
             <SpeedInsights />
             <GoogleAnalytics />
             <Clarity />
+            <MetaPixel />
         </>
     );
 }
