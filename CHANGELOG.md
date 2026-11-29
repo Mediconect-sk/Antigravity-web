@@ -1,3 +1,15 @@
+## 2026-11-29 – Meta Pixel po súhlase s marketingovými cookies
+
+**Čo sa zmenilo**: Pribudol komponent `MetaPixel` (zapojený v `Analytics.tsx`). Načíta Meta Pixel až vtedy, keď je v `localStorage` `cookie_consent` uložený súhlas `marketing: true`, a reaguje aj na neskoršiu zmenu súhlasu (udelenie aj odvolanie). Posiela `PageView` a udalosť `Lead` pri odoslaní formulára (`dopyt_odoslany`, `kontakt_odoslany`, `konzultacia_odoslana`, `previerka_odoslana` v `trackEvent` v `src/lib/track.ts`), bez akýchkoľvek údajov z formulára. Do cookie zásad (`zasady-cookies`) pribudla veta o Meta Pixeli.
+
+**Prečo**: Viktor 29. 11. 2026 – príprava kampane na previerku webu na Facebooku a Instagrame. Meta potrebuje vedieť, ktoré kliknutia skončili odoslaným formulárom; bez súhlasu návštevníka sa nesmie nič načítať (GDPR, čl. 6 ods. 1 písm. a), a nesmú ísť zdravotné údaje.
+
+**Dotknuté súbory**: `src/components/MetaPixel.tsx` (nový), `src/components/Analytics.tsx`, `src/lib/track.ts`, `src/app/(marketing)/zasady-cookies/Content.tsx`, `.env.example`.
+
+**Čo treba doplniť ručne**: nastaviť vo Verceli (projekt antigravity-web) premennú `NEXT_PUBLIC_META_PIXEL_ID` s ID datasetu `mediconect_web_dataset` z Meta Events Managera a spraviť nové nasadenie. Bez nej sa Pixel nenačíta vôbec.
+
+**Pozor na**: Conversions API sa zámerne nepoužíva (len prehliadačový Pixel). Do `trackEvent` pre Meta nikdy neposielať parametre ani e-mail. Pred zapnutím premennej overiť v Meta Pixel Helperi, že pred súhlasom sa nič nenačíta.
+
 ## 2026-11-28 – Článok „Web ambulancie v roku 2027": rok 2027 a časť pre špecialistov aj všeobecných lekárov
 
 **Čo sa zmenilo**: Do článku `content/blog/web-ambulancie-2026.mdx` pribudla časť 2 „Každý lekár potrebuje web z iného dôvodu" (súkromný špecialista – noví pacienti, zmluvný špecialista – objednávanie, všeobecný lekár – menej telefonátov) s grafikou `kazdy-lekar-iny-dovod.webp` a otázka v FAQ o všeobecnom lekárovi s plným počtom kapitovaných pacientov. Ďalšie časti sa prečíslovali na 3–7. Článok sa premenoval na „Web ambulancie v roku 2027" (súbor `content/blog/web-ambulancie-2027.mdx`, adresa `/blog/web-ambulancie-2027`); stará adresa `/blog/web-ambulancie-2026` trvalo presmeruje na novú (`next.config`). Obrázky zostali v priečinku `web-ambulancie-2026`, obrázok pre zdieľanie (`cover-og.jpg`) má v nadpise rok 2027.

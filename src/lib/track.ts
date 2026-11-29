@@ -17,6 +17,13 @@ export type ConversionEvent =
     | "klik_mymedical" // prechod na mymedical.sk
     | "klik_socialna_siet"; // prechod na profil firmy (Facebook, Instagram, Google)
 
+const LEAD_EVENTS: ReadonlySet<ConversionEvent> = new Set([
+    "dopyt_odoslany",
+    "kontakt_odoslany",
+    "konzultacia_odoslana",
+    "previerka_odoslana",
+]);
+
 type EventProps = Record<string, string | number | boolean | null>;
 
 /**
@@ -37,5 +44,14 @@ export function trackEvent(name: ConversionEvent, props: EventProps = {}): void 
         window.gtag?.("event", name, props);
     } catch {
         /* GA4 nemusí byť načítané */
+    }
+    // Meta Pixel (načítaný iba po súhlase s marketingom): odoslanie formulára
+    // = Lead. Bez vlastností, aby sa do Mety nedostal žiadny osobný údaj.
+    if (LEAD_EVENTS.has(name)) {
+        try {
+            window.fbq?.("track", "Lead");
+        } catch {
+            /* Pixel nemusí byť načítaný */
+        }
     }
 }
