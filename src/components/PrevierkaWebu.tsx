@@ -179,7 +179,7 @@ export function PrevierkaFormular({ idPrefix = '', miesto = 'sluzby' }: { idPref
                 <label className="flex items-start gap-3 text-xs font-stolzl text-white/55 leading-relaxed">
                     <input type="checkbox" name="newsletter" className="mt-0.5 accent-[#4CADB6] w-4 h-4 shrink-0" />
                     <span>
-                        <strong className="font-medium text-white/85">Pošlite mi aj newsletter Tajomstvo efektívnych ambulancií</strong>{' '}
+                        <strong className="font-medium text-white/85">Pošlite mi aj newsletter Efektívna ambulancia</strong>{' '}
                         (overené postupy a dáta pre vašu prax, bez spamu). {SUHLAS_NEWSLETTER}
                     </span>
                 </label>

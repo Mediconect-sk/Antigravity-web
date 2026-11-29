@@ -1,3 +1,15 @@
+## 2026-11-29 – Stránka /newsletter: prihlásenie na newsletter Efektívna ambulancia (Ordevia #5231)
+
+**Čo sa zmenilo**: Nová stránka `/newsletter` (`src/app/(marketing)/newsletter/`) s formulárom `NewsletterPrihlasenie` (meno nepovinné, e-mail, súhlas). Formulár volá existujúce `/api/newsletter`, ktoré po novom prijíma aj meno a zapíše ho do CRM (`web_mediconect_formular`). Po odoslaní stránka žiada potvrdiť odber v e-maile. Záznam v `ROUTES` (`src/lib/seo.ts`) pridáva stránku do sitemap, llms.txt a drobčekov.
+
+**Prečo**: Viktor 29. 11. 2026 („postav“) – e-mailový newsletter Efektívna ambulancia potrebuje verejnú adresu na prihlásenie s potvrdením e-mailu (double opt-in). Na túto adresu odkazuje e-mail newslettra (`newsletter_prihlasenie_url` v CRM).
+
+**Čo treba doplniť ručne**: Nič. Potvrdzovací e-mail posiela CRM Ordevia; web sa nasadzuje až keď CRM prihlásenia z webu spracúva.
+
+**Zjednotený názov**: Viktor 29. 11. 2026 („zjednoť“) – newsletter sa na celom webe volá „Efektívna ambulancia“ (rovnako ako e-mail a LinkedIn). Zmenené: nadpis sekcie na domovskej stránke (`HomeContent.tsx`), zaškrtávacie políčko vo formulári konzultácie (`KonzultaciaFormular.tsx`) a previerky webu (`PrevierkaWebu.tsx`), komentár v `/api/newsletter`.
+
+**Pozor na**: Merge do `main` až po zlúčení Ordevia #5371 – dovtedy CRM potvrdzovací e-mail neposiela a stránka by ho sľubovala zbytočne.
+
 ## 2026-11-28 – Článok „Web ambulancie v roku 2027": rok 2027 a časť pre špecialistov aj všeobecných lekárov
 
 **Čo sa zmenilo**: Do článku `content/blog/web-ambulancie-2026.mdx` pribudla časť 2 „Každý lekár potrebuje web z iného dôvodu" (súkromný špecialista – noví pacienti, zmluvný špecialista – objednávanie, všeobecný lekár – menej telefonátov) s grafikou `kazdy-lekar-iny-dovod.webp` a otázka v FAQ o všeobecnom lekárovi s plným počtom kapitovaných pacientov. Ďalšie časti sa prečíslovali na 3–7. Článok sa premenoval na „Web ambulancie v roku 2027" (súbor `content/blog/web-ambulancie-2027.mdx`, adresa `/blog/web-ambulancie-2027`); stará adresa `/blog/web-ambulancie-2026` trvalo presmeruje na novú (`next.config`). Obrázky zostali v priečinku `web-ambulancie-2026`, obrázok pre zdieľanie (`cover-og.jpg`) má v nadpise rok 2027.
