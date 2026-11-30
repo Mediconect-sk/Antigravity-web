@@ -1,3 +1,15 @@
+## 2026-11-30 – Newsletter na úvode: nový podtext a počet sledujúcich na LinkedIne
+
+**Čo sa zmenilo**: Podtext boxu „Newsletter Efektívna ambulancia" na úvode znie: „To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku." Pod ním je odkaz na LinkedIn profil Víťazoslava Struhára s textom „sleduje na LinkedIne viac ako 1 100 ľudí".
+
+**Prečo**: Zadanie Viktora z 30. 11. 2026. Počet je z osobného profilu (1 129 sledujúcich k 30. 11. 2026, zmerané v LinkedIne), zaokrúhlený nadol, aby platil aj neskôr. Firemná stránka Mediconect má zatiaľ 1 sledujúceho, preto sa jej počet nezobrazuje.
+
+**Dotknuté súbory**: `src/app/(marketing)/HomeContent.tsx`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: číslo sa neaktualizuje samo (LinkedIn neposkytuje verejné rozhranie na počet sledujúcich); pri výraznom náraste ho treba ručne zvýšiť.
+
+**Pozor na**: v texte je nezlomiteľná medzera v „1 100 ľudí", aby sa číslo na mobile nerozdelilo.
+
 ## 2026-11-29 – Stránka /newsletter: prihlásenie na newsletter Efektívna ambulancia (Ordevia #5231)
 
 **Čo sa zmenilo**: Nová stránka `/newsletter` (`src/app/(marketing)/newsletter/`) s formulárom `NewsletterPrihlasenie` (meno nepovinné, e-mail, súhlas). Formulár volá existujúce `/api/newsletter`, ktoré po novom prijíma aj meno a zapíše ho do CRM (`web_mediconect_formular`). Po odoslaní stránka žiada potvrdiť odber v e-maile. Záznam v `ROUTES` (`src/lib/seo.ts`) pridáva stránku do sitemap, llms.txt a drobčekov.
