@@ -34,7 +34,7 @@ const segments = [
     { title: 'Kliniky a polikliniky', desc: 'Pre väčšie zariadenia s viacerými oddeleniami, ktoré potrebujú koordinovaný postup naprieč špecializáciami.', icon: <Building2 size={24} />, image: '/images/segmenty/kliniky-a-polikliniky.webp', href: '/pre-koho/pre-kliniky-a-polikliniky' },
     { title: 'Diagnostické centrá a laboratóriá', desc: 'Pre špecializované pracoviská, kde je kľúčová komunikácia odbornosti a presnosti.', icon: <FlaskConical size={24} />, image: '/images/segmenty/diagnosticke-centra.webp', href: '/pre-koho/pre-diagnosticke-centra-a-laboratoria' },
     { title: 'Kúpele a rehabilitácia', desc: 'Pre kúpele a rehabilitačné prevádzky, ktoré chcú osloviť pacientov a odporúčajúcich lekárov.', icon: <Sparkles size={24} />, image: '/images/segmenty/kupele-a-wellness.webp', href: '/pre-koho/pre-kupele-a-rehabilitacia' },
-    { title: 'Doplnkové služby v oblasti zdravia', desc: 'Zdravotnícke pomôcky, longevity (starostlivosť o dlhý a zdravý život) a kozmetické salóny – služby, ktoré dopĺňajú zdravotnú starostlivosť a chcú dôveru a stálych klientov.', icon: <HeartHandshake size={24} />, image: '/images/segmenty/doplnkove-sluzby.webp', href: '/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia' },
+    { title: 'Doplnkové služby v oblasti zdravia', desc: 'Zdravotnícke pomôcky, longevity (starostlivosť o dlhý a zdravý život) a regenerácia – služby, ktoré dopĺňajú zdravotnú starostlivosť a chcú dôveru a stálych klientov.', icon: <HeartHandshake size={24} />, image: '/images/segmenty/doplnkove-sluzby.webp', href: '/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia' },
 ];
 
 export type CollaborationPost = { href: string; title: string; description: string; date: string; cover?: string };

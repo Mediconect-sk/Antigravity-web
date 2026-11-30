@@ -5,11 +5,12 @@ import PageHero from '@/components/PageHero';
 import SegmentBanner from '@/components/SegmentBanner';
 import { trail } from '@/lib/seo';
 import CTABanner from '@/components/CTABanner';
-import { Accessibility, Hourglass, Sparkles, Check, ShieldCheck } from 'lucide-react';
+import { Accessibility, Hourglass, Leaf, Check, ShieldCheck } from 'lucide-react';
 
 /**
  * Segment „Doplnkové služby v oblasti zdravia" – zdravotnícke pomôcky,
- * longevity a kozmetické salóny (pridané 13. 10. 2026).
+ * longevity a regenerácia (pridané 13. 10. 2026; kozmetické salóny nahradila
+ * regenerácia 30. 11. 2026 na pokyn Viktora).
  * Pozor na tvrdenia: pri pomôckach a longevity žiadne sľuby liečebného
  * účinku, len to, čo je overené a v súlade s pravidlami reklamy.
  */
@@ -26,9 +27,9 @@ const segments = [
         icon: <Hourglass size={22} />,
     },
     {
-        title: 'Kozmetické salóny',
-        desc: 'Salóny a štúdiá starostlivosti o pleť a telo. Dôveryhodná značka, recenzie a pravidelní klienti namiesto jednorazových zliav.',
-        icon: <Sparkles size={22} />,
+        title: 'Regenerácia',
+        desc: 'Regeneračné centrá a štúdiá starostlivosti o telo. Dôveryhodná značka, recenzie a pravidelní klienti namiesto jednorazových zliav.',
+        icon: <Leaf size={22} />,
     },
 ];
 
@@ -38,7 +39,7 @@ export default function ForHealthServicesPage() {
             <PageHero
                 breadcrumbs={trail('/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia')}
                 title="Doplnkové služby v oblasti zdravia"
-                subtitle="Zdravotnícke pomôcky, longevity a kozmetické salóny. Pomáhame službám, ktoré dopĺňajú zdravotnú starostlivosť, získať dôveru a stálych klientov."
+                subtitle="Zdravotnícke pomôcky, longevity a regenerácia. Pomáhame službám, ktoré dopĺňajú zdravotnú starostlivosť, získať dôveru a stálych klientov."
                 badge="Zdravie a starostlivosť"
             />
 
@@ -92,7 +93,7 @@ export default function ForHealthServicesPage() {
                                 <ShieldCheck size={64} className="text-teal mb-6" />
                                 <h3 className="text-2xl font-bold mb-4 font-kanit">Bez prázdnych sľubov</h3>
                                 <p className="text-white/60 font-stolzl leading-relaxed">
-                                    Pri zdravotníckych pomôckach, longevity aj kozmetike platia pravidlá reklamy a ochrany spotrebiteľa. Neprisľubujeme účinky, ktoré sa nedajú doložiť – stavíme na odbornosti, transparentnosti a spokojných klientoch.
+                                    Pri zdravotníckych pomôckach, longevity aj regenerácii platia pravidlá reklamy a ochrany spotrebiteľa. Neprisľubujeme účinky, ktoré sa nedajú doložiť – stavíme na odbornosti, transparentnosti a spokojných klientoch.
                                 </p>
                             </div>
                         </div>

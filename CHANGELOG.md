@@ -1,3 +1,17 @@
+## 2026-11-30 – SEO: Doplnkové služby – regenerácia namiesto kozmetických salónov
+
+**Čo sa zmenilo**: Stránka `/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia` má nový titulok „Marketing pre zdravotnícke pomôcky, longevity a regeneráciu" (59 znakov, predtým 65 a Google ho skracoval) a nový meta popis (134 znakov) s hlavným výrazom na začiatku. Karta „Kozmetické salóny" je nahradená kartou „Regenerácia" (regeneračné centrá a štúdiá starostlivosti o telo), salóny zmizli aj z úvodu stránky, z bloku „Bez prázdnych sľubov" a z karty segmentu na stránke O nás.
+
+**Prečo**: Search Console (posledných 28 dní do 29. 11. 2026): stránka mala 22 zobrazení s priemernou pozíciou 4,1 a 0 kliknutí. Pri 4. mieste sa čaká CTR okolo 7 %. Návrh pripravil pondelkový SEO autopilot. Viktor 30. 11. 2026 rozhodol, že kozmetické salóny na stránku nepatria („Salony urcite nie"), segment je zdravotnícke pomôcky, longevity a regenerácia, a že sa má zmeniť aj obsah stránky, nielen titulok, aby s ním sedel.
+
+**Dotknuté súbory**: `src/lib/seo.ts` (ROUTES), `src/app/(marketing)/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia/Content.tsx`, `src/app/(marketing)/o-nas/Content.tsx`, `CHANGELOG.md`.
+
+**Ako vyhodnotiť**: o 3–4 týždne po nasadení porovnať v Search Console (stránka, 28 dní) CTR a kliknutia s východiskom 22 zobrazení / 0 kliknutí / pozícia 4,1. Do vyhodnotenia stránku ďalej neupravovať.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: fotka segmentu (`doplnkove-sluzby.webp`, rehabilitácia s fyzioterapeutom) zostala; pri regenerácii netvrdiť zdravotné účinky.
+
 ## 2026-11-30 – Stránka Newsletter: rovnaký podtext ako na úvode
 
 **Čo sa zmenilo**: Podtext v hlavičke stránky `/newsletter` znie „To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku." (rovnako ako box newslettra na úvode a pod článkami). Popis stránky pre vyhľadávače: ten istý text + „Každé 2 týždne priamo do e-mailu, odhlásenie jedným kliknutím."
