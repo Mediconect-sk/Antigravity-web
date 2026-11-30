@@ -1,3 +1,15 @@
+## 2026-11-30 – Newsletter na úvode: počet odberateľov na LinkedIne
+
+**Čo sa zmenilo**: Namiesto počtu sledujúcich Viktorovho profilu je pod podtextom newslettra odkaz na newsletter Efektívna ambulancia na LinkedIne: „Na LinkedIne ho odoberá viac ako 170 ľudí · vychádza každé 2 týždne".
+
+**Prečo**: Viktor chcel ukázať počet odberateľov newslettra. Na LinkedIne ich je 174 (overené 30. 11. 2026, newsletter vychádza každé 2 týždne); číslo je zaokrúhlené nadol, aby platilo aj neskôr. Zoznam odberateľov z webu v SmartEmailingu má zatiaľ 1 kontakt, preto sa nepoužíva.
+
+**Dotknuté súbory**: `src/app/(marketing)/HomeContent.tsx`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: číslo sa neaktualizuje samo; pri náraste odberateľov ho treba ručne zvýšiť.
+
+**Pozor na**: odkaz vedie na stránku newslettra na LinkedIne, nie na profil.
+
 ## 2026-11-30 – Newsletter na úvode: nový podtext a počet sledujúcich na LinkedIne
 
 **Čo sa zmenilo**: Podtext boxu „Newsletter Efektívna ambulancia" na úvode znie: „To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku." Pod ním je odkaz na LinkedIn profil Víťazoslava Struhára s textom „sleduje na LinkedIne viac ako 1 100 ľudí".

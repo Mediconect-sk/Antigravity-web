@@ -551,15 +551,15 @@ export default function Home() {
                             <p className="text-white/60 text-sm md:text-base font-stolzl leading-relaxed">
                                 To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku.
                             </p>
-                            {/* Počet sledujúcich je z osobného profilu Viktora (1 129 k 30. 11. 2026); zaokrúhlené nadol, aby údaj platil aj neskôr. Firemná stránka má zatiaľ 1 sledujúceho. */}
+                            {/* Počet odberateľov newslettra Efektívna ambulancia na LinkedIne (174 k 30. 11. 2026, overené v LinkedIne); zaokrúhlené nadol, aby údaj platil aj neskôr. */}
                             <a
-                                href="https://www.linkedin.com/in/vitazoslav-struhar/"
+                                href="https://www.linkedin.com/newsletters/efekt%C3%ADvna-ambulancia-7531028963905884160/"
                                 target="_blank"
                                 rel="noopener"
                                 className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-white/15 px-3.5 py-2 text-sm font-stolzl text-white/70 hover:text-teal hover:border-teal/40 transition-colors"
                             >
                                 <Linkedin size={18} className="shrink-0 text-[#0A66C2]" />
-                                <span>Víťazoslava Struhára sleduje na LinkedIne <strong className="text-white font-semibold">viac ako 1&nbsp;100&nbsp;ľudí</strong></span>
+                                <span>Na LinkedIne ho odoberá <strong className="text-white font-semibold">viac ako 170&nbsp;ľudí</strong> · vychádza každé 2&nbsp;týždne</span>
                             </a>
                         </div>
 
