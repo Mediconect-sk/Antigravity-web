@@ -15,6 +15,7 @@ import PostCard from "@/components/blog/PostCard";
 import AuthorBox from "@/components/blog/AuthorBox";
 import TableOfContents from "@/components/blog/TableOfContents";
 import ShareLinks from "@/components/blog/ShareLinks";
+import NewsletterPrihlasenie from "@/components/NewsletterPrihlasenie";
 import { FaqBlock, MetricGrid, mdxComponents } from "@/components/blog/MdxComponents";
 import {
     BASE_URL,
@@ -214,6 +215,17 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
                             <div className="mt-12">
                                 <AuthorBox author={author} />
                             </div>
+
+                            {/* Prihlásenie na newsletter pod každým článkom (Viktor, 30. 11. 2026) */}
+                            <section className="mt-12" aria-labelledby="newsletter-clanok">
+                                <h2 id="newsletter-clanok" className="font-kanit text-2xl font-bold text-white mb-2">
+                                    Newsletter Efektívna ambulancia
+                                </h2>
+                                <p className="text-white/60 font-stolzl mb-6">
+                                    To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku.
+                                </p>
+                                <NewsletterPrihlasenie />
+                            </section>
                         </div>
 
                         <aside className="hidden lg:block">

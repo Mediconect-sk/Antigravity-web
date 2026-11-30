@@ -159,6 +159,7 @@ export default function SiteFooter() {
                                 { href: '/o-nas', label: 'O nás' },
                                 { href: '/vysledky', label: 'Výsledky' },
                                 { href: '/blog', label: 'Blog' },
+                                { href: '/newsletter', label: 'Newsletter' },
                                 { href: '/kontakt', label: 'Kontakt' },
                                 { href: '/ochrana-osobnych-udajov', label: 'Ochrana osobných údajov' },
                                 { href: '/zasady-cookies', label: 'Zásady cookies' },
