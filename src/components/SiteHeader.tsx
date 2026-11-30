@@ -89,6 +89,7 @@ const aboutGroup: NavGroup = {
     links: [
         { label: 'O nás', href: '/o-nas' },
         { label: 'Blog', href: '/blog' },
+        { label: 'Newsletter', href: '/newsletter' },
     ],
 };
 
@@ -318,7 +319,7 @@ export default function SiteHeader() {
                             open={openGroup === aboutGroup.label}
                             onOpen={() => setOpenGroup(aboutGroup.label)}
                             onClose={closeGroup}
-                            active={isActive('/o-nas') || isActive('/blog')}
+                            active={isActive('/o-nas') || isActive('/blog') || isActive('/newsletter')}
                         />
                         <NavSep />
 
