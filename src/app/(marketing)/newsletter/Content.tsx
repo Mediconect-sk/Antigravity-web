@@ -16,7 +16,7 @@ export default function NewsletterContent() {
             <PageHero
                 breadcrumbs={trail('/newsletter')}
                 title="Newsletter Efektívna ambulancia"
-                subtitle="Praktické postupy pre lekárov, ktorí vedú ambulanciu aj ako firmu. Priamo do e-mailu."
+                subtitle="To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku."
                 badge="Newsletter"
             />
             <section className="pt-10 pb-24 relative z-10">

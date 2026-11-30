@@ -12,6 +12,30 @@
 
 **Pozor na**: fotka segmentu (`doplnkove-sluzby.webp`, rehabilitácia s fyzioterapeutom) zostala; pri regenerácii netvrdiť zdravotné účinky.
 
+## 2026-11-30 – Stránka Newsletter: rovnaký podtext ako na úvode
+
+**Čo sa zmenilo**: Podtext v hlavičke stránky `/newsletter` znie „To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku." (rovnako ako box newslettra na úvode a pod článkami). Popis stránky pre vyhľadávače: ten istý text + „Každé 2 týždne priamo do e-mailu, odhlásenie jedným kliknutím."
+
+**Prečo**: Pri zmene podtextu 30. 11. 2026 sa zmenil len box na úvode; stránka newslettra mala starý text (Viktor, 30. 11. 2026).
+
+**Dotknuté súbory**: `src/app/(marketing)/newsletter/Content.tsx`, `src/lib/seo.ts`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: podtext newslettra je na troch miestach (úvod `HomeContent.tsx`, stránka `/newsletter`, články `blog/[slug]/page.tsx`); pri zmene upraviť všetky.
+
+## 2026-11-30 – Newsletter v menu, v päte a pod každým článkom blogu
+
+**Čo sa zmenilo**: Stránka `/newsletter` je v menu (O nás → Newsletter, na počítači aj v mobilnom menu) a v päte webu (stĺpec s odkazmi O nás, Výsledky, Blog). Pod každým článkom blogu (za boxom autora) je sekcia „Newsletter Efektívna ambulancia" s podtextom a formulárom na prihlásenie (`NewsletterPrihlasenie`, rovnaký ako na stránke `/newsletter`).
+
+**Prečo**: Na stránku newslettra neviedol žiadny odkaz a čitatelia článkov sa nemali kde prihlásiť (Viktor, 30. 11. 2026, propagácia newslettra).
+
+**Dotknuté súbory**: `src/components/SiteHeader.tsx`, `src/components/SiteFooter.tsx`, `src/app/(marketing)/blog/[slug]/page.tsx`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: prihlásenie ide cez `/api/newsletter` do CRM Ordevia, potvrdzovací e-mail posiela CRM.
+
 ## 2026-11-30 – Newsletter na úvode: počet odberateľov na LinkedIne
 
 **Čo sa zmenilo**: Namiesto počtu sledujúcich Viktorovho profilu je pod podtextom newslettra odkaz na newsletter Efektívna ambulancia na LinkedIne: „Na LinkedIne ho odoberá viac ako 170 ľudí · vychádza každé 2 týždne".

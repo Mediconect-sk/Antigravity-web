@@ -514,7 +514,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Newsletter",
         title: "Newsletter Efektívna ambulancia",
         description:
-            "Praktické postupy pre lekárov, ktorí vedú ambulanciu aj ako firmu. Jedna téma v každom čísle, priamo do e-mailu. Odhlásenie jedným kliknutím.",
+            "To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku. Každé 2 týždne priamo do e-mailu, odhlásenie jedným kliknutím.",
         parent: "/",
         priority: 0.5,
         changeFrequency: "yearly",
