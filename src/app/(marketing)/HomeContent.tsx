@@ -13,6 +13,7 @@ import {
     Mail,
     Phone,
     Check,
+    Linkedin,
 } from "lucide-react";
 import dynamic from "next/dynamic";
 import MagicalButton from "../../components/MagicalButton";
@@ -548,8 +549,18 @@ export default function Home() {
                                 Newsletter Efektívna ambulancia.
                             </h3>
                             <p className="text-white/60 text-sm md:text-base font-stolzl leading-relaxed">
-                                Udržte si náskok. Prinášame overené marketingové postupy a dáta, z ktorých urobíte informované rozhodnutia pre vašu prax. Priamo na váš e-mail, bez zbytočného spamu.
+                                To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku.
                             </p>
+                            {/* Počet sledujúcich je z osobného profilu Viktora (1 129 k 30. 11. 2026); zaokrúhlené nadol, aby údaj platil aj neskôr. Firemná stránka má zatiaľ 1 sledujúceho. */}
+                            <a
+                                href="https://www.linkedin.com/in/vitazoslav-struhar/"
+                                target="_blank"
+                                rel="noopener"
+                                className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-white/15 px-3.5 py-2 text-sm font-stolzl text-white/70 hover:text-teal hover:border-teal/40 transition-colors"
+                            >
+                                <Linkedin size={18} className="shrink-0 text-[#0A66C2]" />
+                                <span>Víťazoslava Struhára sleduje na LinkedIne <strong className="text-white font-semibold">viac ako 1&nbsp;100&nbsp;ľudí</strong></span>
+                            </a>
                         </div>
 
                         {/* Input Form */}
