@@ -292,9 +292,9 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia": {
         label: "Pre doplnkové služby v oblasti zdravia",
-        title: "Marketing pre zdravotnícke pomôcky, longevity a kozmetické salóny",
+        title: "Marketing pre zdravotnícke pomôcky, longevity a regeneráciu",
         description:
-            "Pomáhame službám, ktoré dopĺňajú zdravotnú starostlivosť – zdravotníckym pomôckam, longevity centrám a kozmetickým salónom – získať dôveru a stálych klientov.",
+            "Marketing pre zdravotnícke pomôcky, longevity a regeneračné centrá: dôvera, web a práca s klientmi, aby sa k vám vracali aj bez zliav.",
         parent: "/pre-koho",
         priority: 0.7,
         changeFrequency: "monthly",
