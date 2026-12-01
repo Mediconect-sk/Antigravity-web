@@ -23,11 +23,11 @@ Pravopis: „Conect“ (jedno n). Hlavička stránky produktu má nadpis „Orde
 
 | Miesto | Súbor | Čo tam je |
 |---|---|---|
-| Stránka produktu | `src/app/(marketing)/sluzby/webova-aplikacia-ordevia/` | celý príbeh produktu, FAQ, `WebApplication` + `FAQPage` schema. Kotva `#ukazka`: box CRM „Vyskúšajte si Ordeviu na vlastnej koži" (tlačidlo „Vyžiadať prístup" na formulár, QR kód na koreň `demo.ordevia.sk`) a box „Pozrite sa na Ordeviu očami pacienta" (tlačidlo aj QR kód na `connect-demo.ordevia.sk`). Obrázky CRM: v úvode Prehľad dňa, sekcia „Tri obrazovky…" (kotva `#pre-tim`) s každou obrazovkou zvlášť a popisom, sekcia „Celá klinika vo vašom mobile." (kotva `#v-mobile`) s troma telefónmi spolu |
+| Stránka produktu | `src/app/(marketing)/sluzby/webova-aplikacia-ordevia/` | celý príbeh produktu, FAQ, `WebApplication` + `FAQPage` schema. Hneď pod kartami CRM a Conect je sekcia **„Ukážka naživo"** (`src/components/UkazkaNazivo.tsx`, kotva `#ukazka`, od 1. 12. 2026, vzor mygrep.sk): nadpis „Pozrite sa do Ordevie ešte dnes.", tri body a dve karty – **Ordevia CRM** (štítok Zadarmo, 4 kroky, tlačidlo „Získať prístup do ukážky" na `demoUrl`, QR kód) a **Ordevia Conect** (štítok Bez prihlásenia, 3 kroky, tlačidlo „Otvoriť ukážku Conect" na `connectDemoUrl`, QR kód). Nahrádza dva staršie boxy ukážky (ich tlačidlá, QR kódy aj texty sú prevzaté do kariet). Obrázky CRM: v úvode Prehľad dňa, sekcia „Tri obrazovky…" (kotva `#pre-tim`) s každou obrazovkou zvlášť a popisom, sekcia „Celá klinika vo vašom mobile." (kotva `#v-mobile`) s troma telefónmi spolu |
 | Homepage | – | od 13. 10. 2026 bez sekcie o Ordevii (rozhodnutie Viktora: Ordevia patrí na vlastnú stránku). Komponent `src/components/OrdeviaShowcase.tsx` zostal v repozitári, ale nikde sa nepoužíva. |
 | Menu | `src/components/SiteHeader.tsx` | **tlačidlo „ordevia" v hornej lište – vidno ho vždy** (desktop aj mobil vedľa hamburgera); „Ordevia Conect" aj v menu Služby + prihlásenie pre pacientov |
 | Footer | `src/components/SiteFooter.tsx` | karta s prihlásením pre pacientov |
-| CRM a automatizácie | `src/app/(marketing)/sluzby/crm-a-automatizacie/Content.tsx` | pod schémou „Automatizácia, ktorá pracuje za vás": tlačidlo „Vyžiadať prístup do ukážky CRM Ordevia" (`demoUrl`), odkaz „Viac o Ordevii", poznámka „Ukážka beží na fiktívnej klinike." (od 31. 10. 2026) |
+| CRM a automatizácie | `src/app/(marketing)/sluzby/crm-a-automatizacie/Content.tsx` | pod schémou „Automatizácia, ktorá pracuje za vás": tlačidlo „Vyžiadať prístup do ukážky CRM Ordevia" (`demoUrl`), odkaz „Viac o Ordevii", poznámka „Ukážka beží na fiktívnej klinike." (od 31. 10. 2026); pod schémou od 1. 12. 2026 aj sekcia „Ukážka naživo" (kotva `#ukazka-crm`, bez QR kódov) |
 | Prehľad služieb | `src/app/(marketing)/sluzby/Content.tsx` | karta „Ordevia Conect" |
 | `llms.txt` | `src/app/llms.txt/route.ts` | sekcia Ordevia Conect pre AI vyhľadávače |
 | Zásady OU | `src/app/(marketing)/ochrana-osobnych-udajov/Content.tsx` | bod 3.5 – ukážka (demo) Ordevie |
@@ -131,6 +131,9 @@ Zdroj: klientska brožúra Ordevia Conect (september 2026). Slogan v kóde
 aplikácie nie je, princíp áno (`ordevia-app/src/app/objednavka/hotovo/page.tsx`).
 
 ## 4. Čo web smie tvrdiť (overené v kóde)
+
+**Ukážka naživo (overené 1. 12. 2026 na nasadení):** formulár na `demo.ordevia.sk/login/vyziadat-pristup` (vetva `demo-staging`) pýta meno, firmu (nepovinné), e-mail, telefón a súhlas; po odoslaní pustí návštevníka hneď do CRM s fiktívnou klinikou (účet „Hosť N", „Klinika Demo"). Ordevia zároveň založí v CRM Mediconectu kontakt so zdrojom „Demo ordevia.sk" a úlohu „Zavolať do 24 h" (`ordevia-app/src/app/api/leady/demo/route.ts`) – preto smie web písať „Ozveme sa vám". Lehotu „do 24 hodín" web zámerne nesľubuje.
+
 
 | Tvrdenie | Stav | Dôkaz v repozitári Ordevia |
 |---|---|---|

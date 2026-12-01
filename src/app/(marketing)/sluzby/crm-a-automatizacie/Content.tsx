@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import UkazkaNazivo from '@/components/UkazkaNazivo';
 import Link from 'next/link';
 import { trail, ORDEVIA } from '@/lib/seo';
 import CTABanner from '@/components/CTABanner';
@@ -175,6 +176,9 @@ export default function CrmAndAutomationPage() {
                 </div>
                 <p className="text-center text-white/55 text-sm font-stolzl mt-4">Ukážka beží na fiktívnej klinike.</p>
             </FlowDiagram>
+
+            {/* Ukážka naživo – CRM aj Conect (vzor mygrep.sk, Viktor 1. 12. 2026) */}
+            <UkazkaNazivo id="ukazka-crm" />
 
             <section className="pb-16 relative z-10">
                 <div className="max-w-7xl mx-auto px-6 lg:px-8">
