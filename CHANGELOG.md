@@ -1,3 +1,17 @@
+## 2026-12-01 – Ukážka naživo: Ordevia CRM a Conect hneď na skúšku
+
+**Čo sa zmenilo**: Nová sekcia „Ukážka naživo" (`src/components/UkazkaNazivo.tsx`) podľa vzoru mygrep.sk: nadpis „Pozrite sa do Ordevie ešte dnes.", tri body (nezáväzne, vymyslená klinika, CRM aj aplikácia vedľa seba) a dve karty s krokmi – Ordevia CRM (Zadarmo, tlačidlo „Získať prístup do ukážky", QR) a Ordevia Conect (Bez prihlásenia, tlačidlo „Otvoriť ukážku Conect", QR). Na stránke Ordevie je hneď pod kartami produktov (kotva `#ukazka`) a nahrádza dva staršie boxy ukážky nižšie na stránke; na stránke CRM a automatizácie je pod schémou automatizácie (kotva `#ukazka-crm`).
+
+**Prečo**: Viktor 1. 12. 2026 chcel „hook" ako na mygrep.sk – návštevník si systém pozrie hneď, bez čakania na stretnutie, a potom sa mu ozveme.
+
+**Funkcie nahradeného prvku**: boxy „Vyskúšajte si Ordeviu na vlastnej koži" a „Pozrite sa na Ordeviu očami pacienta" – tlačidlo na formulár (`demoUrl`), tlačidlo na ukážku Conect (`connectDemoUrl`), oba QR kódy a texty sú prevzaté do kariet; box „Prihláste sa do svojej Ordevie" pre pacientov ostal na pôvodnom mieste. Nič nezmizlo.
+
+**Dotknuté súbory**: `src/components/UkazkaNazivo.tsx` (nový), `src/app/(marketing)/sluzby/webova-aplikacia-ordevia/Content.tsx`, `src/app/(marketing)/sluzby/crm-a-automatizacie/Content.tsx`, `ORDEVIA.md`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: krok „Ozveme sa vám" platí, lebo Ordevia pri každom vstupe do ukážky založí Mediconectu úlohu „Zavolať do 24 h" (ORDEVIA.md, časť 4). Ak by sa to v Ordevii zmenilo, treba upraviť aj text.
+
 ## 2026-11-30 – SEO: Doplnkové služby – regenerácia namiesto kozmetických salónov
 
 **Čo sa zmenilo**: Stránka `/pre-koho/pre-doplnkove-sluzby-v-oblasti-zdravia` má nový titulok „Marketing pre zdravotnícke pomôcky, longevity a regeneráciu" (59 znakov, predtým 65 a Google ho skracoval) a nový meta popis (134 znakov) s hlavným výrazom na začiatku. Karta „Kozmetické salóny" je nahradená kartou „Regenerácia" (regeneračné centrá a štúdiá starostlivosti o telo), salóny zmizli aj z úvodu stránky, z bloku „Bez prázdnych sľubov" a z karty segmentu na stránke O nás.
