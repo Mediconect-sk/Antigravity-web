@@ -4,6 +4,8 @@
 
 **Prečo**: Podklad od Viktora (lead magnet KMEŇ, LinkedIn 9. 12. 2026). Na webe sa „napíšte mi slovo KMEŇ“ nedá – formulár konzultácie nemá voľný text, preto vlastná téma, ktorá sa v CRM zapíše do `potreba_detail.tema = databaza`.
 
+**Doplnené 7. 12. 2026:** sekcia „Priame platby: služby, ktoré poisťovňa nehradí“ (na pokyn Viktora): bez čísel a sľubov výnosu, s podmienkou súhlasu a zákazom cielenia podľa diagnózy. Grafiky prekreslené s väčším písmom.
+
 **Pozor na**: Čísla sú overené k 7. 12. 2026 (NCZI máj 2025: 45,6 % dospelých na prevencii 2023–2024, 37,1 % žien na gynekologickej prevencii 2024; Cochrane 2013: 67,8 % → 78,6 %, 55 až 65 % nižší náklad podľa dvoch štúdií; Kheirkhah 2016: 18,8 % nedostavení a 196 USD, veteránske zdravotné centrum v USA). Prevencia „podľa diagnózy“ z podkladu je zámerne nahradená „podľa veku, pohlavia a plánu kontrol, ktorý určil lekár“ – pripomienky nenesú zdravotný údaj. Článok netvrdí, že tieto funkcie sú v Ordevii; virtuálna sestrička odkazuje na službu AI pre ambulanciu.
 
 ## 2026-12-01 – Ukážka naživo: Ordevia CRM a Conect hneď na skúšku
