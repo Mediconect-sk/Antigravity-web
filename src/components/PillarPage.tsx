@@ -49,7 +49,8 @@ export type PillarPageProps = {
     legal?: string;
     /** Voliteľná fotografia pod úvodným textom (podsekcie Business partner). */
     image?: { src: string; alt: string };
-    cta: { title: string; description: string };
+    /** `buttonText` je voliteľný; bez neho ostáva spoločný text tlačidla. */
+    cta: { title: string; description: string; buttonText?: string };
 };
 
 const fade = {
@@ -225,7 +226,7 @@ export default function PillarPage(props: PillarPageProps) {
 
             {indexVariant && <OrdinacnyIndexHook variant={indexVariant} />}
 
-            <CTABanner title={cta.title} description={cta.description} buttonText="Dohodnúť úvodný rozhovor" />
+            <CTABanner title={cta.title} description={cta.description} buttonText={cta.buttonText ?? 'Dohodnúť úvodný rozhovor'} />
         </div>
     );
 }

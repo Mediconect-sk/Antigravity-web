@@ -57,6 +57,7 @@ ${section("Business partner – založenie, financovanie a rast ambulancie", [
     "/business-partner/predaj-kmena-a-praxe",
     "/business-partner/zamestnanecke-benefity",
     "/business-partner/efektivna-a-ziskova-ambulancia",
+    "/business-partner/samoplatcovske-sluzby",
     "/business-partner/sprava-podnikatelskych-rizik",
 ])}
 ${section("Správa a ochrana majetku lekára", [

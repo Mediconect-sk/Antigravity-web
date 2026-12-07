@@ -163,6 +163,7 @@ aplikácie nie je, princíp áno (`ordevia-app/src/app/objednavka/hotovo/page.ts
 | Conect: voľné termíny v aplikácii sa počítajú rovnako ako pri objednaní na webe | ✅ | migrácia 351 (`connect_volne_terminy`) APPLIED na produkcii 17. 11. 2026 — overené 24. 11. 2026 |
 | CRM: wishmailing – priania pacientom k narodeninám a meninám | ✅ | `ordevia-app/src/lib/wishmailing.ts`, `wishmailing-cron.ts`, obrazovka `/crm/wishmailing` — overené 7. 12. 2026 |
 | CRM: zber súhlasov (vlastný kód / formulár pre kliniku) a evidencia súhlasov | ✅ | obrazovky `/crm/zber-suhlasov`, `/crm/suhlasy` — overené 7. 12. 2026 |
+| Conect: sekcia „Pre dlhší život“ – modul Zdravá hmotnosť (kalkulačka BMI a dotazník v telefóne, výber ambulancie a objednanie konzultácie, cesta v 5 krokoch, program 3/6 mesiacov s cenou z cenníka ambulancie); karty „Výživa a pohyb“ a „Prevencia+“ so štítkom Pripravujeme. Modul sa pre kliniku zapína až s odkazom na DPIA a zmluvu (pravidlo 2, #5699) | ✅ v kóde (zapnutie podľa klienta) | `patient-app/src/app/pre-dlhsi-zivot/page.tsx`, `patient-app/src/components/PreDlhsiZivotKarty.tsx`, `patient-app/src/app/programy/zdrava-hmotnost/` — overené 7. 12. 2026 |
 | CRM moduly podľa klienta: e-mailové kampane (segmenty len s platným súhlasom), sociálne siete (príspevky LinkedIn/Facebook/Instagram so schvaľovaním), web kliniky, výberové konania (nábor a HR) | ✅ v kóde (zapnutie podľa klienta) | `ordevia-app/src/lib/moduly.ts` (`KAMPANE`, `SOCIAL`, `WEB`, `NABOR`) — overené 20. 11. 2026 |
 
 ## 5. Čo web netvrdí (a prečo)

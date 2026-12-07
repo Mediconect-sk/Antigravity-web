@@ -403,6 +403,16 @@ export const ROUTES: Record<string, RouteMeta> = {
         priority: 0.8,
         changeFrequency: "monthly",
     },
+    "/business-partner/samoplatcovske-sluzby": {
+        label: "Samoplatcovské služby",
+        title: "Príjmy ambulancie mimo poisťovne – liečba obezity a výživa",
+        description:
+            "Program liečby obezity s nutričným terapeutom zo siete, výživové poradenstvo, infúzna terapia, doplnky výživy a overení partneri. Pravidlá, kalkulačka potenciálu a objednanie v Ordevia Conect.",
+        parent: "/business-partner",
+        serviceName: "Program liečby obezity a výživy pre ambulancie",
+        priority: 0.7,
+        changeFrequency: "monthly",
+    },
     "/business-partner/sprava-podnikatelskych-rizik": {
         label: "Správa podnikateľských rizík",
         title: "Správa podnikateľských rizík ambulancie",

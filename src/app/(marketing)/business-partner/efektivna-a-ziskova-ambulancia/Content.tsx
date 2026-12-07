@@ -55,6 +55,7 @@ export default function EfektivnaContent() {
                 'Prehľad kľúčových čísel ambulancie',
             ]}
             links={[
+                { label: 'Samoplatcovské služby', text: 'Ktorá služba mimo poisťovne sa vám oplatí a koľko návštev potrebuje.', href: '/business-partner/samoplatcovske-sluzby' },
                 { label: 'Automatizácie a AI', text: 'Objednávanie, pripomienky a komunikácia s pacientmi.', href: '/sluzby/crm-a-automatizacie' },
                 { label: 'Healthcare marketing', text: 'Správni pacienti a práca s databázou.', href: '/sluzby' },
                 { label: 'Správa podnikateľských rizík', text: 'Ochrana prevádzky, príjmu a údajov.', href: '/business-partner/sprava-podnikatelskych-rizik' },
