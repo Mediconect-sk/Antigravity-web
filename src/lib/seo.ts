@@ -405,9 +405,9 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/business-partner/samoplatcovske-sluzby": {
         label: "Samoplatcovské služby",
-        title: "Samoplatcovské služby ambulancie – ktoré sa oplatia",
+        title: "Príjmy ambulancie mimo poisťovne – samoplatcovské služby",
         description:
-            "Prejdeme cenník, náklady a voľné termíny ambulancie, vyberieme jednu službu mimo poisťovne a spočítame, koľko návštev potrebuje na pokrytie nákladov.",
+            "Sedem zdrojov príjmu mimo poisťovne s cenami zo slovenských cenníkov, čo obstojí a čo nie, kalkulačka potenciálu a ako službu pacient objedná v Ordevia Conect.",
         parent: "/business-partner",
         serviceName: "Rozvoj samoplatcovských služieb ambulancie",
         priority: 0.7,

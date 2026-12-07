@@ -1,5 +1,7 @@
 ## 2026-12-07 – Nová stránka „Samoplatcovské služby“ (náhľad)
 
+**Prepracované 7. 12. 2026 podľa podkladov od Viktora** (cenník všeobecnej ambulancie 9/2026 – anonymizovaný, prezentácia „Príjmy ambulancie mimo poisťovne“ v4, Pažitný a kol. 2025, Zdravá hmotnosť): nadpis „Príjmy ambulancie, ktoré neurčuje poisťovňa“, prehľad siedmich zdrojov príjmu s platiteľom a cenou, „Obstojí / Neobstojí“, interaktívna kalkulačka potenciálu kmeňa, modelové príklady a sekcia „Čo sa zmení pre platiaceho pacienta“ (cesta v Ordevia Conect a moduly Pre dlhší život so stavom). Položka v menu Business partner pod Efektívnou ambulanciou (schválené Viktorom). V ORDEVIA.md doplnený overený riadok o module Zdravá hmotnosť. Pozvánky na prevenciu sú označené „pripravujeme“ (Ordevia #5761). Čísla z prieskumu Advance (27 % / 50 %) zámerne nie sú na webe.
+
 **Čo sa zmenilo:** nová podstránka `/business-partner/samoplatcovske-sluzby` na šablóne PillarPage: nadpis „Ktoré samoplatcovské služby sa vašej ambulancii oplatia?“, komu pomáhame, postup v štyroch krokoch, osem služieb, vizuálny modelový výpočet dvoch služieb (cena → náklady → príspevok) a právna poznámka. Záznam v `ROUTES` a `llms.txt`, odkaz zo stránky Efektívna ambulancia. Do hlavného menu a footera sa zatiaľ nepridáva (schválené menu).
 
 **Prečo:** odporúčanie štúdie „Samoplatcovské služby v slovenskej ambulancii“ (29. 11. 2026) a Viktorov pokyn 7. 12. 2026 pripraviť náhľad.

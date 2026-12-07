@@ -32,6 +32,7 @@ const businessGroup: NavGroup = {
         { label: 'Štart vlastnej ambulancie', href: '/business-partner/start-vlastnej-ambulancie' },
         { label: 'Financovanie podnikania', href: '/business-partner/financovanie-podnikania' },
         { label: 'Efektívna ambulancia', href: '/business-partner/efektivna-a-ziskova-ambulancia' },
+        { label: 'Samoplatcovské služby', href: '/business-partner/samoplatcovske-sluzby' },
         { label: 'Obchodné partnerstvo', href: '/business-partner/obchodne-partnerstvo' },
         { label: 'Správa podnikateľských rizík', href: '/business-partner/sprava-podnikatelskych-rizik' },
         { label: 'Náborový management', href: '/business-partner/naborovy-management' },
