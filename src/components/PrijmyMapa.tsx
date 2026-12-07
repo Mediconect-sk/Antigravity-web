@@ -95,7 +95,7 @@ export default function PrijmyMapa() {
 
                             <div className="absolute -translate-x-1/2 -translate-y-1/2 text-center w-[15%]" style={pct(CX, CY)}>
                                 <p className="font-kanit font-semibold text-lg leading-tight" style={{ color: TEXT }}>Vaša ambulancia</p>
-                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>7 služieb navyše
+                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>7 zdrojov príjmu
                                     <br />vlastný cenník</p>
                             </div>
 
@@ -122,7 +122,7 @@ export default function PrijmyMapa() {
                             </div>
                             <div className="rounded-2xl p-5 text-center" style={{ background: PANEL, border: `1px solid ${ACCENT}` }}>
                                 <p className="font-kanit font-semibold text-lg">Vaša ambulancia</p>
-                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>7 služieb navyše · vlastný cenník</p>
+                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>7 zdrojov príjmu · vlastný cenník</p>
                             </div>
                             <div>
                                 <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Kadiaľ služba ide</p>

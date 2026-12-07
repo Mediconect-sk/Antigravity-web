@@ -5,9 +5,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import PillarPage from '@/components/PillarPage';
 import PrijmyMapa from '@/components/PrijmyMapa';
+import MagicalButton from '@/components/MagicalButton';
 import {
     Building2, FileText, Activity, HeartPulse, Plane, Droplet, Handshake, Wallet,
-    Check, X, Search, CalendarCheck, Mail, Stethoscope, Repeat, ArrowRight,
+    Check, X, Search, CalendarCheck, Mail, Stethoscope, Repeat, ArrowRight, ArrowDown,
 } from 'lucide-react';
 import { trail, ORDEVIA } from '@/lib/seo';
 
@@ -30,14 +31,17 @@ const eur = (n: number) => `${Math.round(n).toLocaleString('sk-SK')} €`;
 
 type Zdroj = { icon: React.ReactNode; title: string; text: string; payer: string; price: string };
 
+// Poradie: služby s vyššou cenou a opakovaným príjmom prvé, posudky a firmy ako
+// rýchly štart na konci (previerka 7. 12. 2026). Prvé čísla, ktoré lekár uvidí,
+// nemajú byť 15 až 30 €.
 const ZDROJE: Zdroj[] = [
+    { icon: <HeartPulse size={20} />, title: 'Programy starostlivosti', text: 'Zdravá hmotnosť, výživa, preventívne balíčky.', payer: 'Platí pacient', price: 'od 75 €' },
+    { icon: <Droplet size={20} />, title: 'Podporná terapia', text: 'Infúzia či injekcia na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', payer: 'Platí pacient', price: '30 – 200 €' },
+    { icon: <Activity size={20} />, title: 'Diagnostika na žiadosť', text: 'EKG, odber či balíček vyšetrení bez indikácie lekára.', payer: 'Platí pacient', price: 'balíček 35 € + laboratórium' },
+    { icon: <Plane size={20} />, title: 'Cestovná medicína', text: 'Vyšetrenie pred očkovaním, ktoré poisťovňa nehradí.', payer: 'Platí pacient', price: '15 €' },
+    { icon: <Handshake size={20} />, title: 'Tretie strany', text: 'Športové kluby, komerčné poisťovne, správy na objednávku.', payer: 'Platí objednávateľ', price: 'správa 25 €' },
     { icon: <Building2 size={20} />, title: 'Firmy', text: 'Pracovné prehliadky v blokoch pre miestneho zamestnávateľa.', payer: 'Platí zamestnávateľ', price: 'medián 30 €' },
     { icon: <FileText size={20} />, title: 'Posudky a doklady', text: 'Vodičský a zbrojný preukaz, štúdium, práca v zahraničí.', payer: 'Platí pacient', price: '15 – 45 €' },
-    { icon: <Activity size={20} />, title: 'Diagnostika na žiadosť', text: 'EKG, odber či balíček vyšetrení bez indikácie lekára.', payer: 'Platí pacient', price: 'EKG s popisom 15 €' },
-    { icon: <HeartPulse size={20} />, title: 'Programy starostlivosti', text: 'Zdravá hmotnosť, výživa, preventívne balíčky.', payer: 'Platí pacient', price: 'od 75 €' },
-    { icon: <Plane size={20} />, title: 'Cestovná medicína', text: 'Vyšetrenie pred očkovaním, ktoré poisťovňa nehradí.', payer: 'Platí pacient', price: '15 €' },
-    { icon: <Droplet size={20} />, title: 'Podporná terapia', text: 'Infúzia či injekcia, ktorú neindikoval lekár.', payer: 'Platí pacient', price: '30 – 200 €' },
-    { icon: <Handshake size={20} />, title: 'Tretie strany', text: 'Športové kluby, komerčné poisťovne, správy na objednávku.', payer: 'Platí objednávateľ', price: 'správa 25 €' },
 ];
 
 const OBSTOJI = [
@@ -45,7 +49,7 @@ const OBSTOJI = [
     'Vyšetrenie na vlastnú žiadosť bez indikácie lekára',
     'Služba pre tretiu stranu: zamestnávateľ, športový klub, komerčná poisťovňa',
     'Doplnkové ordinačné hodiny v zákonnom režime',
-    'Samoplatca bez zmluvnej poisťovne',
+    'Pacient, s ktorého poisťovňou nemáte zmluvu',
 ];
 const NEOBSTOJI = [
     'Objednanie na konkrétny čas',
@@ -89,8 +93,23 @@ function SedemZdrojov() {
                 <p className="text-xs text-white/45 font-stolzl mt-4 text-center">
                     Ceny: anonymizovaný cenník všeobecnej ambulancie (9/2026), prieskum 39 cenníkov z dvoch krajov (november 2026) a verejný cenník polikliniky. Vaše ceny určuje váš cenník.
                 </p>
+            </div>
+        </section>
+    );
+}
 
-                <div className="grid md:grid-cols-2 gap-5 mt-14">
+function Pravidla() {
+    return (
+        <section className="py-16 relative z-10">
+            <div className="max-w-7xl mx-auto px-6 lg:px-8">
+                <div className="text-center mb-10">
+                    <span className="text-teal text-sm font-bold uppercase tracking-widest block mb-3 font-kanit">Pravidlá</span>
+                    <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Čo obstojí a čo nie</h2>
+                    <p className="text-white/55 max-w-2xl mx-auto font-stolzl">
+                        Platiť sa dá za službu s hodnotou, nie za prístup k starostlivosti, ktorú hradí poisťovňa.
+                    </p>
+                </div>
+                <div className="grid md:grid-cols-2 gap-5">
                     <div className="glass rounded-3xl p-7 border border-white/5">
                         <p className="text-teal text-xs font-bold uppercase tracking-widest font-kanit mb-4">Obstojí: služba s hodnotou</p>
                         <ul className="space-y-3">
@@ -164,14 +183,14 @@ function Kalkulacka() {
             </div>
             <div className="rounded-3xl p-7 bg-[#041D2C] text-[#FAFAF8] flex flex-col">
                 <p className="text-[#88D5DB] text-xs font-bold uppercase tracking-widest font-kanit">Jedna služba za rok · ilustračný model</p>
-                <p className="text-sm text-[#FAFAF8]/70 font-stolzl mt-6">Príspevok po priamych nákladoch</p>
+                <p className="text-sm text-[#FAFAF8]/70 font-stolzl mt-6">Zostane vám po priamych nákladoch</p>
                 <p className="text-5xl font-bold font-kanit mt-1">{eur(prispevok)}</p>
                 <div className="flex h-4 rounded-full overflow-hidden mt-6">
                     <div className="bg-[#7F959D]" style={{ width: `${pct}%` }} />
                     <div className="bg-[#4CADB6]" style={{ width: `${100 - pct}%` }} />
                 </div>
                 <div className="grid grid-cols-3 gap-3 mt-6 text-sm font-stolzl">
-                    <div><span className="text-[#FAFAF8]/60 block">Využití</span><span className="text-lg font-semibold font-kanit">{vyuziti.toLocaleString('sk-SK')}</span></div>
+                    <div><span className="text-[#FAFAF8]/60 block">Návštevy</span><span className="text-lg font-semibold font-kanit">{vyuziti.toLocaleString('sk-SK')}</span></div>
                     <div><span className="text-[#FAFAF8]/60 block">Tržby</span><span className="text-lg font-semibold font-kanit">{eur(trzby)}</span></div>
                     <div><span className="text-[#FAFAF8]/60 block">Priame náklady</span><span className="text-lg font-semibold font-kanit">{eur(nakladyRok)}</span></div>
                 </div>
@@ -185,8 +204,8 @@ function Kalkulacka() {
 
 type Model = { name: string; service: string; price: number; cost: number };
 const MODELS: Model[] = [
-    { name: 'Všeobecný lekár', service: 'pracovná prehliadka pre firmu', price: 35, cost: 18 },
     { name: 'Špecialista s prístrojom', service: 'vyšetrenie mimo hradeného rozsahu', price: 95, cost: 40 },
+    { name: 'Všeobecný lekár', service: 'pracovná prehliadka pre firmu', price: 35, cost: 18 },
 ];
 
 function ModelCard({ m }: { m: Model }) {
@@ -200,22 +219,39 @@ function ModelCard({ m }: { m: Model }) {
             </div>
             <div className="flex h-11 rounded-xl overflow-hidden text-sm font-semibold font-kanit">
                 <div className="flex items-center justify-center bg-[#D9DEE1] text-[#2E3C44]" style={{ width: `${costPct}%` }}>náklady {eur(m.cost)}</div>
-                <div className="flex items-center justify-center bg-[#4CADB6] text-[#041D2C]" style={{ width: `${100 - costPct}%` }}>príspevok {eur(contribution)}</div>
+                <div className="flex items-center justify-center bg-[#4CADB6] text-[#041D2C]" style={{ width: `${100 - costPct}%` }}>zostane {eur(contribution)}</div>
             </div>
-            <p className="text-sm font-stolzl text-white/60">Pri 20 návštevách mesačne: <strong className="font-kanit text-white">{eur(contribution * 20)}</strong> príspevku.</p>
+            <p className="text-sm font-stolzl text-white/60">Pri 20 návštevách mesačne vám zostane <strong className="font-kanit text-white">{eur(contribution * 20)}</strong>.</p>
+        </div>
+    );
+}
+
+const openContact = () => window.dispatchEvent(new Event('open_contact_modal'));
+
+/** Výzva hneď pod úvodom: PageHero tlačidlá nemá, preto je prvým blokom `lead`. */
+function UvodnaVyzva() {
+    return (
+        <div className="relative z-10 -mt-8 pb-4 px-6 flex flex-col items-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-4">
+                <MagicalButton onClick={openContact}>Dohodnúť vstupnú konzultáciu</MagicalButton>
+                <a href="#kalkulacka" className="inline-flex items-center gap-2 rounded-2xl border border-[#041D2C]/20 px-7 py-5 text-lg font-semibold font-kanit" style={{ textDecoration: 'none' }}>
+                    Spočítať potenciál <ArrowDown size={18} />
+                </a>
+            </div>
+            <p className="text-sm text-white/50 font-stolzl">30 minút · bezplatne · nezáväzne</p>
         </div>
     );
 }
 
 function Ekonomika() {
     return (
-        <section className="py-16 relative z-10">
+        <section id="kalkulacka" className="py-16 relative z-10 scroll-mt-24">
             <div className="max-w-6xl mx-auto px-6 lg:px-8">
                 <div className="text-center mb-10">
                     <span className="text-teal text-sm font-bold uppercase tracking-widest block mb-3 font-kanit">Potenciál vášho kmeňa</span>
-                    <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Rast bez ďalších ľudí v čakárni</h2>
+                    <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Rast z pacientov a hodín, ktoré už máte</h2>
                     <p className="text-white/55 max-w-2xl mx-auto font-stolzl">
-                        Rozhoduje príspevok z návštevy, nie cena v cenníku. Posuňte čísla a pozrite sa, čo urobí jedna služba za rok.
+                        Rozhoduje príspevok z návštevy, teda to, čo vám zostane po priamych nákladoch. Nie cena v cenníku. Posuňte čísla a pozrite sa, čo urobí jedna služba za rok.
                     </p>
                 </div>
                 <Kalkulacka />
@@ -225,6 +261,11 @@ function Ekonomika() {
                 <p className="text-center text-xs text-white/45 font-stolzl mt-4">
                     Modelové príklady pri voľnej kapacite, bez DPH. Ceny 35 € a 95 € sú z verejných cenníkov, priame náklady sú pracovný predpoklad. Ak je kalendár plný, odpočítava sa aj výkon, ktorý nový termín vytlačí.
                 </p>
+                <div className="flex justify-center mt-8">
+                    <button type="button" onClick={openContact} className="inline-flex items-center gap-2 rounded-xl bg-[#041D2C] px-5 py-3 text-sm font-semibold font-kanit cursor-pointer" style={{ color: '#FAFAF8' }}>
+                        Prejsť vlastné čísla na konzultácii <ArrowRight size={16} />
+                    </button>
+                </div>
             </div>
         </section>
     );
@@ -331,11 +372,25 @@ function OrdeviaConect() {
     );
 }
 
+/**
+ * Poradie po previerke 7. 12. 2026: výzva → kalkulačka → zdroje príjmu → pravidlá
+ * (všetko v `lead`, hneď pod úvodom), mapa vzťahov a Ordevia ostávajú v `extra`.
+ */
+function Lead() {
+    return (
+        <>
+            <UvodnaVyzva />
+            <Ekonomika />
+            <SedemZdrojov />
+            <Pravidla />
+        </>
+    );
+}
+
 function Extra() {
     return (
         <>
             <PrijmyMapa />
-            <Ekonomika />
             <OrdeviaConect />
         </>
     );
@@ -348,19 +403,19 @@ export default function SamoplatcovskeContent() {
             badge="Business partner · Samoplatcovské služby"
             image={{ src: '/images/business-partner/samoplatcovske-sluzby.webp', alt: 'Lekár meria pacientke tlak v ambulancii' }}
             title="Príjmy ambulancie, ktoré neurčuje poisťovňa"
-            subtitle="Sedem služieb, ktoré môžete poskytovať navyše, s cenami zo slovenských cenníkov. A cesta, ktorou ich pacient nájde a objedná v aplikácii Ordevia Conect."
-            lead={<SedemZdrojov />}
+            subtitle="Sedem zdrojov príjmu s cenami zo slovenských cenníkov a s pravidlami, čo obstojí a čo nie. Z hodín a pacientov, ktorých už máte."
+            lead={<Lead />}
             intro={{
                 heading: <>Na rast nepotrebujete vždy <span className="text-gradient">viac pacientov.</span></>,
-                text: 'Niekedy stačí lepšie využiť služby, ktoré už dnes viete poskytnúť, a pacientov, ktorých už máte. Spolu vyberieme jednu službu, overíme, kto ju platí a či ju smiete účtovať, spočítame príspevok z návštevy a bod zvratu. Až potom ju ponúkneme pacientom alebo firmám.',
+                text: 'Niekedy stačí lepšie využiť služby, ktoré už dnes viete poskytnúť, a pacientov, ktorých už máte. Spolu vyberieme jednu službu, overíme, kto ju platí a či ju smiete účtovať, spočítame, čo vám z návštevy zostane, a bod zvratu. Až potom ju ponúkneme pacientom alebo firmám.',
             }}
             audience={[
-                ['Všeobecný lekár s voľnou kapacitou', 'Pracovné prehliadky pre miestne firmy, posudky a potvrdenia na konkrétny účel.'],
+                ['Ambulancia s poradňou alebo terapeutom', 'Programy na niekoľko mesiacov a voľný kalendár konkrétneho odborníka, napríklad nutričného terapeuta.'],
                 ['Špecialista s vlastným vybavením', 'Napríklad dermatoskopia, záťažové vyšetrenie, fyzioterapia či dentálna hygiena s jasnou cenou a rozsahom.'],
-                ['Ambulancia s poradňou alebo terapeutom', 'Voľný kalendár konkrétneho odborníka, napríklad nutričného terapeuta.'],
+                ['Všeobecný lekár s voľnou kapacitou', 'Diagnostické balíčky na žiadosť, pracovné prehliadky pre miestne firmy a posudky na konkrétny účel.'],
             ]}
             steps={[
-                { title: 'Vstupný rozhovor', detail: 'Váš cenník, náklady a voľné termíny.', output: 'Zoznam podkladov', who: 'Osobný partner' },
+                { title: 'Vstupná konzultácia', detail: 'Váš cenník, náklady a voľné termíny.', output: 'Zoznam podkladov', who: 'Osobný partner' },
                 { title: 'Analýza', detail: 'Najviac tri služby: čas, príspevok, lokálne ceny a platiteľ.', output: 'Karta služby s bodom zvratu', who: 'Osobný partner, analytik' },
                 { title: 'Zavedenie', detail: 'Text na web, služba v Ordevii, pokyny pre pacienta, scenár pre sestru.', output: 'Služba pripravená na ponuku', who: '+ tím ambulancie' },
                 { title: 'Vyhodnotenie', detail: 'Dopyty, absolvované návštevy, obsadenosť a príspevok.', output: 'Rozhodnutie pokračovať alebo zastaviť', who: 'Osobný partner' },
@@ -390,7 +445,8 @@ export default function SamoplatcovskeContent() {
             legal="Ceny v príkladoch pochádzajú z verejných cenníkov ambulancií a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Oprávnenosť úhrady posudzuje poskytovateľ pri každej službe zvlášť, sporné položky pred zverejnením s poisťovňou alebo právnikom. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju."
             cta={{
                 title: 'Prejdite cenník s konzultantom',
-                description: 'Prejdeme váš cenník, náklady a voľné termíny. Vyberieme jednu službu a ukážeme vám, koľko návštev potrebuje na pokrytie nákladov.',
+                description: 'Prejdeme váš cenník, náklady a voľné termíny. Vyberieme jednu službu a ukážeme vám, koľko návštev potrebuje na pokrytie nákladov. 30 minút, bezplatne a nezáväzne.',
+                buttonText: 'Dohodnúť vstupnú konzultáciu',
             }}
         />
     );
