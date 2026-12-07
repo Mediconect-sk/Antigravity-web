@@ -403,6 +403,16 @@ export const ROUTES: Record<string, RouteMeta> = {
         priority: 0.8,
         changeFrequency: "monthly",
     },
+    "/business-partner/samoplatcovske-sluzby": {
+        label: "Samoplatcovské služby",
+        title: "Samoplatcovské služby ambulancie – ktoré sa oplatia",
+        description:
+            "Prejdeme cenník, náklady a voľné termíny ambulancie, vyberieme jednu službu mimo poisťovne a spočítame, koľko návštev potrebuje na pokrytie nákladov.",
+        parent: "/business-partner",
+        serviceName: "Rozvoj samoplatcovských služieb ambulancie",
+        priority: 0.7,
+        changeFrequency: "monthly",
+    },
     "/business-partner/sprava-podnikatelskych-rizik": {
         label: "Správa podnikateľských rizík",
         title: "Správa podnikateľských rizík ambulancie",

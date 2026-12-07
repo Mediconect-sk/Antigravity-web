@@ -1,3 +1,13 @@
+## 2026-12-07 – Nová stránka „Samoplatcovské služby“ (náhľad)
+
+**Čo sa zmenilo:** nová podstránka `/business-partner/samoplatcovske-sluzby` na šablóne PillarPage: nadpis „Ktoré samoplatcovské služby sa vašej ambulancii oplatia?“, komu pomáhame, postup v štyroch krokoch, osem služieb, vizuálny modelový výpočet dvoch služieb (cena → náklady → príspevok) a právna poznámka. Záznam v `ROUTES` a `llms.txt`, odkaz zo stránky Efektívna ambulancia. Do hlavného menu a footera sa zatiaľ nepridáva (schválené menu).
+
+**Prečo:** odporúčanie štúdie „Samoplatcovské služby v slovenskej ambulancii“ (29. 11. 2026) a Viktorov pokyn 7. 12. 2026 pripraviť náhľad.
+
+**Pozor na:** ceny Mediconectu (290 € / 790 €) ani rozpočty na reklamu sa nezverejňujú – v štúdii sú to hypotézy. Čísla v modeli sú zo štúdie (35 € / 18 €, 95 € / 40 €, 20 návštev).
+
+**Dotknuté súbory:** `src/app/(marketing)/business-partner/samoplatcovske-sluzby/`, `src/lib/seo.ts`, `src/app/llms.txt/route.ts`, `src/app/(marketing)/business-partner/efektivna-a-ziskova-ambulancia/Content.tsx`.
+
 ## 2026-12-07 – Blog: článok „Databáza pacientov je aktívum, nielen kartotéka“
 
 **Čo sa zmenilo**: Nový článok `content/blog/databaza-pacientov-aktivum.mdx` (autor Viktor Struhár, kategória E-mail a databáza pacientov, formát Návod) s vlastnými grafikami v `public/images/blog/databaza-pacientov-aktivum/`: obálka „kartotéka → aktívum“, porovnanie kartotéky a aktíva (namiesto tabuľky z podkladu), kolobeh pacienta v štyroch krokoch a modelový výpočet 1 500 → 816 → 653 → 163. Po Viktorovom doplnení z brožúry Mediconect: úvodná časť „Kedy je kartotéka aktívom: päť podmienok“ (aktuálny kontakt, súhlas, segmenty, plán komunikácie, meranie), Viktorov citát o kmeni 2 000 pacientov, prípadová štúdia všeobecného lekára (1 618 e-mailov, 98,52 % doručených, 70,89 % otvorených, +42,31 % rezervácií – rovnaké čísla ako na stránke Aktivácia databázy) a odsek o wishmailingu. Tabuľku nástrojov Viktor zamietol ako zbytočný pretlak informácií (7. 12. 2026). SMS pripomienky sa pri nástrojoch Ordevie neuvádzajú (ORDEVIA.md, časť 5: SMS kód existuje, produkčne sa nepoužíva). Neoverené štatistiky z brožúry (84 %, 42 € ROI, 99 % a pod.) a časť o monetizácii a cashbacku do článku zámerne nejdú. Nový MDX komponent `KonzultaciaCta` (tmavá karta s tlačidlom na /konzultacia a voliteľným druhým odkazom) v `src/components/blog/MdxComponents.tsx`. Do formulára konzultácie (`src/lib/konzultacia.ts`) pribudla téma „Chcem vrátiť pacientov z vlastnej databázy“ s otázkou na veľkosť databázy – sem vedie výzva na audit databázy (KMEŇ) z článku.
@@ -13,6 +23,7 @@
 **Doplnené 7. 12. 2026:** sekcia „Priame platby: služby, ktoré poisťovňa nehradí“ (na pokyn Viktora): bez čísel a sľubov výnosu, s podmienkou súhlasu a zákazom cielenia podľa diagnózy. Grafiky prekreslené s väčším písmom.
 
 **Pozor na**: Čísla sú overené k 7. 12. 2026 (NCZI máj 2025: 45,6 % dospelých na prevencii 2023–2024, 37,1 % žien na gynekologickej prevencii 2024; Cochrane 2013: 67,8 % → 78,6 %, 55 až 65 % nižší náklad podľa dvoch štúdií; Kheirkhah 2016: 18,8 % nedostavení a 196 USD, veteránske zdravotné centrum v USA). Prevencia „podľa diagnózy“ z podkladu je zámerne nahradená „podľa veku, pohlavia a plánu kontrol, ktorý určil lekár“ – pripomienky nenesú zdravotný údaj. Článok netvrdí, že tieto funkcie sú v Ordevii; virtuálna sestrička odkazuje na službu AI pre ambulanciu.
+
 
 ## 2026-12-01 – Ukážka naživo: Ordevia CRM a Conect hneď na skúšku
 
