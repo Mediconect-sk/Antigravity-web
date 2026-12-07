@@ -191,10 +191,10 @@ Všetko, čo tento článok opisuje, potrebuje jedno miesto, kde sa databáza dr
 
 <Figure
   src="/images/blog/databaza-pacientov-aktivum/ordevia-od-kontaktu-k-navsteve.webp"
-  alt="Od kontaktu k uhradenej návšteve: kontakt a súhlas, ponuka služby, objednanie a meranie v Ordevii, návšteva a platba v ambulancii"
-  caption="Ordevia drží databázu, súhlasy a objednanie. Výkon, cenu a doklad má ambulancia."
+  alt="Od kontaktu po recenziu: kontakt a súhlas, ponuka služby, objednanie, žiadosť o recenziu, správy v aplikácii a meranie v Ordevii, návšteva a platba v ambulancii"
+  caption="Ordevia drží databázu, súhlasy, objednanie aj komunikáciu. Výkon, cenu a doklad má ambulancia."
   width={1600}
-  height={1090}
+  height={1254}
 />
 
 **Kontakt a súhlas.** Ordevia zbiera súhlasy cez formulár ambulancie a eviduje ich v CRM. Pacient ich vidí a mení vo svojom profile v aplikácii.
@@ -203,8 +203,16 @@ Všetko, čo tento článok opisuje, potrebuje jedno miesto, kde sa databáza dr
 
 **Objednanie bez bariéry.** Pacient sa objedná online bez registrácie, dostane potvrdenie e-mailom a pokyny pred vyšetrením, ktoré schválila ambulancia. Keď nie je voľný termín, zapíše sa na čakaciu listinu.
 
+**Edukácia medzi návštevami.** Cez modul kampaní posiela ambulancia aj edukačné e-maily, napríklad ako sa pripraviť na preventívnu prehliadku alebo čo priniesť na prvú návštevu. Aj tie idú len pacientom s platným súhlasom.
+
+**Komunikácia cez aplikáciu.** Pacient napíše ambulancii do Správ v aplikácii Ordevia Conect namiesto telefonátu. Vidí typický čas odpovede a stav svojej požiadavky: nová, v riešení, vybavená. V CRM má každá požiadavka riešiteľa a termín odpovede, takže sa nič nestratí medzi smenami. Správy nie sú určené na akútne stavy, na tie aplikácia odkazuje na 155 a 112.
+
+**Automatizované recenzie.** Po vybavenom termíne odíde pacientovi automatický e-mail so žiadosťou o recenziu. Čas odoslania, predmet aj text nastavuje ambulancia a môže ho obmedziť na vybrané služby. Prečo na recenziách záleží, píšeme v článku o [recenziách ambulancie](/blog/recenzie-ambulancie).
+
+**Odbremenená sestra.** Otázky prichádzajú písomne a rovno k človeku, ktorý ich vybaví. Objednanie, potvrdenie a pripomienka termínu bežia samy a o recenziu netreba nikoho prosiť ručne. Sestra má viac času na pacientov v ambulancii a menej na telefón. Koľko telefonátov to ušetrí v konkrétnej ambulancii, odmeriame v pilote.
+
 **Meranie.** CRM ukazuje reporty a návratnosť. Pri napojenom webe aj to, odkiaľ pacienti prišli.
 
-<OrdeviaCta title="Databáza, súhlasy a objednanie na jednom mieste">
+<OrdeviaCta title="Databáza, súhlasy, objednanie a komunikácia na jednom mieste">
 Pozrite si CRM Ordevia na fiktívnej klinike. Prístup do ukážky je zadarmo.
 </OrdeviaCta>
