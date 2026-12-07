@@ -260,12 +260,54 @@ export function FigureRow({ children }: { children: React.ReactNode }) {
     return <div className="not-prose grid grid-cols-1 sm:grid-cols-2 gap-4 my-8 [&_figure]:my-0">{children}</div>;
 }
 
+/**
+ * Výzva na konzultáciu v texte článku: tmavá karta s hlavným tlačidlom (predvolene /konzultacia)
+ * a voliteľným druhým odkazom. Farby sú inline, lebo štýly odkazov v článku by ich prebili.
+ */
+export function KonzultaciaCta({
+    title,
+    children,
+    button = "Dohodnúť konzultáciu",
+    href = "/konzultacia",
+    secondaryLabel,
+    secondaryHref,
+}: {
+    title: string;
+    children?: React.ReactNode;
+    button?: string;
+    href?: string;
+    secondaryLabel?: string;
+    secondaryHref?: string;
+}) {
+    return (
+        <aside className="not-prose relative overflow-hidden my-10 rounded-[1.75rem] p-7 lg:p-9" style={{ background: "#041D2C" }}>
+            <div className="pointer-events-none absolute -top-32 -right-20 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(76,173,182,.35),transparent_62%)]" />
+            <div className="relative">
+                <p className="text-[11px] font-stolzl tracking-[0.18em] uppercase" style={{ color: "#88D5DB" }}>Bezplatná konzultácia</p>
+                <p className="mt-3 text-2xl lg:text-[1.7rem] leading-tight font-kanit font-medium" style={{ color: "#FAFAF8" }}>{title}</p>
+                {children && <div className="mt-3 font-stolzl leading-relaxed text-[15px] [&_p]:m-0" style={{ color: "rgba(250,250,248,.72)" }}>{children}</div>}
+                <div className="mt-6 flex flex-col sm:flex-row gap-3 sm:items-center">
+                    <Link href={href} className="inline-flex items-center justify-center gap-2 rounded-xl px-7 py-4 font-kanit text-base transition-colors hover:opacity-90" style={{ background: "#4CADB6", color: "#041D2C", textDecoration: "none" }}>
+                        {button} <span aria-hidden="true">→</span>
+                    </Link>
+                    {secondaryLabel && secondaryHref && (
+                        <Link href={secondaryHref} className="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-4 font-stolzl text-[15px] border transition-colors hover:opacity-90" style={{ borderColor: "rgba(136,213,219,.4)", color: "#FAFAF8", textDecoration: "none" }}>
+                            {secondaryLabel}
+                        </Link>
+                    )}
+                </div>
+            </div>
+        </aside>
+    );
+}
+
 export const mdxComponents: MDXComponents = {
     h2: ({ children }) => <Heading level={2}>{children}</Heading>,
     h3: ({ children }) => <Heading level={3}>{children}</Heading>,
     a: Anchor,
     Callout,
     OrdeviaCta,
+    KonzultaciaCta,
     PrevierkaWebuOkno,
     MetricGrid,
     Quote,

@@ -1,3 +1,11 @@
+## 2026-12-07 – Blog: článok „Databáza pacientov je aktívum, nie kartotéka“
+
+**Čo sa zmenilo**: Nový článok `content/blog/databaza-pacientov-aktivum.mdx` (autor Viktor Struhár, kategória E-mail a databáza pacientov, formát Návod) s vlastnými grafikami v `public/images/blog/databaza-pacientov-aktivum/`: obálka „kartotéka → aktívum“, porovnanie kartotéky a aktíva (namiesto tabuľky z podkladu), kolobeh pacienta v štyroch krokoch a modelový výpočet 1 500 → 816 → 653 → 163. Nový MDX komponent `KonzultaciaCta` (tmavá karta s tlačidlom na /konzultacia a voliteľným druhým odkazom) v `src/components/blog/MdxComponents.tsx`. Do formulára konzultácie (`src/lib/konzultacia.ts`) pribudla téma „Chcem vrátiť pacientov z vlastnej databázy“ s otázkou na veľkosť databázy – sem vedie výzva na audit databázy (KMEŇ) z článku.
+
+**Prečo**: Podklad od Viktora (lead magnet KMEŇ, LinkedIn 9. 12. 2026). Na webe sa „napíšte mi slovo KMEŇ“ nedá – formulár konzultácie nemá voľný text, preto vlastná téma, ktorá sa v CRM zapíše do `potreba_detail.tema = databaza`.
+
+**Pozor na**: Čísla sú overené k 7. 12. 2026 (NCZI máj 2025: 45,6 % dospelých na prevencii 2023–2024, 37,1 % žien na gynekologickej prevencii 2024; Cochrane 2013: 67,8 % → 78,6 %, 55 až 65 % nižší náklad podľa dvoch štúdií; Kheirkhah 2016: 18,8 % nedostavení a 196 USD, veteránske zdravotné centrum v USA). Prevencia „podľa diagnózy“ z podkladu je zámerne nahradená „podľa veku, pohlavia a plánu kontrol, ktorý určil lekár“ – pripomienky nenesú zdravotný údaj. Článok netvrdí, že tieto funkcie sú v Ordevii; virtuálna sestrička odkazuje na službu AI pre ambulanciu.
+
 ## 2026-12-01 – Ukážka naživo: Ordevia CRM a Conect hneď na skúšku
 
 **Čo sa zmenilo**: Nová sekcia „Ukážka naživo" (`src/components/UkazkaNazivo.tsx`) podľa vzoru mygrep.sk: nadpis „Pozrite sa do Ordevie ešte dnes.", tri body (nezáväzne, vymyslená klinika, CRM aj aplikácia vedľa seba) a dve karty s krokmi – Ordevia CRM (Zadarmo, tlačidlo „Získať prístup do ukážky", QR) a Ordevia Conect (Bez prihlásenia, tlačidlo „Otvoriť ukážku Conect", QR). Na stránke Ordevie je hneď pod kartami produktov (kotva `#ukazka`) a nahrádza dva staršie boxy ukážky nižšie na stránke; na stránke CRM a automatizácie je pod schémou automatizácie (kotva `#ukazka-crm`).
