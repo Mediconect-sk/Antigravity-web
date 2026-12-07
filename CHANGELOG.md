@@ -1,5 +1,9 @@
 ## 2026-12-07 – Nová stránka „Samoplatcovské služby“ (náhľad)
 
+**Výživa a pohyb a Prevencia+ bez „pripravujeme“ (7. 12. 2026, pokyn Viktora):** obe karty v sekcii „Pre dlhší život“ majú obsah služby (jedálniček a plán pohybu s terapeutmi zo siete; balíčky vyšetrení nad rámec hradenej prevencie) a nemajú štítok. Štítok „V aplikácii“ ostáva len pri Zdravej hmotnosti.
+
+**Pozor na:** v kóde Ordevie (`patient-app/src/components/PreDlhsiZivotKarty.tsx`, overené 7. 12. 2026) sú Výživa a pohyb a Prevencia+ stále zástupné karty so štítkom „Pripravujeme“. Web preto netvrdí, že sú v aplikácii; opisuje ich ako služby programu.
+
 **Pohybová terapia namiesto Overených partnerov (7. 12. 2026, pokyn Viktora):** do cesty pacienta pribudla zastávka Pohybová terapia (cena fyzioterapie 50 € / 40 € z verejného cenníka, obrázok `public/images/samoplatcovske/pohybova-terapia.webp` z prezentácie Zdravá hmotnosť), karta Overení partneri vypadla. Cesta má stále 7 zastávok.
 
 **Bez zmienky o provízii (7. 12. 2026, pokyn Viktora):** zo stránky a mapy vzťahov vypadli všetky vety o tom, že lekár za odporúčanie doplnku, lieku alebo partnera neberie províziu (karta Doplnky výživy, pravidlá, právna poznámka).

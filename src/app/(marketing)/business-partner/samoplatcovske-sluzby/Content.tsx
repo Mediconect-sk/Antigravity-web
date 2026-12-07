@@ -377,8 +377,8 @@ const CESTA = [
 
 const MODULY = [
     { nazov: 'Zdravá hmotnosť', popis: 'Kalkulačka v telefóne, ktorá nič neukladá, a objednanie konzultácie u vás. Program na 3 alebo 6 mesiacov za cenu z vášho cenníka.', stav: 'V aplikácii', note: 'V ambulancii sa zapína po podpise DPIA a zmluvy o spracúvaní.' },
-    { nazov: 'Výživa a pohyb', popis: 'Plán stravy a pohybu, ktorý sa dá udržať.', stav: 'Pripravujeme', note: '' },
-    { nazov: 'Prevencia+', popis: 'Preventívne prehliadky a balíčky na jednom mieste.', stav: 'Pripravujeme', note: '' },
+    { nazov: 'Výživa a pohyb', popis: 'Jedálniček a plán pohybu od nutričného terapeuta a fyzioterapeuta, prispôsobené zdravotnému stavu a cieľu pacienta. Kontroly plánu každé 4 až 6 týždňov, aby sa dal udržať aj po programe.', stav: '', note: 'Terapeuti z partnerskej siete Mediconectu.' },
+    { nazov: 'Prevencia+', popis: 'Balíčky vyšetrení nad rámec hradenej prevencie: rozšírené laboratórium, EKG s popisom a konzultácia výsledkov s lekárom. Pacient si termín objedná online.', stav: '', note: 'Obsah a cenu balíčka určuje lekár.' },
 ];
 
 function OrdeviaConect() {
@@ -441,7 +441,7 @@ function OrdeviaConect() {
                             <div key={m.nazov} className="glass rounded-2xl p-6 border border-white/5 flex flex-col gap-2">
                                 <div className="flex items-center justify-between gap-2">
                                     <p className="text-lg font-semibold font-kanit">{m.nazov}</p>
-                                    <span className={`text-xs font-semibold font-kanit px-3 py-1 rounded-full whitespace-nowrap ${m.stav === 'V aplikácii' ? 'bg-[#4CADB6] text-[#041D2C]' : 'bg-[#E3E8EA] text-[#4F5E66]'}`}>{m.stav}</span>
+                                    {m.stav && <span className="text-xs font-semibold font-kanit px-3 py-1 rounded-full whitespace-nowrap bg-[#4CADB6] text-[#041D2C]">{m.stav}</span>}
                                 </div>
                                 <p className="text-sm font-stolzl text-white/60 leading-relaxed">{m.popis}</p>
                                 {m.note && <p className="text-xs font-stolzl text-white/45 mt-auto">{m.note}</p>}
