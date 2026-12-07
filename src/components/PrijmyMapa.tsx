@@ -20,7 +20,7 @@ const PLATITELIA: Uzol[] = [
     { icon: 'heart', title: 'Liečba obezity', text: 'program na 3 alebo 6 mesiacov u lekára', y: 110 },
     { icon: 'compass', title: 'Výživové poradenstvo', text: 'stretnutia s nutričným terapeutom', y: 225 },
     { icon: 'stethoscope', title: 'Infúzna terapia', text: 'na žiadosť, po posúdení lekárom', y: 340 },
-    { icon: 'gift', title: 'Doplnky výživy', text: 'pacient si objedná sám, bez provízie', y: 455 },
+    { icon: 'gift', title: 'Doplnky výživy', text: 'pacient si objedná sám', y: 455 },
 ];
 
 const CESTA: Uzol[] = [

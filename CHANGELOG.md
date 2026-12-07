@@ -1,5 +1,7 @@
 ## 2026-12-07 – Nová stránka „Samoplatcovské služby“ (náhľad)
 
+**Bez zmienky o provízii (7. 12. 2026, pokyn Viktora):** zo stránky a mapy vzťahov vypadli všetky vety o tom, že lekár za odporúčanie doplnku, lieku alebo partnera neberie províziu (karta Doplnky výživy, pravidlá, právna poznámka).
+
 **Bez nákladov, len hodnota balíčkov (7. 12. 2026, pokyn Viktora):** kalkulačka už nemá posuvník priamych nákladov a ukazuje príjem z balíčkov služieb za rok a mesačne; modelové karty ukazujú cenu × počet pacientov (program 195 € × 10 = 1 950 €, udržanie 40 € × 30 = 1 200 € mesačne); graf v sekcii „Prečo práve hmotnosť“ ukazuje príjem z balíčkov (1 950 € → 3 150 €). Lieky, ktoré si pacient hradí sám, sa nerátajú. Predvolený podiel v kalkulačke je 6 % (120 pacientov ročne = 10 mesačne), aby sedel s grafom a kartami. Zo stránky vypadli aj „bod zvratu“ a „pokrytie nákladov“.
 
 **Fotka k infúznej terapii (7. 12. 2026, pokyn Viktora):** kreslený obrázok v ceste pacienta nahradila fotografia infúzneho vaku na stojane `public/images/samoplatcovske/infuzna-terapia.webp` (Unsplash, Marcelo Leal, photo-1516574187841-cb9cc2ca948b, licencia Unsplash).

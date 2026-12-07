@@ -142,7 +142,7 @@ const CESTA_PACIENTA: Zastavka[] = [
     { img: '/images/affiliate/diagnostika.webp', alt: 'Laboratórium so skúmavkami a mikroskopom', title: 'Diagnostika', text: 'Vstupné vyšetrenie a laboratórium na začiatku programu aj počas neho. Balíček vyšetrení na žiadosť pacienta.', note: 'balíček od 35 € + laboratórium' },
     { img: '/images/samoplatcovske/liecba-obezity.webp', alt: 'Zeleninový šalát, jablká a krajčírsky meter', title: 'Liečba obezity', text: 'Program na 3 alebo 6 mesiacov: úvodná konzultácia, plán a kontroly u lekára. Aj sprevádzanie farmakoterapie, ktorú pacient hradí sám.', note: 'obsah a cenu určuje lekár' },
     { img: '/images/samoplatcovske/vyzivove-poradenstvo.webp', alt: 'Nutričná terapeutka sa rozpráva s pacientkou', title: 'Výživové poradenstvo', text: 'Stretnutia s nutričným terapeutom z partnerskej siete Mediconectu. Ambulancia ho nemusí zamestnať.', note: 'na trhu 75 € vstup · 40 € kontrola' },
-    { img: '/images/affiliate/produkty.webp', alt: 'Fľaštičky s doplnkami výživy a zelené listy', title: 'Doplnky výživy', text: 'Overené doplnky od zmluvného dodávateľa. Pacient si ich objedná sám, ambulancia nič neskladuje a lekár za odporúčanie neberie províziu.', note: 'bez práce pre ambulanciu' },
+    { img: '/images/affiliate/produkty.webp', alt: 'Fľaštičky s doplnkami výživy a zelené listy', title: 'Doplnky výživy', text: 'Overené doplnky od zmluvného dodávateľa. Pacient si ich objedná sám, ambulancia nič neskladuje.', note: 'bez práce pre ambulanciu' },
     { img: '/images/samoplatcovske/infuzna-terapia.webp', alt: 'Infúzny vak na stojane', title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', note: '30 – 200 €' },
     { img: '/images/business-partner/financovanie-podnikania.webp', alt: 'Podpis zmluvy pri stole', title: 'Komerčné poistenie', text: 'Pripoistenie a financovanie liečby pre pacienta. Rieši ho Mediconect ako registrovaný finančný agent, ambulancia s tým nemá prácu.', note: 'mimo ambulancie' },
     { img: '/images/affiliate/uvod.webp', alt: 'Podanie rúk pri stole', title: 'Overení partneri', text: 'Služby, ktoré ambulancia sama neposkytuje. Partnerov vyberá lekár, podmienky sú písomné a vopred.', note: 'zmluvy drží Mediconect', soon: true },
@@ -313,11 +313,10 @@ const OBSTOJI = [
     'Výživové poradenstvo na žiadosť pacienta bez indikácie lekára',
     'Infúzna terapia na žiadosť pacienta, po posúdení lekárom',
     'Sprevádzanie liečby, ktorú pacient hradí sám, s jasným obsahom a cenou',
-    'Odporúčanie partnera alebo doplnku podľa úsudku lekára, bez provízie',
+    'Odporúčanie partnera alebo doplnku podľa úsudku lekára',
 ];
 const NEOBSTOJI = [
     'Poplatok za vyšetrenie či predpis, ktoré hradí poisťovňa, aj pri obezite',
-    'Provízia lekárovi za odporúčanie doplnku, lieku alebo partnera',
     'Propagácia konkrétneho lieku verejnosti',
     'Zdravotné tvrdenia o doplnkoch nad rámec povolených',
     'Objednanie k lekárovi podmienené programom',
@@ -534,7 +533,7 @@ export default function SamoplatcovskeContent() {
                 { label: 'Databáza pacientov', text: 'Kedy sa kartotéka mení na aktívum.', href: '/blog/databaza-pacientov-aktivum' },
                 { label: 'Ordinačný index', text: 'Mapa ambulancie a plán ďalších krokov.', href: '/ordinacny-index' },
             ]}
-            legal={"Ceny v príkladoch pochádzajú z verejných cenníkov a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Základné vyšetrenie a liečbu obezity hradí poisťovňa; platený program musí obsahovať služby nad jej rámec. Lekár za odporúčanie doplnku, lieku ani partnera neberie províziu. Konkrétne lieky ani doplnky so zdravotnými tvrdeniami sa verejnosti nepropagujú. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju. Komerčné poistenie: " + FINANCE_DISCLOSURE}
+            legal={"Ceny v príkladoch pochádzajú z verejných cenníkov a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Základné vyšetrenie a liečbu obezity hradí poisťovňa; platený program musí obsahovať služby nad jej rámec. Konkrétne lieky ani doplnky so zdravotnými tvrdeniami sa verejnosti nepropagujú. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju. Komerčné poistenie: " + FINANCE_DISCLOSURE}
             cta={{
                 title: 'Zostavme váš program',
                 description: 'Prejdeme váš kmeň, kapacitu a ceny. Navrhneme program a ukážeme, aký príjem z balíčkov môže priniesť. 30 minút, bezplatne a nezáväzne.',
