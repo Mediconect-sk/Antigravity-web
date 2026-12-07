@@ -4,6 +4,8 @@
 
 **Prečo:** odporúčanie štúdie „Samoplatcovské služby v slovenskej ambulancii“ (29. 11. 2026) a Viktorov pokyn 7. 12. 2026 pripraviť náhľad.
 
+Článok „Kedy sa databáza pacientov mení z kartotéky na aktívum“ odkazuje v sekcii o službách mimo poisťovne na novú stránku (namiesto Efektívnej ambulancie), aby odkaz išiel na web spolu so stránkou.
+
 **Pozor na:** ceny Mediconectu (290 € / 790 €) ani rozpočty na reklamu sa nezverejňujú – v štúdii sú to hypotézy. Čísla v modeli sú zo štúdie (35 € / 18 €, 95 € / 40 €, 20 návštev).
 
 **Dotknuté súbory:** `src/app/(marketing)/business-partner/samoplatcovske-sluzby/`, `src/lib/seo.ts`, `src/app/llms.txt/route.ts`, `src/app/(marketing)/business-partner/efektivna-a-ziskova-ambulancia/Content.tsx`.
