@@ -4,6 +4,8 @@
 
 **Prečo**: Podklad od Viktora (lead magnet KMEŇ, LinkedIn 9. 12. 2026). Na webe sa „napíšte mi slovo KMEŇ“ nedá – formulár konzultácie nemá voľný text, preto vlastná téma, ktorá sa v CRM zapíše do `potreba_detail.tema = databaza`.
 
+**Doplnené 7. 12. 2026 (4):** prípadová štúdia z článku vyradená (na pokyn Viktora), ostal len odkaz na `/sluzby/databaza-pacientov-a-jej-aktivacia#pripadova-studia`; úvodný obrázok a obrázok na zdieľanie prekreslené vo svetlom brande, aby sa neopakoval tmavý motív.
+
 **Doplnené 7. 12. 2026 (3):** do sekcie o Ordevii edukačné e-maily (modul kampaní), komunikácia cez Správy v aplikácii, automatická žiadosť o recenziu a odbremenenie sestry; grafika rozšírená o krok „Po návšteve“. Bez čísel o úspore telefonátov (ORDEVIA.md, časť 5).
 
 **Doplnené 7. 12. 2026 (2):** nový nadpis „Kedy sa databáza pacientov mení z kartotéky na aktívum“ (URL bez zmeny), sekcia o príjmoch zo služieb mimo poisťovne podľa štúdie Samoplatcovské služby v slovenskej ambulancii (ceny z prieskumu cenníkov, modelový príspevok 17 €, pravidlá platiteľa, odkaz na mimoriadnu správu VOP) a záverečná sekcia „Ako to súvisí s Ordeviou“ s grafikou `ordevia-od-kontaktu-k-navsteve.webp` – len tvrdenia z tabuľky 4 v ORDEVIA.md (platby Ordevia nerobí, pripomienky kontrol a prevencie sa jej nepripisujú).
