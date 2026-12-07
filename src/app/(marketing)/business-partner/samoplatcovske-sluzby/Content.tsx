@@ -2,7 +2,9 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import PillarPage from '@/components/PillarPage';
+import PrijmyMapa from '@/components/PrijmyMapa';
 import {
     Building2, FileText, Activity, HeartPulse, Plane, Droplet, Handshake, Wallet,
     Check, X, Search, CalendarCheck, Mail, Stethoscope, Repeat, ArrowRight,
@@ -275,6 +277,28 @@ function OrdeviaConect() {
                     ))}
                 </div>
 
+                <div className="mt-12 grid md:grid-cols-2 gap-8 items-center">
+                    <div className="flex justify-center gap-5">
+                        {[
+                            { src: '/images/samoplatcovske/conect-vyber-sluzby.webp', alt: 'Ordevia Conect: pacient si vyberá službu pri online objednaní' },
+                            { src: '/images/samoplatcovske/conect-moja-cesta.webp', alt: 'Ordevia Conect: Moja cesta s potvrdeným termínom a prípravou na návštevu' },
+                        ].map((ph, i) => (
+                            <div key={ph.src} className={`relative w-[44%] max-w-[220px] rounded-[2rem] border-[6px] border-[#041D2C] overflow-hidden shadow-2xl bg-[#fff] ${i === 1 ? 'mt-10' : ''}`} style={{ aspectRatio: '390 / 844' }}>
+                                <Image src={ph.src} alt={ph.alt} fill sizes="220px" className="object-cover object-top" />
+                            </div>
+                        ))}
+                    </div>
+                    <div>
+                        <span className="text-teal text-xs font-bold uppercase tracking-widest font-kanit">V aplikácii pacienta</span>
+                        <h3 className="text-2xl font-bold font-kanit mt-2 mb-4">Služba, termín a príprava v jednom telefóne</h3>
+                        <ul className="space-y-3 font-stolzl text-white/70">
+                            <li className="flex gap-3"><Check size={18} className="text-teal shrink-0 mt-0.5" /><span>Pacient vyberie ambulanciu, službu a voľný termín, bez telefonátu.</span></li>
+                            <li className="flex gap-3"><Check size={18} className="text-teal shrink-0 mt-0.5" /><span>V „Mojej ceste“ vidí, kde v procese je, a pokyny pred návštevou.</span></li>
+                            <li className="flex gap-3"><Check size={18} className="text-teal shrink-0 mt-0.5" /><span>Tím vidí rezerváciu v Ordevia CRM a vie, odkiaľ pacient prišiel.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
                 <div className="mt-12">
                     <p className="text-center font-kanit text-xl font-semibold mb-6">Sekcia „Pre dlhší život“ na domovskej obrazovke pacienta</p>
                     <div className="grid md:grid-cols-3 gap-4">
@@ -310,6 +334,7 @@ function OrdeviaConect() {
 function Extra() {
     return (
         <>
+            <PrijmyMapa />
             <Ekonomika />
             <OrdeviaConect />
         </>
@@ -321,6 +346,7 @@ export default function SamoplatcovskeContent() {
         <PillarPage
             breadcrumbs={trail('/business-partner/samoplatcovske-sluzby')}
             badge="Business partner · Samoplatcovské služby"
+            image={{ src: '/images/business-partner/samoplatcovske-sluzby.webp', alt: 'Lekár meria pacientke tlak v ambulancii' }}
             title="Príjmy ambulancie, ktoré neurčuje poisťovňa"
             subtitle="Sedem služieb, ktoré môžete poskytovať navyše, s cenami zo slovenských cenníkov. A cesta, ktorou ich pacient nájde a objedná v aplikácii Ordevia Conect."
             lead={<SedemZdrojov />}
