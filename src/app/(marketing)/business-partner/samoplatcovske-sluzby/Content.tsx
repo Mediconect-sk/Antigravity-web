@@ -133,8 +133,8 @@ function PrecoHmotnost() {
 /* ---------- 2. Cesta pacienta: sedem služieb ---------- */
 
 // Obrázky: diagnostika, doplnky a partneri sú fotky, ktoré web už používa
-// (public/images/affiliate, business-partner); liečba obezity a výživové poradenstvo
-// sú z Viktorovej prezentácie Zdravá hmotnosť. Infúzna terapia: Unsplash, Marcelo Leal,
+// (public/images/affiliate, business-partner); liečba obezity, výživové poradenstvo
+// a pohybová terapia sú z Viktorových prezentácií. Infúzna terapia: Unsplash, Marcelo Leal,
 // photo-1516574187841-cb9cc2ca948b (licencia Unsplash). InfuziaObrazok ostáva ako náhrada.
 type Zastavka = { img?: string; alt: string; title: string; text: string; note: string; soon?: boolean };
 
@@ -142,10 +142,10 @@ const CESTA_PACIENTA: Zastavka[] = [
     { img: '/images/affiliate/diagnostika.webp', alt: 'Laboratórium so skúmavkami a mikroskopom', title: 'Diagnostika', text: 'Vstupné vyšetrenie a laboratórium na začiatku programu aj počas neho. Balíček vyšetrení na žiadosť pacienta.', note: 'balíček od 35 € + laboratórium' },
     { img: '/images/samoplatcovske/liecba-obezity.webp', alt: 'Zeleninový šalát, jablká a krajčírsky meter', title: 'Liečba obezity', text: 'Program na 3 alebo 6 mesiacov: úvodná konzultácia, plán a kontroly u lekára. Aj sprevádzanie farmakoterapie, ktorú pacient hradí sám.', note: 'obsah a cenu určuje lekár' },
     { img: '/images/samoplatcovske/vyzivove-poradenstvo.webp', alt: 'Nutričná terapeutka sa rozpráva s pacientkou', title: 'Výživové poradenstvo', text: 'Stretnutia s nutričným terapeutom z partnerskej siete Mediconectu. Ambulancia ho nemusí zamestnať.', note: 'na trhu 75 € vstup · 40 € kontrola' },
+    { img: '/images/samoplatcovske/pohybova-terapia.webp', alt: 'Muž na prechádzke v parku', title: 'Pohybová terapia', text: 'Plán pohybu prispôsobený zdravotnému stavu a hmotnosti pacienta, s fyzioterapeutom alebo trénerom.', note: 'na trhu 50 € vstup · 40 € ďalšia terapia' },
     { img: '/images/affiliate/produkty.webp', alt: 'Fľaštičky s doplnkami výživy a zelené listy', title: 'Doplnky výživy', text: 'Overené doplnky od zmluvného dodávateľa. Pacient si ich objedná sám, ambulancia nič neskladuje.', note: 'bez práce pre ambulanciu' },
     { img: '/images/samoplatcovske/infuzna-terapia.webp', alt: 'Infúzny vak na stojane', title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', note: '30 – 200 €' },
     { img: '/images/business-partner/financovanie-podnikania.webp', alt: 'Podpis zmluvy pri stole', title: 'Komerčné poistenie', text: 'Pripoistenie a financovanie liečby pre pacienta. Rieši ho Mediconect ako registrovaný finančný agent, ambulancia s tým nemá prácu.', note: 'mimo ambulancie' },
-    { img: '/images/affiliate/uvod.webp', alt: 'Podanie rúk pri stole', title: 'Overení partneri', text: 'Služby, ktoré ambulancia sama neposkytuje. Partnerov vyberá lekár, podmienky sú písomné a vopred.', note: 'zmluvy drží Mediconect', soon: true },
 ];
 
 function InfuziaObrazok() {
@@ -204,7 +204,7 @@ function CestaPacienta() {
                     })}
                 </ol>
                 <p className="text-xs text-white/45 font-stolzl mt-8 text-center">
-                    Ceny: verejný cenník polikliniky (nutričná konzultácia, november 2026) a anonymizovaný cenník všeobecnej ambulancie (9/2026). Konečné ceny určuje cenník ambulancie.
+                    Ceny: verejné cenníky polikliniky (nutričná konzultácia) a fyzioterapie (november 2026) a anonymizovaný cenník všeobecnej ambulancie (9/2026). Konečné ceny určuje cenník ambulancie.
                 </p>
             </div>
         </section>
@@ -494,7 +494,7 @@ export default function SamoplatcovskeContent() {
             breadcrumbs={trail('/business-partner/samoplatcovske-sluzby')}
             badge="Business partner · Samoplatcovské služby"
             title="Príjmy ambulancie, ktoré neurčuje poisťovňa"
-            subtitle="Diagnostika, liečba obezity, výživové poradenstvo, doplnky výživy, infúzna terapia a komerčné poistenie v jednom programe. Lekár vedie liečbu. Terapeuta, partnerov, zmluvy a aplikáciu zabezpečíme my."
+            subtitle="Diagnostika, liečba obezity, výživové poradenstvo, pohybová terapia, doplnky výživy, infúzna terapia a komerčné poistenie v jednom programe. Lekár vedie liečbu. Terapeuta, partnerov, zmluvy a aplikáciu zabezpečíme my."
             lead={<Lead />}
             intro={{
                 heading: <>Netreba viac pacientov. Treba <span className="text-gradient">program, v ktorom ostanú.</span></>,
