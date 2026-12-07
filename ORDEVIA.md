@@ -161,6 +161,8 @@ aplikácie nie je, princíp áno (`ordevia-app/src/app/objednavka/hotovo/page.ts
 | Web kliniky s obsahom z databázy; ordinačné hodiny, výnimky (dovolenky), telefón a odkaz sa po prepojení s Profilom firmy v Google prenášajú aj tam (voliteľné, prepojenie robí majiteľ profilu) | ✅ | `ordevia-app/src/lib/moduly.ts` (`WEB`), `ordevia-app/src/lib/google-profil/pravidla.ts` (`POLIA_SYNCHRONIZACIE`) — overené 24. 11. 2026 |
 | CRM: obrazovka Web – návštevníci, zobrazenia, najnavštevovanejšie stránky, zdroje návštev, kontakty z webu; sekcie Google vyhľadávanie a Profil v Google (pri zapnutom module); každý pondelok automatická týždenná správa o webe v CRM. Platí pre web napojený do CRM | ✅ | `ordevia-app/src/app/(crm)/crm/web/page.tsx`, `ordevia-app/src/lib/web-sprava.ts`; migrácie 316, 318, 319, 334 APPLIED na produkcii — overené 24. 11. 2026 |
 | Conect: voľné termíny v aplikácii sa počítajú rovnako ako pri objednaní na webe | ✅ | migrácia 351 (`connect_volne_terminy`) APPLIED na produkcii 17. 11. 2026 — overené 24. 11. 2026 |
+| CRM: wishmailing – priania pacientom k narodeninám a meninám | ✅ | `ordevia-app/src/lib/wishmailing.ts`, `wishmailing-cron.ts`, obrazovka `/crm/wishmailing` — overené 7. 12. 2026 |
+| CRM: zber súhlasov (vlastný kód / formulár pre kliniku) a evidencia súhlasov | ✅ | obrazovky `/crm/zber-suhlasov`, `/crm/suhlasy` — overené 7. 12. 2026 |
 | CRM moduly podľa klienta: e-mailové kampane (segmenty len s platným súhlasom), sociálne siete (príspevky LinkedIn/Facebook/Instagram so schvaľovaním), web kliniky, výberové konania (nábor a HR) | ✅ v kóde (zapnutie podľa klienta) | `ordevia-app/src/lib/moduly.ts` (`KAMPANE`, `SOCIAL`, `WEB`, `NABOR`) — overené 20. 11. 2026 |
 
 ## 5. Čo web netvrdí (a prečo)

@@ -1,0 +1,207 @@
+---
+title: "Kedy sa databáza pacientov mení z kartotéky na aktívum"
+seoTitle: "Kedy sa databáza pacientov mení z kartotéky na aktívum"
+description: "Päť podmienok, kedy je kartotéka aktívom: pripomienky kontrol, prevencia, príjmy zo služieb, ktoré poisťovňa nehradí a úloha aplikácie Ordevia."
+date: 2026-12-07
+updated: 2026-12-07
+author: viktor-struhar
+category: email-a-databaza
+format: navod
+tags: [Databáza pacientov, Pripomienky, Prevencia, E-mail marketing, GDPR, Hodnota praxe]
+cover: /images/blog/databaza-pacientov-aktivum/cover.webp
+indexVariant: majetok
+faq:
+  - q: "Čo znamená, že databáza pacientov je aktívum?"
+    a: "Databáza je aktívum, keď nečaká na pacienta, ale vedie ho: pripomína kontroly, pozýva na prevenciu a odpovedá na bežné otázky. Prináša pravidelný príjem, šetrí čas sestry a zvyšuje hodnotu praxe pri jej odovzdaní."
+  - q: "Fungujú SMS pripomienky termínov?"
+    a: "Podľa prehľadu Cochrane z ôsmich randomizovaných štúdií zvýšila SMS pripomienka účasť na termínoch z 67,8 % na 78,6 %. Účinok bol podobný ako pri telefonáte a dve štúdie uviedli o 55 až 65 % nižší náklad na jednu dostavenú návštevu."
+  - q: "Smie ambulancia posielať pacientom pripomienky podľa GDPR?"
+    a: "Pripomienka kontroly alebo prevencie je súčasť starostlivosti, obchodná ponuka smie ísť len pacientom s výslovným súhlasom. Zdravotné údaje patria podľa čl. 9 GDPR do osobitnej kategórie, preto pripomienka nenesie diagnózu ani názov vyšetrenia a nastavenie odporúčam prejsť so zodpovednou osobou."
+  - q: "Ako môže databáza pacientov zvýšiť príjmy zo služieb, ktoré poisťovňa nehradí?"
+    a: "O službe s cenou v cenníku, napríklad o posudku či pracovnej prehliadke, sa pacient dozvie, len ak mu ju ambulancia povie. Ponuka je obchodná komunikácia, preto ide iba pacientom so súhlasom a nikdy podľa diagnózy. Čím viac pacientov má aktuálny kontakt a súhlas, tým viac z nich sa o službe dozvie. O zmysle služby rozhoduje príspevok z návštevy po odpočítaní nákladov, nie samotná cena."
+draft: false
+---
+
+**Väčšina ambulancií má v systéme stovky až tisíce pacientov, s ktorými od poslednej návštevy nikto neprehovoril. To je kartotéka. Tá istá databáza sa dá nastaviť tak, aby sama pripomínala kontroly, viedla pacientov k prevencii a odpovedala na bežné otázky. Potom je z nej aktívum: prináša pravidelný príjem z hradenej starostlivosti aj zo služieb, ktoré poisťovňa nehradí, šetrí čas sestry a zvyšuje hodnotu praxe.**
+
+<Callout kind="answer">
+Najväčšia rezerva ambulancie nie je v nových pacientoch, ale v tých, ktorých už má. **Pripomienky kontrol, cielená prevencia a overené odpovede medzi návštevami** vrátia pacientov do ambulancie bez jediného nového kontaktu. A prax, ktorá má s pacientmi živý vzťah, má pri odovzdaní vyššiu hodnotu.
+</Callout>
+
+## Päť podmienok, bez ktorých to nejde
+
+Kartotéka s menom, rodným číslom a adresou je zákonná povinnosť. Je to pasívny archív: ak sa pacient rozhodne neprísť, nemáte ako ho osloviť. Aktívom sa stáva až vtedy, keď spĺňa päť podmienok.
+
+<Steps>
+<Step title="Aktuálny kontakt">Overený mobil a e-mail. Bez nich sa k pacientovi nedostane ani pripomienka, ani pozvánka.</Step>
+<Step title="Súhlas pacienta">Súhlas so zasielaním noviniek a edukačného obsahu. Pripomienka objednaného termínu je súčasť starostlivosti, všetko ostatné ide len so súhlasom.</Step>
+<Step title="Segmenty">Pacienti rozdelení podľa veku, pohlavia, poslednej návštevy a plánu kontrol, ktorý určil lekár.</Step>
+<Step title="Plán komunikácie">Pre každý druh komunikácie je jasné, kedy a akým kanálom ide k pacientovi: pripomienka termínu, pozvánka na prevenciu, pokyny pred vyšetrením, prianie k sviatku.</Step>
+<Step title="Meranie">Každý mesiac viete, koľko správ prišlo, koľko pacientov sa objednalo a koľkí naozaj prišli.</Step>
+</Steps>
+
+Ak chýba čo i len jedna podmienka, máte stále kartotéku. Ak sú splnené všetky, databáza pracuje aj vtedy, keď ambulancia nemá čas.
+
+## Kartotéka verzus aktívum
+
+Rozdiel nie je v softvéri, ale v tom, kto robí prvý krok. V kartotéke čaká ambulancia na pacienta. V aktíve ambulancia vedie pacienta podľa plánu starostlivosti.
+
+<Figure
+  src="/images/blog/databaza-pacientov-aktivum/kartoteka-vs-aktivum.webp"
+  alt="Porovnanie kartotéky a aktíva: kto začína kontakt, kontroly, prevencia, otázky mimo ordinačných hodín, príjem a hodnota pri odovzdaní praxe"
+  caption="Kartotéka čaká, aktívum vedie."
+  width={1600}
+  height={1090}
+/>
+
+## Koľko stojí spiaca databáza
+
+Najväčšia strata ambulancie nie je pacient, ktorý odišiel ku konkurencii. Je to pacient, ktorý ostal, ale neprišiel. Tri čísla to ukazujú jasne.
+
+<MetricGrid items={[
+  { value: "45,6 %", label: "dospelých Slovákov bolo na preventívnej prehliadke", description: "roky 2023–2024, NCZI" },
+  { value: "18,8 %", label: "termínov ostalo neobsadených", description: "nedostavenia, štúdia z USA" },
+  { value: "67,8 → 78,6 %", label: "účasť na termíne po SMS pripomienke", description: "prehľad Cochrane, 8 štúdií" }
+]} />
+
+**Viac ako polovica dospelých vynechá prevenciu.** Za roky 2023 a 2024 absolvovalo preventívnu prehliadku len 45,6 % dospelých Slovákov, o 1,1 percentuálneho bodu menej ako v predchádzajúcom období. Na gynekologickú prevenciu prišlo v roku 2024 len 37,1 % žien. Títo ľudia sú vo vašej databáze, poisťovňa by im prehliadku uhradila, a vo vašom kalendári nie sú.
+
+<Source href="https://www.nczisk.sk/Documents/aktuality/tlacove_spravy/2025/TS_Preventivne_prehliadky_27052025.pdf">NCZI, Záujem o preventívne prehliadky, tlačová správa, máj 2025</Source>
+
+**Prázdny termín je fixný náklad bez výkonu.** Štúdia z veteránskeho zdravotného centra v USA namerala v desiatich hlavných ambulanciách priemerne 18,8 % nedostavení a náklad 196 USD na jedného pacienta, ktorý neprišiel. Slovenské sumy sú iné, princíp je rovnaký: sestra, priestor aj prístroje sú zaplatené, aj keď kreslo ostane prázdne.
+
+<Source href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4714455/">Kheirkhah a kol., Prevalence, predictors and economic consequences of no-shows, BMC Health Services Research, 2016</Source>
+
+**Pripomienka funguje a je lacná.** Prehľad Cochrane z ôsmich randomizovaných štúdií ukázal, že SMS pripomienka zvýšila účasť na termínoch zo 67,8 % na 78,6 %. Účinok bol podobný ako pri telefonáte sestry a dve štúdie uviedli, že náklad na jednu dostavenú návštevu bol o 55 až 65 % nižší.
+
+<Source href="https://pubmed.ncbi.nlm.nih.gov/24310741/">Gurol-Urganci a kol., Mobile phone messaging reminders for attendance at healthcare appointments, Cochrane, 2013</Source>
+
+Záver je jednoduchý: rezerva nie je v nových pacientoch, ale v systéme, ktorý vráti do ambulancie tých, ktorých už máte.
+
+<Quote by="PhDr. Víťazoslav Struhár">Máte kmeň 2 000 pacientov? Potom ste vlastníkom firmy s 2 000 zákazníkmi a staráte sa nielen o ich zdravie, ale aj o ich spokojnosť a vernosť.</Quote>
+
+Ako jeden edukačný e-mail zvýšil u nášho klienta rezervácie na preventívne prehliadky, ukazuje [prípadová štúdia](/sluzby/databaza-pacientov-a-jej-aktivacia#pripadova-studia) na stránke o aktivácii databázy pacientov.
+
+## Tri páky: pripomienky, prevencia, odpovede medzi návštevami
+
+Tri nástroje spájame do jedného kolobehu. Pacient po návšteve nevypadne zo systému, ale dostane ďalší krok.
+
+<Figure
+  src="/images/blog/databaza-pacientov-aktivum/kolobeh-pacienta.webp"
+  alt="Kolobeh pacienta: návšteva v ambulancii, pripomienka kontroly, prevencia podľa profilu a overené odpovede medzi návštevami, v strede pacient"
+  caption="Každý kontakt vedie pacienta späť do ambulancie."
+  width={1600}
+  height={1060}
+/>
+
+**Pripomienky kontrol.** Lekár raz určí, kedy má pacient prísť na kontrolu. Pacient dostane v správnom čase pripomienku s možnosťou objednať sa. Sestra netelefonuje, pacient nezabudne.
+
+**Prevencia podľa profilu.** Databáza vie, komu prehliadka chýba: každému dospelému preventívna prehliadka raz za dva roky, žene od 40 rokov preventívna mamografia. Pozvánka odíde cielene, nie hromadne.
+
+**Virtuálna sestrička.** Na otázky typu „môžem pred odberom piť kávu?“ či „kedy sú výsledky?“ odpovie [AI asistent](/sluzby/umela-inteligencia-pre-ambulanciu) textom, ktorý schválil lekár, aj mimo ordinačných hodín. Čo vyžaduje človeka, odovzdá recepcii. Ranný telefón sa upokojí a pacient nehľadá odpovede na internete.
+
+**Vzťah aj mimo ambulancie.** Prianie k narodeninám alebo meninám je kontakt, ktorý nenesie faktúru ani diagnózu, len pozornosť. Pacient cíti, že ho lekár vníma ako človeka, nie ako číslo v kartotéke. A jeden e-mail o zmene ordinačných hodín ušetrí sestre kopu telefonátov.
+
+## Modelový príklad: ambulancia s 1 500 pacientmi
+
+Veľká ambulancia všeobecného lekára má 1 500 registrovaných dospelých pacientov. Ak platí celoslovenský priemer, 816 z nich za posledné dva roky na preventívnej prehliadke nebolo.
+
+<Figure
+  src="/images/blog/databaza-pacientov-aktivum/modelovy-vypocet.webp"
+  alt="Modelový výpočet: z 1 500 dospelých pacientov 816 bez prevencie, 653 s platným kontaktom a 163 príde po cielenej pripomienke"
+  caption="Modelový výpočet, nie údaje konkrétnej ambulancie."
+  width={1600}
+  height={1020}
+/>
+
+Výpočet pracuje s dvoma predpokladmi: 80 % pacientov má v systéme platný kontakt a na cielenú pozvánku zareaguje štvrtina z nich. Aj pri takto opatrnom odhade pribudne 163 prehliadok, ktoré poisťovňa uhradí, bez jediného nového pacienta. K tomu sa pridá menej vynechaných kontrol a každý zachytený nález, ktorý by inak prišiel neskoro.
+
+## Databáza a príjmy zo služieb, ktoré poisťovňa nehradí
+
+Ambulancia nežije len z platieb poisťovne. Pracovné prehliadky pre zamestnávateľov, posudky na konkrétny účel, ako je vodičský preukaz, a u špecialistov napríklad dermatoskopia, záťažové vyšetrenie či fyzioterapia mimo hradeného rozsahu majú cenu v cenníku ambulancie. Takýto príjem neobmedzuje limit zmluvy s poisťovňou.
+
+<MetricGrid items={[
+  { value: "30 €", label: "medián ceny pracovnej prehliadky", description: "39 cenníkov z dvoch krajov, rozpätie 15–55 €" },
+  { value: "40 € / 25 €", label: "posudok na vodičský preukaz", description: "medián v Bratislavskom a Banskobystrickom kraji" },
+  { value: "17 €", label: "príspevok z jednej návštevy", description: "modelový príklad: cena 35 €, priame náklady 18 €" }
+]} />
+
+Ceny pochádzajú z nášho novembrového prieskumu verejných cenníkov ambulancií. Tá istá služba stojí v jednom kraji o polovicu viac ako v druhom, preto sa cena porovnáva s okolím, nepreberá sa.
+
+**Najprv pravidlá, potom ponuka.** Za plne hradený výkon pacient neplatí a formulácia „na vlastnú žiadosť“ sama osebe oprávnenie na poplatok nevytvára. Pri každej službe musí byť jasné, kto ju platí: pacient, zamestnávateľ, športový klub, alebo čiastočne poisťovňa. Ambulancia cenník zverejňuje a jeho zmeny oznamuje samosprávnemu kraju. Priamym platbám pacientov sa v roku 2026 venoval aj verejný ochranca práv v mimoriadnej správe.
+
+<Source href="https://vop.gov.sk/wp-content/uploads/2026/04/Mimoriadna-sprava_poplatky_final_-26-04-2026.pdf">Verejný ochranca práv, mimoriadna správa o priamych úhradách pacientov, apríl 2026</Source>
+
+**Rozhoduje príspevok, nie cena.** Pracovná prehliadka za 35 € pri práci lekára, sestry a materiáli za 18 € nechá ambulancii 17 €. Pri 20 návštevách mesačne je to 340 €. Až toto číslo povie, či sa služba ambulancii oplatí. Ak je kalendár plný, treba odpočítať aj výkon, ktorý nový termín vytlačí. Výber služby a výpočet robíme v rámci [Efektívnej ambulancie](/business-partner/efektivna-a-ziskova-ambulancia).
+
+**Prečo to bez kompletnej databázy nejde.** Pacient sa o službe dozvie, len ak mu ju ambulancia povie. Ponuka platenej služby je obchodná komunikácia: ide iba pacientom so súhlasom, oddelene od pripomienok starostlivosti a nikdy podľa diagnózy. Ak má ambulancia aktuálny kontakt a súhlas od tretiny kartotéky, dve tretiny pacientov sa o novej službe nedozvedia nikdy. Kompletná databáza je preto podmienkou, nie doplnkom. A úspech sa meria dokončenou a uhradenou návštevou, nie počtom otvorených e-mailov.
+
+## Hranice: GDPR, etika a dôvera pacienta
+
+Databáza je aktívum len dovtedy, kým jej pacient dôveruje. Preto staviame na troch pravidlách.
+
+- **Starostlivosť nie je reklama.** Pripomienka kontroly alebo prevencie je súčasť starostlivosti. Akákoľvek obchodná ponuka (samoplatcovský program, doplnková služba) ide len pacientom, ktorí na ňu dali výslovný súhlas.
+- **Zdravotné údaje sú osobitná kategória.** Podľa čl. 9 GDPR si vyžadujú prísnejší režim: šifrovanie, prístup len pre oprávnené osoby, záznam o spracúvaní. V SMS ani v e-maile preto nie je diagnóza ani názov vyšetrenia, len ambulancia, dátum a čas. Nastavenie odporúčam vždy prejsť so zodpovednou osobou (DPO, angl. Data Protection Officer).
+- **Virtuálna sestrička nediagnostikuje.** Odpovedá textami, ktoré schválil lekár, a všetko mimo nich posúva späť do ambulancie. Pacient vie, že komunikuje s automatom.
+
+Pacient sa má cítiť videný, nie evidovaný. Menej Doktora Googla, viac dôvery v lekára, ktorého pozná.
+
+## Databáza a hodnota praxe
+
+Pre mnohých lekárov je ambulancia najväčšie aktívum, ktoré vlastnia. Jej cenu pri odovzdaní neurčuje počet registrovaných mien, ale to, koľko z nich sa reálne vracia.
+
+Kupujúci alebo nástupca platí za predvídateľnosť. Prax, ktorá vie ukázať pravidelné kontroly, vysokú účasť na prevencii a nízky podiel vynechaných termínov, má stabilný a doložiteľný príjem. Prax s rovnako veľkou, no spiacou databázou predáva prísľub.
+
+Práve tu sa marketing stretáva so správou majetku. Systém, ktorý dnes vracia pacientov do ambulancie, zajtra zvyšuje hodnotu toho, čo budete [odovzdávať](/business-partner/predaj-kmena-a-praxe), a tým aj váš budúci kapitál po skončení praxe.
+
+## Ako začať
+
+Prvý krok netrvá týždne. Stačí poznať čísla, ktoré už vo vašom systéme sú.
+
+<Steps>
+<Step title="Audit databázy">Koľko pacientov je aktívnych, koľkí neprišli viac ako 18 mesiacov a koľkí majú prevenciu po termíne.</Step>
+<Step title="Segmentácia a plán kontaktov">Skupiny podľa veku, typu kontroly a plánu starostlivosti, ku každej frekvencia a kanál.</Step>
+<Step title="Automatizácia">Pripomienky kontrol, preventívne kampane a edukačné e-maily bežia bez práce sestry.</Step>
+<Step title="Odpovede a meranie">Virtuálna sestrička na časté otázky a mesačný prehľad: účasť, vynechané termíny, návratnosť.</Step>
+</Steps>
+
+<KonzultaciaCta
+  title="Akú hodnotu ukrýva vaša databáza?"
+  button="Chcem audit databázy"
+  secondaryLabel="Ako aktivujeme databázu pacientov"
+  secondaryHref="/sluzby/databaza-pacientov-a-jej-aktivacia"
+>
+Pripravím vám audit potenciálu vašej pacientskej databázy: koľko pacientov je aktívnych, komu chýba prevencia a čo by mohli priniesť pripomienky. V konzultácii stačí zvoliť tému „Chcem vrátiť pacientov z vlastnej databázy“.
+</KonzultaciaCta>
+
+## Ako to súvisí s Ordeviou
+
+Všetko, čo tento článok opisuje, potrebuje jedno miesto, kde sa databáza drží v poriadku. Na to sme postavili Ordeviu: CRM pre tím ambulancie a aplikáciu Ordevia Conect pre pacienta.
+
+<Figure
+  src="/images/blog/databaza-pacientov-aktivum/ordevia-od-kontaktu-k-navsteve.webp"
+  alt="Od kontaktu po recenziu: kontakt a súhlas, ponuka služby, objednanie, žiadosť o recenziu, správy v aplikácii a meranie v Ordevii, návšteva a platba v ambulancii"
+  caption="Ordevia drží databázu, súhlasy, objednanie aj komunikáciu. Výkon, cenu a doklad má ambulancia."
+  width={1600}
+  height={1254}
+/>
+
+**Kontakt a súhlas.** Ordevia zbiera súhlasy cez formulár ambulancie a eviduje ich v CRM. Pacient ich vidí a mení vo svojom profile v aplikácii.
+
+**Ponuka len tým, ktorí smú.** E-mailová kampaň ide iba na segment s platným súhlasom. Pripomienka objednaného termínu a priania k narodeninám či meninám bežia samostatne, mimo obchodnej ponuky.
+
+**Objednanie bez bariéry.** Pacient sa objedná online bez registrácie, dostane potvrdenie e-mailom a pokyny pred vyšetrením, ktoré schválila ambulancia. Keď nie je voľný termín, zapíše sa na čakaciu listinu.
+
+**Edukácia medzi návštevami.** Cez modul kampaní posiela ambulancia aj edukačné e-maily, napríklad ako sa pripraviť na preventívnu prehliadku alebo čo priniesť na prvú návštevu. Aj tie idú len pacientom s platným súhlasom.
+
+**Komunikácia cez aplikáciu.** Pacient napíše ambulancii do Správ v aplikácii Ordevia Conect namiesto telefonátu. Vidí typický čas odpovede a stav svojej požiadavky: nová, v riešení, vybavená. V CRM má každá požiadavka riešiteľa a termín odpovede, takže sa nič nestratí medzi smenami. Správy nie sú určené na akútne stavy, na tie aplikácia odkazuje na 155 a 112.
+
+**Automatizované recenzie.** Po vybavenom termíne odíde pacientovi automatický e-mail so žiadosťou o recenziu. Čas odoslania, predmet aj text nastavuje ambulancia a môže ho obmedziť na vybrané služby. Prečo na recenziách záleží, píšeme v článku o [recenziách ambulancie](/blog/recenzie-ambulancie).
+
+**Odbremenená sestra.** Otázky prichádzajú písomne a rovno k človeku, ktorý ich vybaví. Objednanie, potvrdenie a pripomienka termínu bežia samy a o recenziu netreba nikoho prosiť ručne. Sestra má viac času na pacientov v ambulancii a menej na telefón. Koľko telefonátov to ušetrí v konkrétnej ambulancii, odmeriame v pilote.
+
+**Meranie.** CRM ukazuje reporty a návratnosť. Pri napojenom webe aj to, odkiaľ pacienti prišli.
+
+<OrdeviaCta title="Databáza, súhlasy, objednanie a komunikácia na jednom mieste">
+Pozrite si CRM Ordevia na fiktívnej klinike. Prístup do ukážky je zadarmo.
+</OrdeviaCta>

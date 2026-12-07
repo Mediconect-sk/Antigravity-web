@@ -118,6 +118,26 @@ export const TEMY: Tema[] = [
     ],
   },
   {
+    // Článok „Databáza pacientov je aktívum, nie kartotéka“ (7. 12. 2026) vedie sem audit potenciálu databázy (KMEŇ).
+    value: "databaza",
+    label: "Chcem vrátiť pacientov z vlastnej databázy",
+    ikona: "repeat",
+    potreba: "zlepsenie_chodu",
+    otazky: [
+      {
+        id: "velkost_databazy",
+        text: "Koľko pacientov máte približne v databáze?",
+        volby: [
+          { value: "do_1000", label: "Do 1 000" },
+          { value: "1000_az_3000", label: "1 000 až 3 000" },
+          { value: "viac_ako_3000", label: "Viac ako 3 000" },
+          { value: "neviem", label: "Neviem to presne povedať" },
+        ],
+      },
+      VEK_PRAXE,
+    ],
+  },
+  {
     value: "web_online",
     label: "Web, Google a online objednávanie",
     ikona: "lupa",
