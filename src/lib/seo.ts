@@ -405,11 +405,11 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/business-partner/samoplatcovske-sluzby": {
         label: "Samoplatcovské služby",
-        title: "Príjmy ambulancie mimo poisťovne – samoplatcovské služby",
+        title: "Príjmy ambulancie mimo poisťovne – liečba obezity a výživa",
         description:
-            "Sedem zdrojov príjmu mimo poisťovne s cenami zo slovenských cenníkov, čo obstojí a čo nie, kalkulačka potenciálu a ako službu pacient objedná v Ordevia Conect.",
+            "Program liečby obezity s nutričným terapeutom zo siete, výživové poradenstvo, infúzna terapia, doplnky výživy a overení partneri. Pravidlá, kalkulačka potenciálu a objednanie v Ordevia Conect.",
         parent: "/business-partner",
-        serviceName: "Rozvoj samoplatcovských služieb ambulancie",
+        serviceName: "Program liečby obezity a výživy pre ambulancie",
         priority: 0.7,
         changeFrequency: "monthly",
     },

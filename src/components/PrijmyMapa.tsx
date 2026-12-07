@@ -1,8 +1,8 @@
 import Ikona from '@/components/Ikona';
 
 /**
- * Mapa vzťahov pre stránku Samoplatcovské služby: kto službu platí (vľavo),
- * ambulancia v strede a kadiaľ služba ide k pacientovi (vpravo, Ordevia).
+ * Mapa vzťahov pre stránku Samoplatcovské služby: čo dostane pacient (vľavo),
+ * ambulancia v strede a kto to zabezpečí (vpravo: terapeut, Ordevia, partneri).
  * Rovnaký vizuálny jazyk ako PartnerDiagram: tmavý podklad, farby priamo
  * (na webe je `white` tmavý atrament). Desktop: SVG čiary + HTML popisky
  * v percentách (viewBox 1000 × 560). Mobil: dva zoznamy pod sebou.
@@ -17,17 +17,17 @@ const TEXT = '#FAFAF8';
 type Uzol = { icon: string; title: string; text: string; y: number; soon?: boolean };
 
 const PLATITELIA: Uzol[] = [
-    { icon: 'users', title: 'Pacient', text: 'posudky, diagnostika, programy', y: 110 },
-    { icon: 'briefcase', title: 'Zamestnávateľ', text: 'pracovné prehliadky v blokoch', y: 225 },
-    { icon: 'target', title: 'Športový klub', text: 'prehliadky a potvrdenia', y: 340 },
-    { icon: 'shield', title: 'Komerčná poisťovňa', text: 'správy a vyšetrenia na objednávku', y: 455 },
+    { icon: 'heart', title: 'Liečba obezity', text: 'program na 3 alebo 6 mesiacov u lekára', y: 110 },
+    { icon: 'compass', title: 'Výživové poradenstvo', text: 'stretnutia s nutričným terapeutom', y: 225 },
+    { icon: 'stethoscope', title: 'Infúzna terapia', text: 'na žiadosť, po posúdení lekárom', y: 340 },
+    { icon: 'gift', title: 'Doplnky výživy', text: 'pacient si objedná sám, bez provízie', y: 455, soon: true },
 ];
 
 const CESTA: Uzol[] = [
-    { icon: 'lupa', title: 'Web ambulancie', text: 'služba, cena a podmienky', y: 110 },
-    { icon: 'telefon', title: 'Ordevia Conect', text: 'objednanie online, pripomienka, príprava', y: 225 },
-    { icon: 'bar', title: 'Ordevia CRM', text: 'dopyty, rezervácie, návratnosť', y: 340 },
-    { icon: 'repeat', title: 'Návrat pacienta', text: 'pozvánka na prevenciu', y: 455, soon: true },
+    { icon: 'users', title: 'Nutričný terapeut', text: 'z partnerskej siete Mediconectu', y: 110 },
+    { icon: 'telefon', title: 'Ordevia Conect', text: 'kalkulačka, objednanie, program', y: 225 },
+    { icon: 'bar', title: 'Ordevia CRM', text: 'rezervácie, pripomienky, kampane', y: 340 },
+    { icon: 'handshake', title: 'Overení partneri', text: 'písomné podmienky vopred', y: 455, soon: true },
 ];
 
 const CX = 500;
@@ -66,9 +66,9 @@ export default function PrijmyMapa() {
                     <div className="relative px-6 lg:px-10">
                         <div className="max-w-3xl mb-10">
                             <span className="text-sm font-bold uppercase tracking-widest block mb-3 font-kanit" style={{ color: ACCENT }}>Mapa vzťahov</span>
-                            <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4" style={{ color: TEXT }}>Kto službu platí a kadiaľ ide k pacientovi</h2>
+                            <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4" style={{ color: TEXT }}>Ambulancia lieči. Zvyšok zabezpečia partneri.</h2>
                             <p className="font-stolzl leading-relaxed" style={{ color: 'rgba(250,250,248,0.7)' }}>
-                                Každý platiteľ potrebuje inú cenu, doklad aj ponuku. Cesta k pacientovi je však vždy rovnaká a vedie cez Ordeviu.
+                                Lekár rozhoduje o liečbe, predáva a fakturuje. Terapeuta, aplikáciu a zmluvy s partnermi dodá Mediconect, bez nového personálu.
                             </p>
                         </div>
 
@@ -95,12 +95,11 @@ export default function PrijmyMapa() {
 
                             <div className="absolute -translate-x-1/2 -translate-y-1/2 text-center w-[15%]" style={pct(CX, CY)}>
                                 <p className="font-kanit font-semibold text-lg leading-tight" style={{ color: TEXT }}>Vaša ambulancia</p>
-                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>7 zdrojov príjmu
-                                    <br />vlastný cenník</p>
+                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>predáva a fakturuje</p>
                             </div>
 
-                            <p className="absolute text-xs uppercase tracking-widest font-kanit font-bold" style={{ ...pct(LX, 30), transform: 'translateX(-100%)', color: ACCENT }}>Kto platí</p>
-                            <p className="absolute text-xs uppercase tracking-widest font-kanit font-bold" style={{ ...pct(RX, 30), color: ACCENT }}>Kadiaľ služba ide</p>
+                            <p className="absolute text-xs uppercase tracking-widest font-kanit font-bold" style={{ ...pct(LX, 30), transform: 'translateX(-100%)', color: ACCENT }}>Čo dostane pacient</p>
+                            <p className="absolute text-xs uppercase tracking-widest font-kanit font-bold" style={{ ...pct(RX, 30), color: ACCENT }}>Kto to zabezpečí</p>
 
                             {PLATITELIA.map((u) => (
                                 <div key={u.title} className="absolute -translate-y-1/2 w-[24%]" style={{ ...pct(LX, u.y), transform: 'translate(-100%, -50%)' }}>
@@ -117,15 +116,15 @@ export default function PrijmyMapa() {
                         {/* Mobil */}
                         <div className="lg:hidden grid gap-8">
                             <div>
-                                <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Kto platí</p>
+                                <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Čo dostane pacient</p>
                                 <div className="grid gap-4">{PLATITELIA.map((u) => <UzolKarta key={u.title} u={u} align="right" />)}</div>
                             </div>
                             <div className="rounded-2xl p-5 text-center" style={{ background: PANEL, border: `1px solid ${ACCENT}` }}>
                                 <p className="font-kanit font-semibold text-lg">Vaša ambulancia</p>
-                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>7 zdrojov príjmu · vlastný cenník</p>
+                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>predáva a fakturuje</p>
                             </div>
                             <div>
-                                <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Kadiaľ služba ide</p>
+                                <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Kto to zabezpečí</p>
                                 <div className="grid gap-4">{CESTA.map((u) => <UzolKarta key={u.title} u={u} align="right" />)}</div>
                             </div>
                         </div>
