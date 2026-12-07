@@ -61,22 +61,23 @@ const FAKTY = [
 /**
  * Graf namiesto fotografie (pokyn Viktora 7. 12. 2026): mesačný príjem z programu
  * rastie, lebo pacienti po programe ostávajú v udržaní. Čísla sú tie isté ako
- * v modelových kartách nižšie: 10 nových pacientov mesačne × 100 €, v udržaní
- * 30 € z kontroly, po troch mesiacoch pribúda 10 pacientov mesačne.
+ * v modelových kartách nižšie: 10 nových pacientov mesačne × 195 €, v udržaní
+ * 40 € za kontrolu, po troch mesiacoch pribúda 10 pacientov mesačne. Bez nákladov
+ * a bez liekov (pokyn Viktora: počíta sa len čistá hodnota balíčkov služieb).
  */
-const GRAF = [1, 2, 3, 4, 5, 6].map((m) => ({ m, program: 1000, udrzanie: Math.max(0, m - 3) * 10 * 30 }));
+const GRAF = [1, 2, 3, 4, 5, 6].map((m) => ({ m, program: 1950, udrzanie: Math.max(0, m - 3) * 10 * 40 }));
 
 function PrijemGraf() {
-    const max = 2000;
+    const max = 3300;
     const H = 170;
     const barW = 34;
     const gap = 22;
     return (
         <figure className="h-full flex flex-col">
-            <figcaption className="text-xs font-bold uppercase tracking-widest font-kanit" style={{ color: '#88D5DB' }}>Čo vám zostane mesačne</figcaption>
+            <figcaption className="text-xs font-bold uppercase tracking-widest font-kanit" style={{ color: '#88D5DB' }}>Príjem z balíčkov mesačne</figcaption>
             <p className="text-4xl font-bold font-kanit mt-2" style={{ color: '#FAFAF8' }}>{eur(GRAF[5].program + GRAF[5].udrzanie)}</p>
             <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>v 6. mesiaci programu</p>
-            <svg viewBox={`0 0 ${6 * (barW + gap)} ${H + 26}`} className="w-full mt-6" role="img" aria-label="Mesačný príjem z programu rastie zo 1 000 € na 1 900 € za šesť mesiacov">
+            <svg viewBox={`0 0 ${6 * (barW + gap)} ${H + 26}`} className="w-full mt-6" role="img" aria-label="Mesačný príjem z balíčkov rastie z 1 950 € na 3 150 € za šesť mesiacov">
                 {[0.5, 1].map((t) => (
                     <line key={t} x1="0" x2={6 * (barW + gap)} y1={H - H * t} y2={H - H * t} stroke="rgba(250,250,248,0.12)" strokeDasharray="3 4" />
                 ))}
@@ -97,7 +98,7 @@ function PrijemGraf() {
                 <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-sm" style={{ background: '#4CADB6' }} />noví pacienti v programe</span>
                 <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-sm" style={{ background: '#88D5DB' }} />pacienti v udržaní</span>
             </div>
-            <p className="text-[11px] font-stolzl mt-auto pt-4" style={{ color: 'rgba(250,250,248,0.45)' }}>Ilustračný model: 10 nových pacientov mesačne, z programu zostane 100 €, z kontroly v udržaní 30 €. Nie je to prognóza.</p>
+            <p className="text-[11px] font-stolzl mt-auto pt-4" style={{ color: 'rgba(250,250,248,0.45)' }}>Ilustračný model: 10 nových pacientov mesačne po 195 €, kontrola v udržaní 40 €. Len služby ambulancie, bez liekov. Nie je to prognóza.</p>
         </figure>
     );
 }
@@ -133,8 +134,8 @@ function PrecoHmotnost() {
 
 // Obrázky: diagnostika, doplnky a partneri sú fotky, ktoré web už používa
 // (public/images/affiliate, business-partner); liečba obezity a výživové poradenstvo
-// sú z Viktorovej prezentácie Zdravá hmotnosť. Infúzna terapia má kreslený obrázok,
-// kým nebude vhodná fotografia.
+// sú z Viktorovej prezentácie Zdravá hmotnosť. Infúzna terapia: Unsplash, Marcelo Leal,
+// photo-1516574187841-cb9cc2ca948b (licencia Unsplash). InfuziaObrazok ostáva ako náhrada.
 type Zastavka = { img?: string; alt: string; title: string; text: string; note: string; soon?: boolean };
 
 const CESTA_PACIENTA: Zastavka[] = [
@@ -142,7 +143,7 @@ const CESTA_PACIENTA: Zastavka[] = [
     { img: '/images/samoplatcovske/liecba-obezity.webp', alt: 'Zeleninový šalát, jablká a krajčírsky meter', title: 'Liečba obezity', text: 'Program na 3 alebo 6 mesiacov: úvodná konzultácia, plán a kontroly u lekára. Aj sprevádzanie farmakoterapie, ktorú pacient hradí sám.', note: 'obsah a cenu určuje lekár' },
     { img: '/images/samoplatcovske/vyzivove-poradenstvo.webp', alt: 'Nutričná terapeutka sa rozpráva s pacientkou', title: 'Výživové poradenstvo', text: 'Stretnutia s nutričným terapeutom z partnerskej siete Mediconectu. Ambulancia ho nemusí zamestnať.', note: 'na trhu 75 € vstup · 40 € kontrola' },
     { img: '/images/affiliate/produkty.webp', alt: 'Fľaštičky s doplnkami výživy a zelené listy', title: 'Doplnky výživy', text: 'Overené doplnky od zmluvného dodávateľa. Pacient si ich objedná sám, ambulancia nič neskladuje a lekár za odporúčanie neberie províziu.', note: 'bez práce pre ambulanciu' },
-    { alt: 'Kreslený infúzny vak', title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', note: '30 – 200 €' },
+    { img: '/images/samoplatcovske/infuzna-terapia.webp', alt: 'Infúzny vak na stojane', title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', note: '30 – 200 €' },
     { img: '/images/business-partner/financovanie-podnikania.webp', alt: 'Podpis zmluvy pri stole', title: 'Komerčné poistenie', text: 'Pripoistenie a financovanie liečby pre pacienta. Rieši ho Mediconect ako registrovaný finančný agent, ambulancia s tým nemá prácu.', note: 'mimo ambulancie' },
     { img: '/images/affiliate/uvod.webp', alt: 'Podanie rúk pri stole', title: 'Overení partneri', text: 'Služby, ktoré ambulancia sama neposkytuje. Partnerov vyberá lekár, podmienky sú písomné a vopred.', note: 'zmluvy drží Mediconect', soon: true },
 ];
@@ -233,63 +234,46 @@ function Pole({ label, value, onChange, suffix, min, max, step }: {
 
 function Kalkulacka() {
     const [kmen, setKmen] = useState(2000);
-    const [podiel, setPodiel] = useState(3);
+    // 6 % z 2 000 = 120 pacientov ročne = 10 mesačne, rovnako ako graf a modelové karty.
+    const [podiel, setPodiel] = useState(6);
     const [cena, setCena] = useState(195);
-    const [naklady, setNaklady] = useState(95);
     const pacienti = Math.round((kmen * podiel) / 100);
-    const trzby = pacienti * cena;
-    const zostane = pacienti * Math.max(cena - naklady, 0);
-    const nakladyRok = trzby - zostane;
-    const pct = trzby > 0 ? Math.round((nakladyRok / trzby) * 100) : 0;
+    const prijem = pacienti * cena;
     return (
         <div className="grid lg:grid-cols-2 gap-6 items-stretch">
             <div className="glass rounded-3xl p-7 border border-white/5 space-y-6">
                 <Pole label="Pacienti v kmeni" value={kmen} onChange={setKmen} suffix="" min={500} max={5000} step={100} />
                 <Pole label="Vstúpi do programu ročne" value={podiel} onChange={setPodiel} suffix="%" min={1} max={15} step={1} />
-                <Pole label="Cena programu" value={cena} onChange={setCena} suffix="€" min={50} max={600} step={5} />
-                <Pole label="Priame náklady na pacienta (terapeut, materiál)" value={naklady} onChange={(n) => setNaklady(Math.min(n, cena))} suffix="€" min={0} max={400} step={5} />
+                <Pole label="Cena balíčka služieb" value={cena} onChange={setCena} suffix="€" min={50} max={600} step={5} />
             </div>
             <div className="rounded-3xl p-7 bg-[#041D2C] text-[#FAFAF8] flex flex-col">
                 <p className="text-[#88D5DB] text-xs font-bold uppercase tracking-widest font-kanit">Program za rok · ilustračný model</p>
-                <p className="text-sm text-[#FAFAF8]/70 font-stolzl mt-6">Zostane vám po priamych nákladoch</p>
-                <p className="text-5xl font-bold font-kanit mt-1">{eur(zostane)}</p>
-                <div className="flex h-4 rounded-full overflow-hidden mt-6">
-                    <div className="bg-[#7F959D]" style={{ width: `${pct}%` }} />
-                    <div className="bg-[#4CADB6]" style={{ width: `${100 - pct}%` }} />
-                </div>
-                <div className="grid grid-cols-3 gap-3 mt-6 text-sm font-stolzl">
+                <p className="text-sm text-[#FAFAF8]/70 font-stolzl mt-6">Príjem z balíčkov služieb</p>
+                <p className="text-5xl font-bold font-kanit mt-1">{eur(prijem)}</p>
+                <div className="grid grid-cols-2 gap-3 mt-6 text-sm font-stolzl">
                     <div><span className="text-[#FAFAF8]/60 block">Pacienti v programe</span><span className="text-lg font-semibold font-kanit">{pacienti.toLocaleString('sk-SK')}</span></div>
-                    <div><span className="text-[#FAFAF8]/60 block">Tržby</span><span className="text-lg font-semibold font-kanit">{eur(trzby)}</span></div>
-                    <div><span className="text-[#FAFAF8]/60 block">Priame náklady</span><span className="text-lg font-semibold font-kanit">{eur(nakladyRok)}</span></div>
+                    <div><span className="text-[#FAFAF8]/60 block">Mesačne</span><span className="text-lg font-semibold font-kanit">{eur(prijem / 12)}</span></div>
                 </div>
                 <p className="text-xs text-[#FAFAF8]/55 font-stolzl mt-auto pt-6">
-                    Hodnoty si dosaďte vlastné. Nie je to prognóza ani sľub výsledku. Model nezahŕňa udržiavacie kontroly po programe, fixné náklady, dane ani obmedzenia kapacity.
+                    Hodnoty si dosaďte vlastné. Nie je to prognóza ani sľub výsledku. Počíta sa len čistá hodnota balíčkov služieb ambulancie, bez liekov, ktoré si pacient hradí sám, a bez udržiavacích kontrol po programe.
                 </p>
             </div>
         </div>
     );
 }
 
-type Model = { name: string; service: string; price: number; cost: number; count: number; countLabel: string };
+type Model = { name: string; service: string; price: number; count: number; countLabel: string };
 const MODELS: Model[] = [
-    { name: 'Program · 3 mesiace', service: 'konzultácie, terapeut, kontroly', price: 195, cost: 95, count: 10, countLabel: 'Pri 10 nových pacientoch mesačne' },
-    { name: 'Udržanie po programe', service: 'mesačná kontrola', price: 40, cost: 10, count: 30, countLabel: 'Pri 30 pacientoch v udržaní' },
+    { name: 'Program · 3 mesiace', service: 'konzultácie, terapeut, kontroly', price: 195, count: 10, countLabel: 'Pri 10 nových pacientoch mesačne' },
+    { name: 'Udržanie po programe', service: 'mesačná kontrola', price: 40, count: 30, countLabel: 'Pri 30 pacientoch v udržaní' },
 ];
 
 function ModelCard({ m }: { m: Model }) {
-    const zostane = m.price - m.cost;
-    const costPct = Math.round((m.cost / m.price) * 100);
     return (
-        <div className="glass rounded-3xl p-6 border border-white/5 flex flex-col gap-4">
-            <div>
-                <span className="text-teal text-xs font-bold uppercase tracking-widest font-kanit">{m.name}</span>
-                <p className="text-lg font-semibold font-kanit mt-1">{m.service} · {eur(m.price)}</p>
-            </div>
-            <div className="flex h-11 rounded-xl overflow-hidden text-sm font-semibold font-kanit">
-                <div className="flex items-center justify-center bg-[#D9DEE1] text-[#2E3C44]" style={{ width: `${Math.max(costPct, 22)}%` }}>náklady {eur(m.cost)}</div>
-                <div className="flex items-center justify-center bg-[#4CADB6] text-[#041D2C]" style={{ width: `${100 - Math.max(costPct, 22)}%` }}>zostane {eur(zostane)}</div>
-            </div>
-            <p className="text-sm font-stolzl text-white/60">{m.countLabel} vám zostane <strong className="font-kanit text-white">{eur(zostane * m.count)}</strong> mesačne.</p>
+        <div className="glass rounded-3xl p-6 border border-white/5 flex flex-col gap-3">
+            <span className="text-teal text-xs font-bold uppercase tracking-widest font-kanit">{m.name}</span>
+            <p className="text-lg font-semibold font-kanit">{m.service} · {eur(m.price)}</p>
+            <p className="text-sm font-stolzl text-white/60">{m.countLabel}: <strong className="font-kanit text-white text-xl">{eur(m.price * m.count)}</strong> mesačne.</p>
         </div>
     );
 }
@@ -302,7 +286,7 @@ function Ekonomika() {
                     <span className="text-teal text-sm font-bold uppercase tracking-widest block mb-3 font-kanit">Potenciál vášho kmeňa</span>
                     <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Program prináša príjem mesiace, nie jednu návštevu</h2>
                     <p className="text-white/55 max-w-2xl mx-auto font-stolzl">
-                        Rozhoduje, čo vám zostane po priamych nákladoch. Posuňte čísla a pozrite sa, čo urobí program za rok.
+                        Počíta sa čistá hodnota balíčkov služieb, lieky si pacient hradí sám. Posuňte čísla a pozrite sa, čo urobí program za rok.
                     </p>
                 </div>
                 <Kalkulacka />
@@ -310,7 +294,7 @@ function Ekonomika() {
                     {MODELS.map((m) => <ModelCard key={m.name} m={m} />)}
                 </div>
                 <p className="text-center text-xs text-white/45 font-stolzl mt-4">
-                    Modelové príklady pri voľnej kapacite, bez DPH. Cena programu 195 € je súčet verejných cien nutričnej konzultácie (vstup 75 € a tri kontroly po 40 €); cenu kontroly 40 € určuje rovnaký cenník. Priame náklady sú pracovný predpoklad. Ak je kalendár plný, odpočítava sa aj výkon, ktorý nový termín vytlačí.
+                    Modelové príklady pri voľnej kapacite, bez DPH. Cena programu 195 € je súčet verejných cien nutričnej konzultácie (vstup 75 € a tri kontroly po 40 €); cenu kontroly 40 € určuje rovnaký cenník. Ak je kalendár plný, odpočítava sa aj výkon, ktorý nový termín vytlačí.
                 </p>
                 <div className="flex justify-center mt-8">
                     <button type="button" onClick={openContact} className="inline-flex items-center gap-2 rounded-xl bg-[#041D2C] px-5 py-3 text-sm font-semibold font-kanit cursor-pointer" style={{ color: '#FAFAF8' }}>
@@ -515,7 +499,7 @@ export default function SamoplatcovskeContent() {
             lead={<Lead />}
             intro={{
                 heading: <>Netreba viac pacientov. Treba <span className="text-gradient">program, v ktorom ostanú.</span></>,
-                text: 'Pacient s nadváhou dnes odchádza s radou a vráti sa o rok s tým istým problémom. V programe príde na konzultáciu, stretne sa s terapeutom, chodí na kontroly a ostane mesiace. Spolu zostavíme obsah a cenu, overíme hranicu voči hradenej starostlivosti a spočítame, čo vám z pacienta zostane.',
+                text: 'Pacient s nadváhou dnes odchádza s radou a vráti sa o rok s tým istým problémom. V programe príde na konzultáciu, stretne sa s terapeutom, chodí na kontroly a ostane mesiace. Spolu zostavíme obsah a cenu, overíme hranicu voči hradenej starostlivosti a spočítame príjem z balíčkov služieb.',
             }}
             audience={[
                 ['Všeobecný lekár', 'Pacienti s nadváhou sú vo vašom kmeni už dnes a s hmotnosťou by išli najskôr za vami.'],
@@ -524,9 +508,9 @@ export default function SamoplatcovskeContent() {
             ]}
             steps={[
                 { title: 'Vstupná konzultácia', detail: 'Váš kmeň, kapacita, ceny a čo už poskytujete.', output: 'Zoznam podkladov', who: 'Osobný partner' },
-                { title: 'Návrh programu', detail: 'Obsah, cena, balíčky na 3 a 6 mesiacov, hranica voči hradenej starostlivosti.', output: 'Karta programu s cenou a bodom zvratu', who: 'Osobný partner, analytik' },
+                { title: 'Návrh programu', detail: 'Obsah, cena, balíčky na 3 a 6 mesiacov, hranica voči hradenej starostlivosti.', output: 'Karta programu s cenou a príjmom', who: 'Osobný partner, analytik' },
                 { title: 'Zavedenie', detail: 'DPIA a zmluva, terapeut zo siete, modul Zdravá hmotnosť v Ordevii, scenár pre sestru.', output: 'Program pripravený na prvých pacientov', who: '+ tím ambulancie' },
-                { title: 'Vyhodnotenie', detail: 'Pacienti v programe, udržanie a čo zostalo po nákladoch.', output: 'Rozhodnutie pokračovať alebo upraviť', who: 'Osobný partner' },
+                { title: 'Vyhodnotenie', detail: 'Pacienti v programe, udržanie a príjem z balíčkov.', output: 'Rozhodnutie pokračovať alebo upraviť', who: 'Osobný partner' },
             ]}
             services={[
                 { icon: <HeartPulse size={22} />, title: 'Program na mieru', text: 'Obsah, cena a balíčky na 3 a 6 mesiacov podľa vašej odbornosti a kapacity.' },
@@ -543,7 +527,7 @@ export default function SamoplatcovskeContent() {
                 'Program s obsahom, cenou a hranicou voči hradenej starostlivosti',
                 'Nutričný terapeut zo siete a zmluva s ambulanciou',
                 'Modul Zdravá hmotnosť v Ordevii, pokyny pre pacienta a scenár pre sestru',
-                'Mesačný prehľad pacientov v programe a toho, čo zostalo',
+                'Mesačný prehľad pacientov v programe a príjmu z balíčkov',
             ]}
             links={[
                 { label: 'Efektívna ambulancia', text: 'Procesy, tím, vyťaženie hodín a čísla praxe.', href: '/business-partner/efektivna-a-ziskova-ambulancia' },
@@ -553,7 +537,7 @@ export default function SamoplatcovskeContent() {
             legal={"Ceny v príkladoch pochádzajú z verejných cenníkov a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Základné vyšetrenie a liečbu obezity hradí poisťovňa; platený program musí obsahovať služby nad jej rámec. Lekár za odporúčanie doplnku, lieku ani partnera neberie províziu. Konkrétne lieky ani doplnky so zdravotnými tvrdeniami sa verejnosti nepropagujú. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju. Komerčné poistenie: " + FINANCE_DISCLOSURE}
             cta={{
                 title: 'Zostavme váš program',
-                description: 'Prejdeme váš kmeň, kapacitu a ceny. Navrhneme program a ukážeme, koľko pacientov potrebuje na pokrytie nákladov. 30 minút, bezplatne a nezáväzne.',
+                description: 'Prejdeme váš kmeň, kapacitu a ceny. Navrhneme program a ukážeme, aký príjem z balíčkov môže priniesť. 30 minút, bezplatne a nezáväzne.',
                 buttonText: 'Dohodnúť vstupnú konzultáciu',
             }}
         />
