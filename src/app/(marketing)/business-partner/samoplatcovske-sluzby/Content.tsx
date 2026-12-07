@@ -7,10 +7,10 @@ import PillarPage from '@/components/PillarPage';
 import PrijmyMapa from '@/components/PrijmyMapa';
 import MagicalButton from '@/components/MagicalButton';
 import {
-    HeartPulse, Apple, Pill, Droplet, Handshake, FileText, Users, Mail,
+    HeartPulse, FileText, Users, Mail,
     Check, X, Search, CalendarCheck, Stethoscope, Repeat, ArrowRight, ArrowDown,
 } from 'lucide-react';
-import { trail, ORDEVIA } from '@/lib/seo';
+import { trail, ORDEVIA, FINANCE_DISCLOSURE } from '@/lib/seo';
 
 /**
  * Business partner → Samoplatcovské služby.
@@ -129,45 +129,81 @@ function PrecoHmotnost() {
     );
 }
 
-/* ---------- 2. Päť služieb, jeden program ---------- */
+/* ---------- 2. Cesta pacienta: sedem služieb ---------- */
 
-type Sluzba = { icon: React.ReactNode; title: string; text: string; price: string; soon?: boolean };
+// Obrázky: diagnostika, doplnky a partneri sú fotky, ktoré web už používa
+// (public/images/affiliate, business-partner); liečba obezity a výživové poradenstvo
+// sú z Viktorovej prezentácie Zdravá hmotnosť. Infúzna terapia má kreslený obrázok,
+// kým nebude vhodná fotografia.
+type Zastavka = { img?: string; alt: string; title: string; text: string; note: string; soon?: boolean };
 
-const SLUZBY: Sluzba[] = [
-    { icon: <HeartPulse size={20} />, title: 'Liečba obezity', text: 'Program na 3 alebo 6 mesiacov: úvodná konzultácia, plán, kontroly. Aj sprevádzanie farmakoterapie, ktorú pacient hradí sám.', price: 'cena podľa vášho cenníka' },
-    { icon: <Apple size={20} />, title: 'Výživové poradenstvo', text: 'Stretnutia s nutričným terapeutom z partnerskej siete Mediconectu. Netreba ho zamestnať.', price: 'na trhu 75 € vstup · 40 € kontrola' },
-    { icon: <Droplet size={20} />, title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', price: '30 – 200 €' },
-    { icon: <Pill size={20} />, title: 'Doplnky výživy', text: 'Pacient si ich objedná sám. Ambulancia nič neskladuje a za odporúčanie neberie províziu.', price: 'bez práce pre ambulanciu', soon: true },
-    { icon: <Handshake size={20} />, title: 'Overení partneri', text: 'Služby, ktoré ambulancia sama neposkytuje. Partnerov vyberá lekár, podmienky sú písomné a vopred.', price: 'zmluvy drží Mediconect', soon: true },
+const CESTA_PACIENTA: Zastavka[] = [
+    { img: '/images/affiliate/diagnostika.webp', alt: 'Laboratórium so skúmavkami a mikroskopom', title: 'Diagnostika', text: 'Vstupné vyšetrenie a laboratórium na začiatku programu aj počas neho. Balíček vyšetrení na žiadosť pacienta.', note: 'balíček od 35 € + laboratórium' },
+    { img: '/images/samoplatcovske/liecba-obezity.webp', alt: 'Zeleninový šalát, jablká a krajčírsky meter', title: 'Liečba obezity', text: 'Program na 3 alebo 6 mesiacov: úvodná konzultácia, plán a kontroly u lekára. Aj sprevádzanie farmakoterapie, ktorú pacient hradí sám.', note: 'obsah a cenu určuje lekár' },
+    { img: '/images/samoplatcovske/vyzivove-poradenstvo.webp', alt: 'Nutričná terapeutka sa rozpráva s pacientkou', title: 'Výživové poradenstvo', text: 'Stretnutia s nutričným terapeutom z partnerskej siete Mediconectu. Ambulancia ho nemusí zamestnať.', note: 'na trhu 75 € vstup · 40 € kontrola' },
+    { img: '/images/affiliate/produkty.webp', alt: 'Fľaštičky s doplnkami výživy a zelené listy', title: 'Doplnky výživy', text: 'Overené doplnky od zmluvného dodávateľa. Pacient si ich objedná sám, ambulancia nič neskladuje a lekár za odporúčanie neberie províziu.', note: 'bez práce pre ambulanciu' },
+    { alt: 'Kreslený infúzny vak', title: 'Infúzna terapia', text: 'Na žiadosť pacienta, po posúdení lekárom. Poisťovňa ju nehradí.', note: '30 – 200 €' },
+    { img: '/images/business-partner/financovanie-podnikania.webp', alt: 'Podpis zmluvy pri stole', title: 'Komerčné poistenie', text: 'Pripoistenie a financovanie liečby pre pacienta. Rieši ho Mediconect ako registrovaný finančný agent, ambulancia s tým nemá prácu.', note: 'mimo ambulancie' },
+    { img: '/images/affiliate/uvod.webp', alt: 'Podanie rúk pri stole', title: 'Overení partneri', text: 'Služby, ktoré ambulancia sama neposkytuje. Partnerov vyberá lekár, podmienky sú písomné a vopred.', note: 'zmluvy drží Mediconect', soon: true },
 ];
 
-function PatSluzieb() {
+function InfuziaObrazok() {
+    return (
+        <div className="w-full h-full grid place-items-center" style={{ background: 'linear-gradient(135deg, #D7EEF0 0%, #A9DCE1 100%)' }}>
+            <svg viewBox="0 0 120 120" className="h-[70%]" aria-hidden>
+                <line x1="60" y1="6" x2="60" y2="18" stroke="#041D2C" strokeWidth="3" strokeLinecap="round" />
+                <rect x="34" y="18" width="52" height="58" rx="12" fill="#FAFAF8" stroke="#041D2C" strokeWidth="3" />
+                <rect x="38" y="44" width="44" height="28" rx="8" fill="#4CADB6" />
+                <line x1="46" y1="30" x2="74" y2="30" stroke="#041D2C" strokeWidth="2.5" strokeLinecap="round" />
+                <line x1="46" y1="37" x2="66" y2="37" stroke="#041D2C" strokeWidth="2.5" strokeLinecap="round" />
+                <path d="M60 76 v10" stroke="#041D2C" strokeWidth="3" strokeLinecap="round" />
+                <rect x="54" y="86" width="12" height="10" rx="3" fill="#FAFAF8" stroke="#041D2C" strokeWidth="2.5" />
+                <path d="M60 96 C60 108, 84 104, 92 114" fill="none" stroke="#041D2C" strokeWidth="3" strokeLinecap="round" />
+                <circle cx="60" cy="101" r="2.5" fill="#4CADB6" />
+            </svg>
+        </div>
+    );
+}
+
+function CestaPacienta() {
     return (
         <section className="py-16 relative z-10">
-            <div className="max-w-7xl mx-auto px-6 lg:px-8">
-                <div className="text-center mb-10">
-                    <span className="text-teal text-sm font-bold uppercase tracking-widest block mb-3 font-kanit">Jeden program, päť služieb</span>
+            <div className="max-w-6xl mx-auto px-6 lg:px-8">
+                <div className="text-center mb-12">
+                    <span className="text-teal text-sm font-bold uppercase tracking-widest block mb-3 font-kanit">Cesta pacienta</span>
                     <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Pacient s hmotnosťou nepotrebuje jednu radu. Potrebuje cestu.</h2>
                     <p className="text-white/55 max-w-2xl mx-auto font-stolzl">
-                        Služby na seba nadväzujú. Pacient príde na konzultáciu a ostane v programe mesiace, nie jednu návštevu.
+                        Sedem služieb nadväzuje na seba. Lekár vedie liečbu, zvyšok zabezpečia partneri cez Mediconect a pacient ostáva vo vašej starostlivosti mesiace.
                     </p>
                 </div>
-                <div className="relative grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                    <div aria-hidden className="hidden lg:block absolute top-[42px] left-[10%] right-[10%] h-px bg-[#4CADB6]/40" />
-                    {SLUZBY.map((s, i) => (
-                        <div key={s.title} className={`relative glass rounded-2xl p-6 border flex flex-col gap-3 ${i === 0 ? 'border-[#4CADB6]' : 'border-white/5'}`}>
-                            <span className="relative w-11 h-11 rounded-xl bg-[#4CADB6] text-[#041D2C] grid place-items-center">{s.icon}</span>
-                            <p className="text-lg font-semibold font-kanit leading-snug">
-                                {s.title}
-                                {s.soon && <span className="ml-2 align-middle text-[10px] uppercase tracking-widest px-2 py-0.5 rounded-full bg-[#E3E8EA] text-[#4F5E66]">pripravujeme</span>}
-                            </p>
-                            <p className="text-sm text-white/55 font-stolzl leading-relaxed">{s.text}</p>
-                            <p className="mt-auto text-sm font-semibold font-kanit text-teal">{s.price}</p>
-                        </div>
-                    ))}
-                </div>
-                <p className="text-xs text-white/45 font-stolzl mt-4 text-center">
-                    Ceny: verejný cenník polikliniky (nutričná konzultácia, november 2026) a anonymizovaný cenník všeobecnej ambulancie (9/2026). Vaše ceny určuje váš cenník.
+                <ol className="relative">
+                    <div aria-hidden className="absolute top-0 bottom-0 left-5 lg:left-1/2 w-px lg:-translate-x-1/2" style={{ background: 'linear-gradient(#4CADB6, rgba(76,173,182,0.15))' }} />
+                    {CESTA_PACIENTA.map((z, i) => {
+                        const vlavo = i % 2 === 0;
+                        return (
+                            <li key={z.title} className="relative pl-16 lg:pl-0 pb-10 last:pb-0 lg:grid lg:grid-cols-2 lg:gap-16">
+                                <span className="absolute left-0 lg:left-1/2 lg:-translate-x-1/2 top-6 w-10 h-10 rounded-full grid place-items-center font-kanit font-bold text-sm z-10" style={{ background: '#041D2C', color: '#88D5DB', boxShadow: '0 0 0 6px rgba(76,173,182,0.18)' }}>{i + 1}</span>
+                                <div className={`glass rounded-3xl border border-white/5 overflow-hidden flex flex-col sm:flex-row ${vlavo ? 'lg:col-start-1' : 'lg:col-start-2'}`}>
+                                    <div className="relative sm:w-44 shrink-0 aspect-[16/9] sm:aspect-auto sm:min-h-[180px]">
+                                        {z.img
+                                            ? <Image src={z.img} alt={z.alt} fill sizes="(min-width: 640px) 176px, 100vw" className="object-cover" />
+                                            : <InfuziaObrazok />}
+                                    </div>
+                                    <div className="p-5 flex flex-col gap-2">
+                                        <p className="text-lg font-semibold font-kanit leading-snug">
+                                            {z.title}
+                                            {z.soon && <span className="ml-2 align-middle text-[10px] uppercase tracking-widest px-2 py-0.5 rounded-full bg-[#E3E8EA] text-[#4F5E66]">pripravujeme</span>}
+                                        </p>
+                                        <p className="text-sm text-white/60 font-stolzl leading-relaxed">{z.text}</p>
+                                        <p className="mt-auto pt-1 text-sm font-semibold font-kanit text-teal">{z.note}</p>
+                                    </div>
+                                </div>
+                            </li>
+                        );
+                    })}
+                </ol>
+                <p className="text-xs text-white/45 font-stolzl mt-8 text-center">
+                    Ceny: verejný cenník polikliniky (nutričná konzultácia, november 2026) a anonymizovaný cenník všeobecnej ambulancie (9/2026). Konečné ceny určuje cenník ambulancie.
                 </p>
             </div>
         </section>
@@ -300,7 +336,7 @@ const NEOBSTOJI = [
     'Provízia lekárovi za odporúčanie doplnku, lieku alebo partnera',
     'Propagácia konkrétneho lieku verejnosti',
     'Zdravotné tvrdenia o doplnkoch nad rámec povolených',
-    'Objednanie k lekárovi podmienené kúpou programu',
+    'Objednanie k lekárovi podmienené programom',
 ];
 
 function Pravidla() {
@@ -430,7 +466,7 @@ function OrdeviaConect() {
                         ))}
                     </div>
                     <p className="text-center text-xs text-white/45 font-stolzl mt-4">
-                        Predávate a fakturujete vy, podľa vlastného cenníka. Objednanie k lekárovi nikdy nezávisí od kúpy programu. Do reklamných systémov nejdú diagnózy, hmotnosť ani zoznamy pacientov.
+                        Objednanie k lekárovi nikdy nezávisí od programu. Do reklamných systémov nejdú diagnózy, hmotnosť ani zoznamy pacientov.
                     </p>
                 </div>
 
@@ -447,13 +483,13 @@ function OrdeviaConect() {
     );
 }
 
-/** Poradie: výzva → prečo hmotnosť → päť služieb → kalkulačka → pravidlá (lead), mapa a Ordevia v `extra`. */
+/** Poradie: výzva → prečo hmotnosť → cesta pacienta (7 služieb) → kalkulačka → pravidlá (lead), mapa a Ordevia v `extra`. */
 function Lead() {
     return (
         <>
             <UvodnaVyzva />
             <PrecoHmotnost />
-            <PatSluzieb />
+            <CestaPacienta />
             <Ekonomika />
             <Pravidla />
         </>
@@ -475,7 +511,7 @@ export default function SamoplatcovskeContent() {
             breadcrumbs={trail('/business-partner/samoplatcovske-sluzby')}
             badge="Business partner · Samoplatcovské služby"
             title="Príjmy ambulancie, ktoré neurčuje poisťovňa"
-            subtitle="Liečba obezity, výživové poradenstvo, infúzna terapia, doplnky výživy a overení partneri v jednom programe. Predávate a fakturujete vy. Terapeuta, zmluvy a aplikáciu dodáme."
+            subtitle="Diagnostika, liečba obezity, výživové poradenstvo, doplnky výživy, infúzna terapia a komerčné poistenie v jednom programe. Lekár vedie liečbu. Terapeuta, partnerov, zmluvy a aplikáciu zabezpečíme my."
             lead={<Lead />}
             intro={{
                 heading: <>Netreba viac pacientov. Treba <span className="text-gradient">program, v ktorom ostanú.</span></>,
@@ -501,7 +537,7 @@ export default function SamoplatcovskeContent() {
             extra={<Extra />}
             example={{
                 label: 'Modelová situácia',
-                text: 'Všeobecná lekárka má v kmeni pacientov, ktorí sa pýtajú na injekcie na chudnutie, a nemá čas ich sprevádzať. Zostavíme program na 3 mesiace: úvodná konzultácia a kontroly u nej, dve stretnutia s nutričným terapeutom zo siete, plán a termíny v aplikácii. Cenu určí ona a fakturuje ambulancia. Po troch mesiacoch podľa čísel rozhodneme, či program rozšíriť o udržanie.',
+                text: 'Všeobecná lekárka má v kmeni pacientov, ktorí sa pýtajú na injekcie na chudnutie, a nemá čas ich sprevádzať. Zostavíme program na 3 mesiace: úvodná konzultácia a kontroly u nej, dve stretnutia s nutričným terapeutom zo siete, plán a termíny v aplikácii. Obsah a cenu určí ona. Po troch mesiacoch podľa čísel rozhodneme, či program rozšíriť o udržanie.',
             }}
             outputs={[
                 'Program s obsahom, cenou a hranicou voči hradenej starostlivosti',
@@ -514,7 +550,7 @@ export default function SamoplatcovskeContent() {
                 { label: 'Databáza pacientov', text: 'Kedy sa kartotéka mení na aktívum.', href: '/blog/databaza-pacientov-aktivum' },
                 { label: 'Ordinačný index', text: 'Mapa ambulancie a plán ďalších krokov.', href: '/ordinacny-index' },
             ]}
-            legal="Ceny v príkladoch pochádzajú z verejných cenníkov a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Základné vyšetrenie a liečbu obezity hradí poisťovňa; platený program musí obsahovať služby nad jej rámec. Lekár za odporúčanie doplnku, lieku ani partnera neberie províziu. Konkrétne lieky ani doplnky so zdravotnými tvrdeniami sa verejnosti nepropagujú. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju."
+            legal={"Ceny v príkladoch pochádzajú z verejných cenníkov a z anonymizovaného cenníka všeobecnej ambulancie. Modelové výpočty nie sú výsledkom konkrétnej ambulancie. Základné vyšetrenie a liečbu obezity hradí poisťovňa; platený program musí obsahovať služby nad jej rámec. Lekár za odporúčanie doplnku, lieku ani partnera neberie províziu. Konkrétne lieky ani doplnky so zdravotnými tvrdeniami sa verejnosti nepropagujú. Cenník poskytovateľ zverejňuje a jeho zmeny oznamuje samosprávnemu kraju. Komerčné poistenie: " + FINANCE_DISCLOSURE}
             cta={{
                 title: 'Zostavme váš program',
                 description: 'Prejdeme váš kmeň, kapacitu a ceny. Navrhneme program a ukážeme, koľko pacientov potrebuje na pokrytie nákladov. 30 minút, bezplatne a nezáväzne.',

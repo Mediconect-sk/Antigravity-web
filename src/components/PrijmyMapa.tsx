@@ -20,14 +20,14 @@ const PLATITELIA: Uzol[] = [
     { icon: 'heart', title: 'Liečba obezity', text: 'program na 3 alebo 6 mesiacov u lekára', y: 110 },
     { icon: 'compass', title: 'Výživové poradenstvo', text: 'stretnutia s nutričným terapeutom', y: 225 },
     { icon: 'stethoscope', title: 'Infúzna terapia', text: 'na žiadosť, po posúdení lekárom', y: 340 },
-    { icon: 'gift', title: 'Doplnky výživy', text: 'pacient si objedná sám, bez provízie', y: 455, soon: true },
+    { icon: 'gift', title: 'Doplnky výživy', text: 'pacient si objedná sám, bez provízie', y: 455 },
 ];
 
 const CESTA: Uzol[] = [
     { icon: 'users', title: 'Nutričný terapeut', text: 'z partnerskej siete Mediconectu', y: 110 },
     { icon: 'telefon', title: 'Ordevia Conect', text: 'kalkulačka, objednanie, program', y: 225 },
     { icon: 'bar', title: 'Ordevia CRM', text: 'rezervácie, pripomienky, kampane', y: 340 },
-    { icon: 'handshake', title: 'Overení partneri', text: 'písomné podmienky vopred', y: 455, soon: true },
+    { icon: 'handshake', title: 'Partneri cez Mediconect', text: 'doplnky výživy, komerčné poistenie', y: 455 },
 ];
 
 const CX = 500;
@@ -68,7 +68,7 @@ export default function PrijmyMapa() {
                             <span className="text-sm font-bold uppercase tracking-widest block mb-3 font-kanit" style={{ color: ACCENT }}>Mapa vzťahov</span>
                             <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4" style={{ color: TEXT }}>Ambulancia lieči. Zvyšok zabezpečia partneri.</h2>
                             <p className="font-stolzl leading-relaxed" style={{ color: 'rgba(250,250,248,0.7)' }}>
-                                Lekár rozhoduje o liečbe, predáva a fakturuje. Terapeuta, aplikáciu a zmluvy s partnermi dodá Mediconect, bez nového personálu.
+                                Lekár rozhoduje o liečbe. Terapeuta, diagnostiku, doplnky, poistenie, aplikáciu a zmluvy s partnermi zabezpečí Mediconect, bez nového personálu.
                             </p>
                         </div>
 
@@ -95,7 +95,7 @@ export default function PrijmyMapa() {
 
                             <div className="absolute -translate-x-1/2 -translate-y-1/2 text-center w-[15%]" style={pct(CX, CY)}>
                                 <p className="font-kanit font-semibold text-lg leading-tight" style={{ color: TEXT }}>Vaša ambulancia</p>
-                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>predáva a fakturuje</p>
+                                <p className="text-[12px] font-stolzl mt-1" style={{ color: 'rgba(250,250,248,0.65)' }}>vedie liečbu</p>
                             </div>
 
                             <p className="absolute text-xs uppercase tracking-widest font-kanit font-bold" style={{ ...pct(LX, 30), transform: 'translateX(-100%)', color: ACCENT }}>Čo dostane pacient</p>
@@ -121,7 +121,7 @@ export default function PrijmyMapa() {
                             </div>
                             <div className="rounded-2xl p-5 text-center" style={{ background: PANEL, border: `1px solid ${ACCENT}` }}>
                                 <p className="font-kanit font-semibold text-lg">Vaša ambulancia</p>
-                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>predáva a fakturuje</p>
+                                <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>vedie liečbu</p>
                             </div>
                             <div>
                                 <p className="text-xs uppercase tracking-widest font-kanit font-bold mb-4" style={{ color: ACCENT }}>Kto to zabezpečí</p>
