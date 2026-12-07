@@ -32,9 +32,9 @@ const ZDROJE: Zdroj[] = [
     { icon: <Building2 size={20} />, title: 'Firmy', text: 'Pracovné prehliadky v blokoch pre miestneho zamestnávateľa.', payer: 'Platí zamestnávateľ', price: 'medián 30 €' },
     { icon: <FileText size={20} />, title: 'Posudky a doklady', text: 'Vodičský a zbrojný preukaz, štúdium, práca v zahraničí.', payer: 'Platí pacient', price: '15 – 45 €' },
     { icon: <Activity size={20} />, title: 'Diagnostika na žiadosť', text: 'EKG, odber či balíček vyšetrení bez indikácie lekára.', payer: 'Platí pacient', price: 'EKG s popisom 15 €' },
-    { icon: <HeartPulse size={20} />, title: 'Programy starostlivosti', text: 'Zdravá hmotnosť, výživa, preventívne balíčky.', payer: 'Platí pacient', price: 'nutričná konzultácia 75 €' },
+    { icon: <HeartPulse size={20} />, title: 'Programy starostlivosti', text: 'Zdravá hmotnosť, výživa, preventívne balíčky.', payer: 'Platí pacient', price: 'od 75 €' },
     { icon: <Plane size={20} />, title: 'Cestovná medicína', text: 'Vyšetrenie pred očkovaním, ktoré poisťovňa nehradí.', payer: 'Platí pacient', price: '15 €' },
-    { icon: <Droplet size={20} />, title: 'Podporná terapia', text: 'Infúzia či injekcia, ktorú neindikoval lekár.', payer: 'Platí pacient', price: 'podanie infúzie 10 €' },
+    { icon: <Droplet size={20} />, title: 'Podporná terapia', text: 'Infúzia či injekcia, ktorú neindikoval lekár.', payer: 'Platí pacient', price: '30 – 200 €' },
     { icon: <Handshake size={20} />, title: 'Tretie strany', text: 'Športové kluby, komerčné poisťovne, správy na objednávku.', payer: 'Platí objednávateľ', price: 'správa 25 €' },
 ];
 
