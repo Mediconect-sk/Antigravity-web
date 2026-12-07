@@ -58,14 +58,57 @@ const FAKTY = [
     { cislo: 'lekár', text: 'musí liečbu indikovať a sledovať. Pacient, ktorý už platí za liek, hľadá aj sprevádzanie.', zdroj: 'noviny.sk' },
 ];
 
+/**
+ * Graf namiesto fotografie (pokyn Viktora 7. 12. 2026): mesačný príjem z programu
+ * rastie, lebo pacienti po programe ostávajú v udržaní. Čísla sú tie isté ako
+ * v modelových kartách nižšie: 10 nových pacientov mesačne × 100 €, v udržaní
+ * 30 € z kontroly, po troch mesiacoch pribúda 10 pacientov mesačne.
+ */
+const GRAF = [1, 2, 3, 4, 5, 6].map((m) => ({ m, program: 1000, udrzanie: Math.max(0, m - 3) * 10 * 30 }));
+
+function PrijemGraf() {
+    const max = 2000;
+    const H = 170;
+    const barW = 34;
+    const gap = 22;
+    return (
+        <figure className="h-full flex flex-col">
+            <figcaption className="text-xs font-bold uppercase tracking-widest font-kanit" style={{ color: '#88D5DB' }}>Čo vám zostane mesačne</figcaption>
+            <p className="text-4xl font-bold font-kanit mt-2" style={{ color: '#FAFAF8' }}>{eur(GRAF[5].program + GRAF[5].udrzanie)}</p>
+            <p className="text-sm font-stolzl" style={{ color: 'rgba(250,250,248,0.65)' }}>v 6. mesiaci programu</p>
+            <svg viewBox={`0 0 ${6 * (barW + gap)} ${H + 26}`} className="w-full mt-6" role="img" aria-label="Mesačný príjem z programu rastie zo 1 000 € na 1 900 € za šesť mesiacov">
+                {[0.5, 1].map((t) => (
+                    <line key={t} x1="0" x2={6 * (barW + gap)} y1={H - H * t} y2={H - H * t} stroke="rgba(250,250,248,0.12)" strokeDasharray="3 4" />
+                ))}
+                {GRAF.map((d, i) => {
+                    const x = i * (barW + gap) + gap / 2;
+                    const hp = (d.program / max) * H;
+                    const hu = (d.udrzanie / max) * H;
+                    return (
+                        <g key={d.m}>
+                            <rect x={x} y={H - hp} width={barW} height={hp} rx="4" fill="#4CADB6" />
+                            {hu > 0 && <rect x={x} y={H - hp - hu - 2} width={barW} height={hu} rx="4" fill="#88D5DB" />}
+                            <text x={x + barW / 2} y={H + 18} textAnchor="middle" fontSize="12" fill="rgba(250,250,248,0.6)">{d.m}. m</text>
+                        </g>
+                    );
+                })}
+            </svg>
+            <div className="flex flex-wrap gap-x-5 gap-y-1 mt-3 text-xs font-stolzl" style={{ color: 'rgba(250,250,248,0.75)' }}>
+                <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-sm" style={{ background: '#4CADB6' }} />noví pacienti v programe</span>
+                <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-sm" style={{ background: '#88D5DB' }} />pacienti v udržaní</span>
+            </div>
+            <p className="text-[11px] font-stolzl mt-auto pt-4" style={{ color: 'rgba(250,250,248,0.45)' }}>Ilustračný model: 10 nových pacientov mesačne, z programu zostane 100 €, z kontroly v udržaní 30 €. Nie je to prognóza.</p>
+        </figure>
+    );
+}
+
 function PrecoHmotnost() {
     return (
         <section className="py-16 relative z-10">
             <div className="max-w-7xl mx-auto px-6 lg:px-8">
                 <div className="rounded-[2rem] overflow-hidden grid lg:grid-cols-5" style={{ backgroundColor: '#041D2C', color: '#FAFAF8' }}>
-                    <div className="relative lg:col-span-2 min-h-[260px]">
-                        <Image src="/images/business-partner/samoplatcovske-sluzby.webp" alt="Lekár meria pacientke tlak v ambulancii" fill sizes="(min-width: 1024px) 500px, 100vw" className="object-cover" />
-                        <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#041D2C]/60" />
+                    <div className="lg:col-span-2 p-8 lg:p-10 lg:border-r" style={{ backgroundColor: '#0B2B3D', borderColor: 'rgba(136,213,219,0.15)' }}>
+                        <PrijemGraf />
                     </div>
                     <div className="lg:col-span-3 p-8 lg:p-12">
                         <span className="text-sm font-bold uppercase tracking-widest block mb-3 font-kanit" style={{ color: '#88D5DB' }}>Prečo práve hmotnosť</span>
