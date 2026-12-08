@@ -1,3 +1,20 @@
+## 2026-12-08 – SEO: kratší titulok a popis článku o marketingu zubných ambulancií
+
+**Čo sa zmenilo** (`content/blog/marketing-v-zubnej-ambulancii.mdx`, len frontmatter):
+- `seoTitle`: „Marketing pre zubné ambulancie: prečo sa pacienti nevracajú a ako to zmeniť“ (75 znakov) → „Marketing pre zubné ambulancie: ako vrátiť pacientov“ (52 znakov, so sufixom „ | Mediconect“ 65).
+- `description`: 166 znakov → 143 znakov: „Marketing pre zubné ambulancie: ako nastaviť recall, web a e-mail, aby sa pacienti vracali na preventívne prehliadky. Návod s plánom na 30 dní.“
+- Nadpis H1, text článku ani adresa sa nemenia.
+
+**Prečo**: podľa Google Search Console (CRM Ordevia, 9. 11.–6. 12. 2026) mal článok 71 zobrazení, priemernú pozíciu 5,3 a 0 kliknutí; pri 5. pozícii sa očakáva CTR okolo 5 % (3–4 kliknutia). Pôvodný titulok aj popis boli dlhšie, než Google zobrazí, a vo výsledkoch sa orezávali. Hlavný výraz ostáva na začiatku. Návrh SEO autopilota zo 7. 12. 2026, schválil Viktor („schváľ“, 8. 12. 2026).
+
+**Dotknuté súbory**: `content/blog/marketing-v-zubnej-ambulancii.mdx`, `CHANGELOG.md`.
+
+**Ako vyhodnotiť**: o 3–4 týždne po nasadení porovnať v Search Console CTR a kliknutia stránky `/blog/marketing-v-zubnej-ambulancii` s obdobím 9. 11.–6. 12. 2026 (71 zobrazení, 0 kliknutí, pozícia 5,3).
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: Google môže zobraziť vlastný titulok či úryvok; zmena sa prejaví až po novom prehľadaní stránky.
+
 ## 2026-12-07 – Nová stránka „Samoplatcovské služby“ (náhľad)
 
 **Výživa a pohyb a Prevencia+ bez „pripravujeme“ (7. 12. 2026, pokyn Viktora):** obe karty v sekcii „Pre dlhší život“ majú obsah služby (jedálniček a plán pohybu s terapeutmi zo siete; balíčky vyšetrení nad rámec hradenej prevencie) a nemajú štítok. Štítok „V aplikácii“ ostáva len pri Zdravej hmotnosti.
