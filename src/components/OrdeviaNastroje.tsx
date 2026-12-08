@@ -102,16 +102,19 @@ export default function OrdeviaNastroje() {
                                                 <span className="font-stolzl text-xs text-[#88D5DB]">jedno prihlásenie</span>
                                             </li>
                                         ) : (
-                                            <li key={pozicia} className="rounded-2xl bg-[#fff] p-4 text-[#041D2C]">
+                                            <li key={pozicia} className="rounded-2xl bg-[#fff] p-5 text-[#041D2C]">
                                                 {(() => {
                                                     const { Icon, nazov, text } = NASTROJE[idx];
                                                     return (
                                                         <>
-                                                            <span className="flex items-center gap-2.5">
-                                                                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#EAF4F5] text-[#2E8F99]"><Icon size={18} aria-hidden="true" /></span>
-                                                                <span className="font-kanit font-semibold leading-tight">{nazov}</span>
+                                                            <span className="flex items-center gap-3.5 sm:flex-col sm:items-start sm:gap-3">
+                                                                {/* Ikona: tmavá dlaždica so zvýrazneným symbolom v značkovej tyrkysovej, aby bola čitateľná aj na mobile */}
+                                                                <span className="relative grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#0A2B40] to-[#1F6F7A] text-[#88D5DB] shadow-[0_8px_18px_-8px_rgba(10,43,64,.55),inset_0_1px_0_rgba(255,255,255,.18)] ring-1 ring-[#88D5DB]/30">
+                                                                    <Icon size={28} strokeWidth={1.6} aria-hidden="true" />
+                                                                </span>
+                                                                <span className="font-kanit text-base font-semibold leading-tight">{nazov}</span>
                                                             </span>
-                                                            <span className="mt-2 block font-stolzl text-xs leading-snug text-[#3F4B54]">{text}</span>
+                                                            <span className="mt-3 block font-stolzl text-sm leading-snug text-[#3F4B54] sm:mt-2 sm:text-xs">{text}</span>
                                                         </>
                                                     );
                                                 })()}
