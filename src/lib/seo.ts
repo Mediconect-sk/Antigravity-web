@@ -538,6 +538,15 @@ export const ROUTES: Record<string, RouteMeta> = {
         priority: 0.7,
         changeFrequency: "monthly",
     },
+    "/rychla-mapa-ambulancie": {
+        label: "Rýchla mapa ambulancie",
+        title: "Rýchla mapa ambulancie – 12 otázok zadarmo",
+        description:
+            "Bezplatná rýchla mapa ambulancie: dvanásť otázok, jedna na každú oblasť ambulancie ako firmy. Na konci uvidíte, ktoré oblasti stojí za to overiť a s čím súvisia. Odpovede ostávajú vo vašom prehliadači.",
+        parent: "/",
+        priority: 0.7,
+        changeFrequency: "monthly",
+    },
     "/kontakt": {
         label: "Kontakt",
         title: "Kontakt – bezplatná konzultácia",

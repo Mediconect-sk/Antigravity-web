@@ -61,6 +61,9 @@ export default function Content() {
                             <Link href="/konzultacia" className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5">
                                 Dohodnúť úvodný rozhovor <ArrowRight size={16} />
                             </Link>
+                            <Link href="/rychla-mapa-ambulancie" className="mt-4 block font-stolzl text-sm text-white/70 underline underline-offset-4 hover:no-underline">
+                                Najprv si to skúste sami: Rýchla mapa v 12 otázkach, zadarmo
+                            </Link>
                             <div className="mt-12 grid grid-cols-3 gap-6 max-w-md border-t border-[#88D5DB]/25 pt-6">
                                 {[['12', 'oblastí ambulancie'], ['1', 'prehľadná mapa'], ['1×', 'ročne aktualizácia']].map(([n, l]) => (
                                     <div key={l}>

@@ -1,3 +1,21 @@
+## 2026-12-08 – Ordevia CRM na domovskej stránke a Rýchla mapa ambulancie
+
+**Čo sa zmenilo**:
+- **Rýchla mapa ambulancie** (nová stránka `/rychla-mapa-ambulancie`): dvanásť otázok, jedna na každú oblasť Ordinačného indexu, odpovede Áno / Čiastočne / Nie alebo neviem. Po vyplnení sa zobrazí mapa štyroch pilierov s dvanástimi oblasťami; oblasti bez odpovede „Áno" sú zvýraznené ako „Overiť", s jednou vetou o súvislostiach a odkazom „Ako s tým pomáhame" na stránku danej oblasti (rovnaké odkazy ako v mape na `/ordinacny-index`). Pod mapou výzvy „Dohodnúť úvodný rozhovor" a „Ako funguje Ordinačný index". Bez skóre, semaforu a poradia.
+- Hlavné tlačidlo v úvode domovskej stránky je „Zmapovať ambulanciu v 12 otázkach" a vedie na Rýchlu mapu (dovtedy „Pozrieť mapu celej ambulancie" na `/ordinacny-index`). Na `/ordinacny-index` pribudol pod hlavným tlačidlom odkaz „Najprv si to skúste sami: Rýchla mapa v 12 otázkach, zadarmo".
+- **Sekcia Ordevia CRM na domovskej stránke** (`OrdeviaNastroje`) pod štyrmi oblasťami: nadpis „Web, siete, pacienti aj recenzie. V jednom systéme.", schéma s CRM v strede a ôsmimi nástrojmi okolo (web, sociálne siete, e-maily, databáza a súhlasy, recenzie, objednávanie, prehľad dňa a chat, priania), karta „Vlastný AI marketér" so štítkom Pripravujeme, tri telefóny CRM a výzvy „Vyžiadať prístup do ukážky" a „Viac o Ordevii".
+- Nové udalosti merania `mapa_zacata` a `mapa_dokoncena` (bez obsahu odpovedí, pri dokončení len počet oblastí na overenie).
+
+**Prečo**: Viktor 8. 12. 2026 schválil bezplatný prvý krok za celú ambulanciu (nie len za marketing) ako predstupeň plateného Ordinačného indexu, dvanásť otázok aj názov „Rýchla mapa ambulancie". Mapa ukazuje len to, kde sa pozrieť; priority a poradie krokov ostávajú v platenom Implementačnom pláne. Ordevia CRM chcel Viktor na úvode zvýrazniť ako nástroj, ktorým Mediconect ambulanciu drží; mení to jeho rozhodnutie z 13. 10. 2026. Sekcia je pod štyrmi oblasťami, aby lekár Mediconect nezaradil medzi predajcov softvéru. Namiesto tvrdenia „jedinečný na trhu" (ORDEVIA.md, časť 5) stavia na porovnaní s tým, čo ambulancia používa dnes: „namiesto piatich nástrojov jeden".
+
+**Dotknuté súbory**: `src/app/(marketing)/rychla-mapa-ambulancie/` (nové: `page.tsx`, `Content.tsx`, `oblasti.ts`), `src/components/OrdeviaNastroje.tsx` (nový), `src/app/(marketing)/HomeContent.tsx`, `src/app/(marketing)/ordinacny-index/Content.tsx`, `src/lib/seo.ts` (záznam v `ROUTES`), `src/lib/track.ts`, `ORDEVIA.md`, `CHANGELOG.md`.
+
+**Ako vyhodnotiť**: po 3–4 týždňoch porovnať vo Vercel Analytics `mapa_zacata`, `mapa_dokoncena` a `konzultacia_odoslana`; pomer dokončených máp k začatým ukáže, či nie je dvanásť otázok priveľa.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: odpovede Rýchlej mapy sú len v pamäti stránky, nikam sa neposielajú a do merania nesmú ísť. Oblasti a odkazy v `oblasti.ts` musia sedieť s `ordinacny-index/RelationMap.tsx`. Štítok Pripravujeme pri AI marketérovi odstrániť až po nasadení Publishera v Ordevii (ORDEVIA.md, časť 4). Na domovskej stránke sa cena Ordinačného indexu ani Ordevie neuvádza.
+
 ## 2026-12-08 – Holding a nadácie: nový obsah z koncepcie MyMedical, schéma a fotografie
 
 **Čo sa zmenilo**:

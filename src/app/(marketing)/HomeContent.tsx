@@ -28,6 +28,7 @@ import CestaLekara from "@/components/CestaLekara";
 import MyMedicalStrip from "@/components/MyMedicalStrip";
 import OrdinacnyIndexHook from "@/components/OrdinacnyIndexHook";
 import { DokazMarketing, TvarMediconectu } from "@/components/DokazATvar";
+import OrdeviaNastroje from "@/components/OrdeviaNastroje";
 
 
 /* ─── Animation Variants ─── */
@@ -277,9 +278,10 @@ export default function Home() {
                             {/* Hlavný vstup je mapa celej ambulancie (Ordinačný index), nie previerka webu: úvod má lekára
                                 zaradiť k partnerovi pre celú ambulanciu, nie k marketingovej agentúre (Viktor, 8. 12. 2026).
                                 Previerka webu ostáva vstupom piliera Healthcare marketing nižšie na stránke a v reklame. */}
-                            <div className="flex flex-col sm:flex-row gap-4">
-                                <Link href="/ordinacny-index" className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5 xl:whitespace-nowrap">
-                                    Pozrieť mapu celej ambulancie
+                            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                                {/* Od 8. 12. 2026 vedie na bezplatnú Rýchlu mapu ambulancie (predstupeň Ordinačného indexu) */}
+                                <Link href="/rychla-mapa-ambulancie" className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5 xl:whitespace-nowrap">
+                                    Zmapovať ambulanciu v 12 otázkach
                                     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
                                 <a href="/konzultacia" className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#88D5DB]/40 text-[#FAFAF8] font-semibold px-7 py-3.5 xl:whitespace-nowrap">
@@ -352,6 +354,9 @@ export default function Home() {
             <div id="sluzby" className="absolute -mt-24 h-24 w-full pointer-events-none" />
 
             <ServicesCards />
+
+            {/* Ordevia CRM: nástroj, ktorým ambulanciu držíme (Viktor 8. 12. 2026) */}
+            <OrdeviaNastroje />
 
             {/* Dôkaz z piliera Healthcare marketing, hneď za ním bezplatná previerka webu */}
             <DokazMarketing />
