@@ -457,7 +457,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Nadačné a zverenecké schémy",
         title: "Nadačné a zverenecké schémy – prenos majetku na ďalšie generácie",
         description:
-            "Nadácie, zverenecké a nadačné fondy aj zahraničné alternatívy pre ochranu a prenos rodinného majetku – posúdenie a nastavenie s advokátom.",
+            "Nadácia, zverenecký fond aj zahraničné alternatívy pre ochranu a prenos rodinného majetku – posúdenie a nastavenie s advokátom.",
         parent: "/sprava-a-ochrana-majetku",
         serviceName: "Nadačné a zverenecké schémy pre rodinný majetok",
         priority: 0.7,

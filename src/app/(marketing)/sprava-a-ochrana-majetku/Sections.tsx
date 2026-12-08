@@ -296,7 +296,7 @@ const TOPICS = [
         lead: 'Vďaka efektívnej správe sa rodinný majetok nedelí, ale chráni na generácie dopredu.',
         items: [
             'Reštrukturalizácia súkromného aj podnikateľského majetku a nastavenie vnútorných pravidiel.',
-            'Zverenecké a nadačné fondy, aj zahraničné alternatívy – s overenými partnermi.',
+            'Nadácia, zverenecký fond (v Česku) aj zahraničné alternatívy – s overenými partnermi.',
             'Ako keby ste si do súkromného života najali finančného riaditeľa, ktorý má pod kontrolou celý obraz majetku.',
         ],
     },

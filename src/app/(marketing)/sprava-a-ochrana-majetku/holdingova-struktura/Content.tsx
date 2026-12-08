@@ -2,6 +2,7 @@
 
 import PillarPage from '@/components/PillarPage';
 import { HoldingSection } from '../Sections';
+import { HoldingDoplnok } from '../HoldingDoplnok';
 import { PenTool, Building2, ArrowRightLeft, Coins, Home, RefreshCw } from 'lucide-react';
 import { FINANCE_DISCLOSURE, trail } from '@/lib/seo';
 
@@ -37,7 +38,7 @@ export default function HoldingContent() {
                 { icon: <Home size={22} />, title: 'Nehnuteľnosti a investície', text: 'Kde majú byť priestory ambulancie a investície.' },
                 { icon: <RefreshCw size={22} />, title: 'Ročná revízia', text: 'Štruktúra sa mení s praxou aj rodinou.' },
             ]}
-            extra={<HoldingSection />}
+            extra={<><HoldingSection /><HoldingDoplnok /></>}
             example={{
                 label: 'Modelová situácia',
                 text: 'Majiteľ dvoch ambulancií má zisk na účtoch spoločností a priestory na svoje meno. S advokátom a daňovým partnerom navrhneme holding, ktorý vlastní obe ambulancie, priestory prenajíma prevádzke a zisk reinvestuje podľa plánu – pripravený aj na budúce odovzdanie praxe.',
