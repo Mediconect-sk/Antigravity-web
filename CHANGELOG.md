@@ -1,3 +1,18 @@
+## 2026-12-08 – Holding a nadácie: nový obsah z koncepcie MyMedical, schéma a fotografie
+
+**Čo sa zmenilo**:
+- `/sprava-a-ochrana-majetku/holdingova-struktura`: pod existujúcu sekciu holdingu pribudol `HoldingDoplnok` (`src/app/(marketing)/sprava-a-ochrana-majetku/HoldingDoplnok.tsx`) – modelová schéma (majiteľ → holding → ambulancia, priestory, investície), cesta zisku v 4 krokoch s podmienkami § 13c (držba 24 po sebe nasledujúcich mesiacov, priamy podiel aspoň 10 %), dividenda podľa § 12 ods. 7 písm. c) zákona o dani z príjmov a blok „Prečo to riešiť včas“ s fotografiou podpisu zmluvy.
+- `/sprava-a-ochrana-majetku/nadacne-a-zverenecke-schemy`: nová sekcia `NadacieSekcia` (`NadacieSekcie.tsx`) cez slot `extra` – formy rozdelené podľa cieľa (verejnoprospešný účel → nadácia; rodina a nástupníctvo → zverenecký fond v Česku, trust, zahraničné formy), tri roly schémy (zakladateľ, správca, oprávnená osoba), fotografia rúk rôznych vekových skupín a analógia s finančným riaditeľom.
+- Opravené zavádzajúce formulácie: slovenské právo zverenecký fond nepozná (upravuje ho český Občiansky zákonník, zákon č. 89/2012 Zb.) a nadačný fond nie je samostatná forma, ale súčasť majetku nadácie (zákon č. 34/2002 Z. z., § 2 ods. 7, § 3). Texty „nadačné fondy“ sa nahradili v `nadacne-a-zverenecke-schemy/Content.tsx`, `Sections.tsx` (téma Prenos majetku), `WealthAreas.tsx` a v popise stránky v `src/lib/seo.ts`.
+
+**Prečo**: Viktor poslal koncepciu MyMedical a požiadal o doplnenie obsahu a fotiek z fotobanky. Pri overovaní sa ukázalo, že pôvodné texty sľubovali „zverenecké a nadačné fondy“ ako domáce formy, čo nie je presné. Z koncepcie sa zámerne neprevzalo: počet „7 800 ambulancií“ (bez zdroja), tvrdenie o rozdiele „v státisícoch“ pri predaji fyzickou osobou, prah „nad 100 000 €“ ako nevyhnutnosť, „0 %“ dane, mená partnerov a konkrétnych jurisdikcií. Vek lekárov je z ministerstva zdravotníctva (2024, cez TASR), nie z koncepcie.
+
+**Fotografie** (licencia Unsplash): `public/images/sprava-majetku/holding-podpis-zmluvy-v1.webp` – Vitaly Gariev, photo-1758518731462-d091b0b4ed0d; `public/images/sprava-majetku/nadacie-generacie-v1.webp` – Barnabas Piper, photo-1761233976686-f43410a4f5d8.
+
+**Dotknuté súbory**: `HoldingDoplnok.tsx`, `NadacieSekcie.tsx`, `holdingova-struktura/Content.tsx`, `nadacne-a-zverenecke-schemy/Content.tsx`, `Sections.tsx`, `WealthAreas.tsx`, `src/lib/seo.ts`, dva nové `.webp`.
+
+**Pozor na**: daňové pravidlá sa menia – texty uvádzajú len podmienky overené v zákone a vždy odkazujú na posúdenie daňovým partnerom. Fotografia rúk je čiernobiela (originál od autora, nie prefarbená).
+
 ## 2026-12-08 – Úvod: mapa celej ambulancie ako hlavný vstup, tvár pod úvodom, dôkaz pri marketingu
 
 **Čo sa zmenilo** (domovská stránka):

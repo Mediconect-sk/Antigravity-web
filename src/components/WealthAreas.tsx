@@ -32,7 +32,7 @@ export const WEALTH_AREAS: Area[] = [
         href: '/sprava-a-ochrana-majetku/nadacne-a-zverenecke-schemy',
         label: 'Nadačné a zverenecké schémy',
         claim: 'Majetok, ktorý sa nedelí, ale prechádza ďalej.',
-        text: 'Nadácie, zverenecké a nadačné fondy aj zahraničné alternatívy pre prenos majetku na ďalšie generácie.',
+        text: 'Nadácia, zverenecký fond a zahraničné alternatívy pre prenos majetku na ďalšie generácie.',
         image: '/images/sprava-majetku/nadacne-a-zverenecke-schemy.webp',
         alt: 'Rodina s deťmi v objatí pri západe slnka',
         icon: <Ikona name="bank" size={28} />,

@@ -3,6 +3,7 @@
 import PillarPage from '@/components/PillarPage';
 import { Search, Globe2, ScrollText, Users, Network, HeartHandshake } from 'lucide-react';
 import { FINANCE_DISCLOSURE, trail } from '@/lib/seo';
+import { NadacieSekcia } from '../NadacieSekcie';
 
 /**
  * Správa majetku → Nadačné a zverenecké schémy.
@@ -14,7 +15,7 @@ export default function NadacieContent() {
             breadcrumbs={trail('/sprava-a-ochrana-majetku/nadacne-a-zverenecke-schemy')}
             badge="Správa a ochrana majetku · Nadačné a zverenecké schémy"
             title="Majetok, ktorý sa nedelí, ale prechádza ďalej."
-            subtitle="Nadácie, zverenecké a nadačné fondy aj zahraničné alternatívy – pre ochranu rodinného majetku a jeho prenos na ďalšie generácie."
+            subtitle="Nadácia, zverenecký fond aj zahraničné alternatívy – pre ochranu rodinného majetku a jeho prenos na ďalšie generácie."
             image={{ src: '/images/sprava-majetku/nadacne-a-zverenecke-schemy.webp', alt: 'Rodina s deťmi v objatí pri západe slnka' }}
             intro={{
                 heading: <>Pravidlá pre rodinný majetok <span className="text-gradient">na generácie dopredu.</span></>,
@@ -27,18 +28,19 @@ export default function NadacieContent() {
             ]}
             steps={[
                 { title: 'Ciele rodiny', detail: 'Kto, čo, kedy a za akých pravidiel.', output: 'Zadanie', who: 'Osobný partner' },
-                { title: 'Posúdenie foriem', detail: 'Domáce aj zahraničné možnosti.', output: 'Porovnanie riešení', who: '+ advokát, daňový partner' },
+                { title: 'Posúdenie foriem', detail: 'Slovenské, české aj zahraničné možnosti.', output: 'Porovnanie riešení', who: '+ advokát, daňový partner' },
                 { title: 'Nastavenie', detail: 'Štatút, správa, oprávnené osoby.', output: 'Založená schéma', who: '+ advokát' },
                 { title: 'Správa a revízia', detail: 'Majetok, pravidlá, zmeny v rodine.', output: 'Pravidelná kontrola', who: 'Osobný partner' },
             ]}
             services={[
-                { icon: <Search size={22} />, title: 'Posúdenie vhodných foriem', text: 'Nadácia, zverenecký či nadačný fond – čo zodpovedá vašim cieľom.' },
+                { icon: <Search size={22} />, title: 'Posúdenie vhodných foriem', text: 'Nadácia, zverenecký fond či zahraničná forma – čo zodpovedá vašim cieľom.' },
                 { icon: <Globe2 size={22} />, title: 'Zahraničné alternatívy', text: 'S overenými partnermi, ak domáce možnosti nestačia.' },
                 { icon: <ScrollText size={22} />, title: 'Štatút a pravidlá', text: 'Kto majetok spravuje, kto z neho má úžitok a za akých podmienok.' },
                 { icon: <Users size={22} />, title: 'Dedičské plánovanie', text: 'Prenos majetku bez fragmentácie a sporov.' },
                 { icon: <Network size={22} />, title: 'Prepojenie s holdingom', text: 'Ako schéma vlastní podiely, nehnuteľnosti a investície.' },
                 { icon: <HeartHandshake size={22} />, title: 'Verejnoprospešný účel', text: 'Ak chcete časť majetku venovať zmysluplnej veci.' },
             ]}
+            extra={<NadacieSekcia />}
             example={{
                 label: 'Modelová situácia',
                 text: 'Lekár vlastní ambulanciu, priestory a investície a má tri deti s rôznymi plánmi. S advokátom porovnáme možné schémy a nastavíme pravidlá: kto majetok spravuje, kto z neho má úžitok a ako sa ambulancia odovzdá – aby sa majetok po ňom nerozdelil.',
