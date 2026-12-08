@@ -27,6 +27,7 @@ import { PILLARS } from "../../components/ServicesNebula";
 import CestaLekara from "@/components/CestaLekara";
 import MyMedicalStrip from "@/components/MyMedicalStrip";
 import OrdinacnyIndexHook from "@/components/OrdinacnyIndexHook";
+import { DokazMarketing, TvarMediconectu } from "@/components/DokazATvar";
 
 
 /* ─── Animation Variants ─── */
@@ -273,13 +274,16 @@ export default function Home() {
                             <p className="text-lg lg:text-xl text-white/70 font-stolzl leading-relaxed mb-8 max-w-xl">
                                 Jeden partner pre lekára od atestácie po odovzdanie praxe. Začíname diagnózou vašej situácie, nie ponukou.
                             </p>
+                            {/* Hlavný vstup je mapa celej ambulancie (Ordinačný index), nie previerka webu: úvod má lekára
+                                zaradiť k partnerovi pre celú ambulanciu, nie k marketingovej agentúre (Viktor, 8. 12. 2026).
+                                Previerka webu ostáva vstupom piliera Healthcare marketing nižšie na stránke a v reklame. */}
                             <div className="flex flex-col sm:flex-row gap-4">
-                                <a href="#kontakt" className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5">
-                                    Bezplatná 30-minútová konzultácia
+                                <Link href="/ordinacny-index" className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5 xl:whitespace-nowrap">
+                                    Pozrieť mapu celej ambulancie
                                     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-                                </a>
-                                <a href="/konzultacia" className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#88D5DB]/40 text-[#FAFAF8] font-semibold px-7 py-3.5">
-                                    Vyberte, čo dnes riešite
+                                </Link>
+                                <a href="/konzultacia" className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#88D5DB]/40 text-[#FAFAF8] font-semibold px-7 py-3.5 xl:whitespace-nowrap">
+                                    Bezplatná 30-minútová konzultácia
                                 </a>
                             </div>
                         </div>
@@ -335,15 +339,22 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* Poradie od 8. 12. 2026: otázka Ordinačného indexu → tvár → Cesta lekára → štyri oblasti →
+                dôkaz z marketingu a previerka webu. Pás MyMedical je až pod newsletterom, aby návštevníka
+                neodvádzal uprostred stránky. */}
+            <OrdinacnyIndexHook />
+            <TvarMediconectu />
+
             {/* ═══════════════ CESTA LEKÁRA ═══════════════ */}
             <CestaLekara />
-            <OrdinacnyIndexHook />
-            <MyMedicalStrip />
 
             {/* ═══════════════ SERVICES (Interactive Showcase) ═══════════════ */}
             <div id="sluzby" className="absolute -mt-24 h-24 w-full pointer-events-none" />
 
             <ServicesCards />
+
+            {/* Dôkaz z piliera Healthcare marketing, hneď za ním bezplatná previerka webu */}
+            <DokazMarketing />
 
             {/* Bezplatná previerka webu – tlačidlo otvorí okno s formulárom (Viktor, 24. 11. 2026) */}
             <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
@@ -572,9 +583,7 @@ export default function Home() {
                 </div>
             </Section>
 
-
-
-
+            <MyMedicalStrip />
 
         </div>
     );
