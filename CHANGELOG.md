@@ -1,3 +1,11 @@
+## 2026-12-08 – Ordevia na domovskej stránke: výraznejšie ikony nástrojov
+
+**Čo sa zmenilo**: Ikony v kartách „Web ambulancie, Sociálne siete, E-maily…“ boli malé (18 px) tenké čiary na bledom štvorci a na mobile splývali s kartou. Teraz je každá ikona 28 px v tmavej dlaždici 56 px (prechod z navy do tmavého tyrkysu, tyrkysový symbol, jemný tieň a svetlý okraj). Nadpis aj popis sú o stupeň väčšie, na šírke od tabletu je ikona nad nadpisom, aby sa nadpisy nelámali.
+
+**Prečo**: Viktor poslal snímku z mobilu so zadaním „tie ikony vylepši“; ikony nepôsobili ako súčasť značky a nebolo ich vidieť.
+
+**Dotknuté súbory**: `src/components/OrdeviaNastroje.tsx`.
+
 ## 2026-12-08 – Ordevia CRM na domovskej stránke a Rýchla mapa ambulancie
 
 **Čo sa zmenilo**:
