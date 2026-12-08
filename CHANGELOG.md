@@ -1,3 +1,21 @@
+## 2026-12-08 – Úvod: mapa celej ambulancie ako hlavný vstup, tvár pod úvodom, dôkaz pri marketingu
+
+**Čo sa zmenilo** (domovská stránka):
+- Hlavné tlačidlo v úvode je „Pozrieť mapu celej ambulancie“ a vedie na `/ordinacny-index`. Druhé tlačidlo je „Bezplatná 30-minútová konzultácia“ (vedie na `/konzultacia`). Nadpis H1 a text pod ním sa nemenia.
+- Hneď pod úvodom je otázka Ordinačného indexu („Čo sa stane s ambulanciou, ak vy nebudete ordinovať tri mesiace?“) a pod ňou nová sekcia `TvarMediconectu`: fotka, meno a citát PhDr. Víťazoslava Struhára (citát prevzatý z článku `databaza-pacientov-aktivum`) s odkazom na O nás.
+- Nová sekcia `DokazMarketing` za štyrmi oblasťami, tesne pred blokom previerky webu: merané čísla jednej kampane (Klient A, anonymizované: +42 % rezervácií na prevenciu, 1 618 oslovených pacientov, 71 % otvorených e-mailov, graf pred/po ako index 100 → 142) s nadtitulom „Healthcare marketing · výsledok z praxe“.
+- Nové poradie sekcií: úvod → Ordinačný index → tvár → Cesta lekára → štyri oblasti → dôkaz z marketingu → previerka webu → Ako spolupracujeme → záverečná výzva → newsletter → pás MyMedical. Pás MyMedical bol dovtedy uprostred stránky.
+
+**Prečo**: previerka úvodnej stránky 8. 12. 2026 (projekt Marketingový avatar). Úvod nemal meno človeka, najsilnejšia otázka stránky bola až vo 4. sekcii a jediný meraný výsledok bol len na podstránke Výsledky. Prvý návrh dával do úvodu previerku webu a prípad +42 %; Viktor ho zamietol, lebo by lekár Mediconect zaradil medzi marketingové agentúry. Preto úvod vedie na mapu celej ambulancie a dôkaz z marketingu aj previerka webu sú spolu až pri pilieri Healthcare marketing. Previerka webu ostáva vstupom v reklame (od 4. 1. 2027).
+
+**Dotknuté súbory**: `src/app/(marketing)/HomeContent.tsx`, `src/components/DokazATvar.tsx` (nový), `CHANGELOG.md`.
+
+**Ako vyhodnotiť**: po 3–4 týždňoch porovnať vo Vercel Analytics návštevy `/ordinacny-index` z domovskej stránky a počet odoslaných konzultácií (`konzultacia_odoslana`) s obdobím pred zmenou.
+
+**Čo treba doplniť ručne**: nič.
+
+**Pozor na**: čísla v `DokazMarketing` musia ostať zhodné so stránkou `/vysledky` a s článkom `strategicka-reaktivacia-pacientskej-databazy`. Do úvodu nepatrí dôkaz ani výzva z jedného piliera. Cena Ordinačného indexu sa na webe naďalej neuvádza.
+
 ## 2026-12-08 – SEO: kratší titulok a popis článku o marketingu zubných ambulancií
 
 **Čo sa zmenilo** (`content/blog/marketing-v-zubnej-ambulancii.mdx`, len frontmatter):
