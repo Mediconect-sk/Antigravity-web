@@ -15,7 +15,9 @@ export type ConversionEvent =
     | "klik_telefon" // klik na tel: odkaz
     | "klik_email" // klik na mailto: odkaz
     | "klik_mymedical" // prechod na mymedical.sk
-    | "klik_socialna_siet"; // prechod na profil firmy (Facebook, Instagram, Google)
+    | "klik_socialna_siet" // prechod na profil firmy (Facebook, Instagram, Google)
+    | "mapa_zacata" // prvá odpoveď v Rýchlej mape ambulancie (bez obsahu odpovedí)
+    | "mapa_dokoncena"; // zobrazená mapa (len počet oblastí na overenie)
 
 const LEAD_EVENTS: ReadonlySet<ConversionEvent> = new Set([
     "dopyt_odoslany",
