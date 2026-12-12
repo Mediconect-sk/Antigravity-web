@@ -1,3 +1,17 @@
+## 2026-12-12 – Efektívna ambulancia: ťažisko na úhradách od zdravotných poisťovní (Kontrola vykazovania a úhrad)
+
+**Čo sa zmenilo**: Stránka `/business-partner/efektivna-a-ziskova-ambulancia` sa prepísala okolo novej služby „Kontrola vykazovania a úhrad“. Nový nadpis „Každý odpracovaný výkon má byť aj uhradený.“, schéma „Kde sa strácajú úhrady“ (výkon → vykázanie → kontrola poisťovne → úhrada, pod každým krokom miesto úniku), úvod o probléme, komu pomáhame, postup v štyroch krokoch (úvodný rozhovor, kontrola vzorky, návrh optimalizácie a opráv, zavedenie a sledovanie), štyri služby (kontrola vykazovania, návrh optimalizácie, oprava chýb, sledovanie úhrad), blok „Kde hľadáme“, blok „Čo sľubujeme a čo nie“, modelová situácia (označená ako fiktívna), šesť častých otázok v HTML aj ako FAQPage JSON-LD, nová fotografia a výzva na úvodný rozhovor. Doterajších osem oblastí efektívnej ambulancie (ekonomika, cenník, vyťaženie, procesy, nábor, administratíva, databáza, kľúčové čísla) ostalo ako pás „Ďalšie oblasti“. Titulok a popis v `ROUTES` sa zmenili na úhrady od poisťovní, adresa ostala. Karta na prehľade Business partner má nový slogan.
+
+**Prečo**: Viktor 12. 12. 2026 zadal, aby stránka smerovala k službe lepšej preplatenosti úhrad od poisťovní (kontrola dávok, návrh optimalizácie, oprava chýb) a schválil návrh stránky. Adresu sme nechali kvôli SEO a doterajším odkazom. Názov „Kontrola vykazovania a úhrad“ namiesto „audit dávok“ je zámerný (slovo „audit“ sa pri službách Mediconectu nepoužíva, rozhodnutie z 11. 11. 2026). Titulok stojí na „uhradené“, nie na „vymožené“, pretože Mediconect nie je advokátska kancelária.
+
+**Dotknuté súbory**: `src/app/(marketing)/business-partner/efektivna-a-ziskova-ambulancia/` (`Content.tsx`, `page.tsx`, nové `UhradyExtra.tsx` a `faq.ts`), `src/lib/seo.ts` (záznam v `ROUTES`), `src/components/BusinessPartnerAreas.tsx`, `public/images/business-partner/uhrady-poistovne-v1.webp`.
+
+**Fotografia** (licencia Unsplash): Vitaly Gariev, photo-1758691462848-31a39258dbd8.
+
+**Čo treba doplniť ručne**: pred spustením kampane musí byť pomenovaný človek alebo partner, ktorý kontrolu dávok reálne robí, a musí existovať vzor zmluvy o spracúvaní osobných údajov. Cenový model na web nepatrí a rozhoduje Viktor. Stránka sľubuje advokáta na spory, treba mať dohodnutého.
+
+**Pozor na**: Na stránke nesmú byť čísla, percentá ani sľub konkrétnej sumy, a výslovne sa vykazujú len skutočne poskytnuté výkony. Zoznam v `faq.ts` číta server (JSON-LD) aj klient, upravuje sa len tam. Údaje o povinných poliach dávky a o spätných kontrolách poisťovne vychádzajú z verejných materiálov VšZP a súdneho rozhodnutia; pre ambulancie všeobecnej praxe ich treba pri prvých klientoch overiť.
+
 ## 2026-12-08 – Ordevia na domovskej stránke: výraznejšie ikony nástrojov
 
 **Čo sa zmenilo**: Ikony v kartách „Web ambulancie, Sociálne siete, E-maily…“ boli malé (18 px) tenké čiary na bledom štvorci a na mobile splývali s kartou. Teraz je každá ikona 28 px v tmavej dlaždici 56 px (prechod z navy do tmavého tyrkysu, tyrkysový symbol, jemný tieň a svetlý okraj). Nadpis aj popis sú o stupeň väčšie, na šírke od tabletu je ikona nad nadpisom, aby sa nadpisy nelámali.

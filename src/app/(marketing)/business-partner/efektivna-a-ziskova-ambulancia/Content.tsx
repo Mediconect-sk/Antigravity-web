@@ -1,68 +1,68 @@
 'use client';
 
 import PillarPage from '@/components/PillarPage';
-import { BarChart3, Users, ClipboardList, CalendarClock, Receipt, Database, Workflow, LineChart } from 'lucide-react';
+import { ClipboardCheck, SlidersHorizontal, Wrench, LineChart } from 'lucide-react';
 import { trail } from '@/lib/seo';
+import UhradyExtra, { UhradyDiagram } from './UhradyExtra';
 
 /**
  * Business partner → Efektívna a zisková ambulancia.
- * Obsah z architektúry značky (pilier Prevádzka a manažment: procesy, role,
- * personál, administratíva, prehľad čísel) a brožúry MyMedical
- * („Stabilná a predvídateľná ambulancia", „Databáza ako strategické aktívum").
- * Bez sľubov konkrétneho rastu tržieb.
+ * Od 12. 12. 2026 je ťažiskom služba „Kontrola vykazovania a úhrad“ (úhrady od
+ * zdravotných poisťovní). Doterajšie oblasti efektívnej ambulancie ostali ako
+ * pás „Ďalšie oblasti“ v UhradyExtra.tsx. Bez sľubov konkrétnej sumy alebo percenta,
+ * bez čísel; vykazujú sa len skutočne poskytnuté výkony.
  */
 export default function EfektivnaContent() {
     return (
         <PillarPage
             breadcrumbs={trail('/business-partner/efektivna-a-ziskova-ambulancia')}
             badge="Business partner · Efektívna a zisková ambulancia"
-            title="Ambulancia, ktorá funguje aj bez vás pri telefóne."
-            subtitle="Procesy, tím, vyťaženie ordinačných hodín a čísla, ktorým rozumiete. Menej administratívy a výpadkov, viac času na pacientov – a stabilná ekonomika praxe."
-            image={{ src: '/images/business-partner/efektivna-a-ziskova-ambulancia.webp', alt: 'Prehľad kľúčových čísel a grafov na obrazovke notebooku' }}
+            title="Každý odpracovaný výkon má byť aj uhradený."
+            subtitle="Skontrolujeme, ako vaša ambulancia vykazuje dávky zdravotným poisťovniam, nájdeme chyby a nezúčtované výkony a navrhneme opravy. Cieľom je vyšší podiel výkonov, ktoré poisťovňa uzná a uhradí."
+            image={{ src: '/images/business-partner/uhrady-poistovne-v1.webp', alt: 'Lekárka pri notebooku v ambulancii kontroluje vykazovanie' }}
+            lead={<UhradyDiagram />}
             intro={{
-                heading: <>Stabilná a predvídateľná ambulancia <span className="text-gradient">namiesto hasenia požiarov.</span></>,
-                text: 'Zisk ambulancie sa nerodí len z počtu pacientov, ale z toho, ako je prevádzka nastavená: kto čo robí, ako sa pacienti objednávajú, ako sú vyťažené ordinačné hodiny a prístroje a či viete, ktoré výkony a služby sa vám naozaj oplatia. Prevádzku zmapujeme, nastavíme procesy a role, odbremeníme tím od administratívy a raz mesačne spolu prejdeme kľúčové čísla.',
+                heading: <>Peniaze neunikajú len tam, kde chýbajú pacienti. <span className="text-gradient">Unikajú aj medzi výkonom a platbou.</span></>,
+                text: 'Výkon sa odvedie, no zapíše sa neúplne alebo s chybným údajom. Poisťovňa ho vráti alebo neuzná a oprava sa nepodá. V zabehnutej ambulancii si to nikto nevšimne, pretože nikto nemá čas porovnať odvedenú prácu s uhradenou. My to urobíme za vás.',
             }}
             audience={[
-                ['Majiteľ zabehnutej ambulancie', 'Má plnú čakáreň, no výsledok tomu nezodpovedá.'],
-                ['Lekár s rastúcim tímom', 'Potrebuje jasné role, náplne práce a zaškolenie.'],
-                ['Ambulancia s drahými prístrojmi', 'Chce ich lepšie vyťažiť a poznať návratnosť.'],
+                ['Ambulancia, ktorej sa dávky často vracajú', 'Riadky sa vracajú alebo neuznávajú a nikto presne nevie prečo.'],
+                ['Ambulancia po zmene softvéru alebo personálu', 'Nový systém alebo nová sestra pri vykazovaní prinášajú nové chyby.'],
+                ['Lekár pred predajom alebo odovzdaním praxe', 'Čistý stav vykazovania je dôveryhodnejší podklad pre kupujúceho.'],
             ]}
             steps={[
-                { title: 'Audit prevádzky', detail: 'Procesy, tím, objednávanie, čísla.', output: 'Mapa prevádzky a slabých miest', who: 'Osobný partner, analytik' },
-                { title: 'Plán zlepšení', detail: 'Čo hneď, čo neskôr, s akým dopadom.', output: 'Plán krokov', who: 'Osobný partner' },
-                { title: 'Zavedenie', detail: 'Procesy, role, nástroje, zaškolenie.', output: 'Nastavená prevádzka', who: '+ tím ambulancie' },
-                { title: 'Kľúčové čísla', detail: 'Ako sa prax vyvíja a ďalšie kroky.', output: 'Prehľad kľúčových čísel', who: 'Osobný partner' },
+                { title: 'Úvodný rozhovor', detail: 'Ako vykazujete, čo vám poisťovne vracajú a čo vás trápi.', output: 'Dohodnutý rozsah kontroly', who: 'Osobný partner' },
+                { title: 'Kontrola vzorky', detail: 'Dohoda o spracúvaní údajov a preverenie dávok za zvolené obdobie.', output: 'Prehľad miest, kde unikajú úhrady', who: 'Osobný partner, analytik' },
+                { title: 'Návrh optimalizácie a opráv', detail: 'Čo zmeniť pri vykazovaní a ktoré dávky opraviť a podať znova.', output: 'Zoznam chýb a plán opráv', who: '+ tím ambulancie' },
+                { title: 'Zavedenie a sledovanie', detail: 'Opravy, nastavenie postupov a mesačný prehľad úhrad.', output: 'Mesačný prehľad vykázané / uhradené / zamietnuté', who: 'Osobný partner' },
             ]}
             services={[
-                { icon: <BarChart3 size={22} />, title: 'Ekonomika ambulancie', text: 'Náklady, príjmy, kapitácia, výkony a doplnkové služby v jednom prehľade.' },
-                { icon: <Receipt size={22} />, title: 'Cenník a doplnkové služby', text: 'Ktoré výkony a služby sa oplatia a ako ich pacientom ponúknuť eticky.' },
-                { icon: <CalendarClock size={22} />, title: 'Vyťaženie hodín a prístrojov', text: 'Riadenie toku pacientov namiesto pasívneho čakania.' },
-                { icon: <Workflow size={22} />, title: 'Procesy a role', text: 'Kto čo robí – od recepcie po lekára, s jasnými náplňami práce.' },
-                { icon: <Users size={22} />, title: 'Nábor a zaškolenie', text: 'Sestra a recepcia, ktoré vedia, čo majú robiť, aj keď nie ste pri nich.' },
-                { icon: <ClipboardList size={22} />, title: 'Administratíva a GDPR', text: 'Menej papierovania a poriadok v dokumentácii a ochrane údajov.' },
-                { icon: <Database size={22} />, title: 'Databáza pacientov ako aktívum', text: 'Z kartotéky aktívna databáza – aj vyššia hodnota praxe pri predaji.' },
-                { icon: <LineChart size={22} />, title: 'Kľúčové čísla ambulancie', text: 'Kľúčové ukazovatele ambulancie zrozumiteľne na jednom mieste.' },
+                { icon: <ClipboardCheck size={22} />, title: 'Kontrola vykazovania', text: 'Preveríme dávky za zvolené obdobie voči dokumentácii a pravidlám poisťovní.' },
+                { icon: <SlidersHorizontal size={22} />, title: 'Návrh optimalizácie', text: 'Navrhneme, čo a ako vykazovať a čo zmeniť v ambulancii, aby chyby nevznikali.' },
+                { icon: <Wrench size={22} />, title: 'Oprava chýb', text: 'Pripravíme opravy a opakované podania. Právne posúdenie sporov patrí advokátovi.' },
+                { icon: <LineChart size={22} />, title: 'Sledovanie úhrad', text: 'Mesačne uvidíte, čo ste vykázali, čo vám poisťovňa uhradila a čo vrátila.' },
             ]}
+            extra={<UhradyExtra />}
             example={{
-                label: 'Modelová situácia',
-                text: 'Všeobecný lekár má plnú čakáreň, sestra trávi pol dňa pri telefóne a na konci mesiaca nevie, prečo výsledok nerastie. Zmapujeme prevádzku, presunieme objednávanie a pripomienky do online systému, nastavíme role a doplnkové služby a raz mesačne spolu prejdeme čísla.',
+                label: 'Modelová situácia (fiktívna)',
+                text: 'Všeobecný lekár si všimne, že časť vykázaných riadkov sa mesiac čo mesiac vracia a nikto ich neopravuje. Po kontrole vzorky sa ukáže, že za tým stoja dve opakujúce sa chyby v nastavení vykazovania. Ambulancia ich odstráni, opraví a znova podá, čo sa dá, a vrátené riadky potom sleduje každý mesiac.',
             }}
             outputs={[
-                'Mapa prevádzky a slabých miest',
-                'Jasné procesy, role a náplne práce',
-                'Lepšie vyťaženie hodín a prístrojov',
-                'Prehľad kľúčových čísel ambulancie',
+                'Prehľad miest, kde ambulancia prichádza o úhrady',
+                'Zoznam chýb s návrhom opráv',
+                'Pripravené opravy a opakované podania',
+                'Mesačný prehľad vykázané / uhradené / zamietnuté',
             ]}
             links={[
-                { label: 'Samoplatcovské služby', text: 'Ktorá služba mimo poisťovne sa vám oplatí a koľko návštev potrebuje.', href: '/business-partner/samoplatcovske-sluzby' },
-                { label: 'Automatizácie a AI', text: 'Objednávanie, pripomienky a komunikácia s pacientmi.', href: '/sluzby/crm-a-automatizacie' },
-                { label: 'Healthcare marketing', text: 'Správni pacienti a práca s databázou.', href: '/sluzby' },
+                { label: 'Samoplatcovské služby', text: 'Príjmy mimo poisťovne, ktoré sa oplatia.', href: '/business-partner/samoplatcovske-sluzby' },
+                { label: 'Automatizácie a AI', text: 'Objednávanie, pripomienky a menej administratívy.', href: '/sluzby/crm-a-automatizacie' },
+                { label: 'Predaj kmeňa a praxe', text: 'Čistý stav vykazovania pred odovzdaním praxe.', href: '/business-partner/predaj-kmena-a-praxe' },
                 { label: 'Správa podnikateľských rizík', text: 'Ochrana prevádzky, príjmu a údajov.', href: '/business-partner/sprava-podnikatelskych-rizik' },
             ]}
+            legal="Kontrola vykazovania a úhrad nie je právna služba ani záruka výsledku. Výsledok závisí od stavu vykazovania v konkrétnej ambulancii. Spory so zdravotnou poisťovňou posudzuje advokát."
             cta={{
-                title: 'Kde vaša ambulancia stráca čas a peniaze?',
-                description: 'Prejdeme vašu prevádzku a čísla. Dostanete konkrétny plán, čo zmeniť ako prvé.',
+                title: 'Koľko z odvedenej práce sa vám skutočne vráti?',
+                description: 'Prejdeme vaše vykazovanie a povieme vám, kde sa oplatí pozrieť ako prvé. Úvodný rozhovor je bezplatný.',
             }}
         />
     );
