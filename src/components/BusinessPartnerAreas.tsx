@@ -31,8 +31,8 @@ export const BP_AREAS = [
     {
         href: '/business-partner/efektivna-a-ziskova-ambulancia',
         label: 'Efektívna ambulancia',
-        claim: 'Ambulancia, ktorá funguje aj bez vás pri telefóne.',
-        text: 'Procesy, tím, vyťaženie hodín a prístrojov, cenník a kľúčové čísla – stabilná ekonomika praxe.',
+        claim: 'Každý odpracovaný výkon má byť aj uhradený.',
+        text: 'Kontrola vykazovania a úhrad od poisťovní, procesy, tím a kľúčové čísla – stabilná ekonomika praxe.',
         image: '/images/business-partner/efektivna-a-ziskova-ambulancia.webp',
         alt: 'Prehľad kľúčových čísel a grafov na obrazovke notebooku',
         icon: <Ikona name="trending" size={28} />,

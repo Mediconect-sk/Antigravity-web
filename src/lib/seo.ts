@@ -395,11 +395,11 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/business-partner/efektivna-a-ziskova-ambulancia": {
         label: "Efektívna ambulancia",
-        title: "Efektívna ambulancia – procesy, tím a čísla",
+        title: "Úhrady od zdravotných poisťovní – kontrola vykazovania pre ambulancie",
         description:
-            "Audit prevádzky, procesy a role, vyťaženie ordinačných hodín a prístrojov, cenník a doplnkové služby a kľúčové čísla ambulancie.",
+            "Zistíme, kde ambulancia prichádza o úhrady od poisťovní: chyby vo vykazovaní, neuznané výkony aj nezúčtovanú prácu. Navrhneme opravy a sledujeme výsledok.",
         parent: "/business-partner",
-        serviceName: "Manažment a ekonomika ambulancie",
+        serviceName: "Kontrola vykazovania a úhrad od zdravotných poisťovní",
         priority: 0.8,
         changeFrequency: "monthly",
     },
