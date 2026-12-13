@@ -1,3 +1,15 @@
+## 2026-12-13 – Samoplatcovské služby: blok „Prečo to patrí lekárovi“
+
+**Čo sa zmenilo**: Na stránke `/business-partner/samoplatcovske-sluzby` pribudla tmavá sekcia „Pacienta nezíska ten, kto ho lieči, ale ten, kto ho osloví prvý.“ hneď za sekciou „Pacienti už platia. Otázka je, komu.“ Vľavo text o tom, že komerčné poradne majú balík a cenu, ale nie sú lekári; vpravo štyri veci, ktoré vie len lekár (posúdiť príčinu, predpísať vyšetrenia hradené poisťovňou, zodpovedať za postup a dokumentáciu, rozhodnúť o liečbe).
+
+**Prečo**: Viktor 13. 12. 2026 schválil, aby text z newslettra Efektívna ambulancia č. 2 bol aj na webe. Lekár má pochopiť, že komerčná poradňa mu odoberá pacienta, ktorého vie liečiť sám.
+
+**Dotknuté súbory**: `src/app/(marketing)/business-partner/samoplatcovske-sluzby/Content.tsx` (nový komponent `PrecoLekar`).
+
+**Čo treba doplniť ručne**: pred zverejnením musí mať Mediconect zazmluvneného nutričného terapeuta (text ho spomína ako súčasť balíka). Viktor to 13. 12. 2026 potvrdil.
+
+**Pozor na**: nenamenovaný konkurent a žiadna konkrétna cena komerčnej poradne (porovnávacia reklama). Text hovorí len „stovky eur“. Názvy liekov sa neuvádzajú.
+
 ## 2026-12-12 – Efektívna ambulancia: ťažisko na úhradách od zdravotných poisťovní (Kontrola vykazovania a úhrad)
 
 **Čo sa zmenilo**: Stránka `/business-partner/efektivna-a-ziskova-ambulancia` sa prepísala okolo novej služby „Kontrola vykazovania a úhrad“. Nový nadpis „Každý odpracovaný výkon má byť aj uhradený.“, schéma „Kde sa strácajú úhrady“ (výkon → vykázanie → kontrola poisťovne → úhrada, pod každým krokom miesto úniku), úvod o probléme, komu pomáhame, postup v štyroch krokoch (úvodný rozhovor, kontrola vzorky, návrh optimalizácie a opráv, zavedenie a sledovanie), štyri služby (kontrola vykazovania, návrh optimalizácie, oprava chýb, sledovanie úhrad), blok „Kde hľadáme“, blok „Čo sľubujeme a čo nie“, modelová situácia (označená ako fiktívna), šesť častých otázok v HTML aj ako FAQPage JSON-LD, nová fotografia a výzva na úvodný rozhovor. Doterajších osem oblastí efektívnej ambulancie (ekonomika, cenník, vyťaženie, procesy, nábor, administratíva, databáza, kľúčové čísla) ostalo ako pás „Ďalšie oblasti“. Titulok a popis v `ROUTES` sa zmenili na úhrady od poisťovní, adresa ostala. Karta na prehľade Business partner má nový slogan.
