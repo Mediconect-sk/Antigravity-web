@@ -130,6 +130,48 @@ function PrecoHmotnost() {
     );
 }
 
+/* ---------- 1b. Prečo tento program patrí lekárovi ---------- */
+
+const LEKAR_VIE = [
+    'Posúdiť, prečo pacient priberá. Hmotnosť môže ovplyvňovať ochorenie alebo liek, ktorý pacient užíva, a to sa z jedálnička nevyčíta.',
+    'Predpísať vyšetrenia, ktoré pri zdravotnej indikácii hradí poisťovňa, a vyhodnotiť ich v súvislosti s ostatnými ochoreniami pacienta, napríklad tlakom alebo cukrovkou.',
+    'Zodpovedať za postup a zapísať ho do dokumentácie, v ktorej už pacienta pozná.',
+    'Rozhodnúť o liečbe, ak je indikovaná.',
+];
+
+function PrecoLekar() {
+    return (
+        <section id="preco-lekar" className="py-16 relative z-10">
+            <div className="max-w-6xl mx-auto px-6 lg:px-8">
+                <div className="rounded-[2rem] p-8 lg:p-12" style={{ backgroundColor: '#041D2C', color: '#FAFAF8' }}>
+                    <span className="text-sm font-bold uppercase tracking-widest block mb-3 font-kanit" style={{ color: '#88D5DB' }}>Prečo to patrí lekárovi</span>
+                    <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-6" style={{ color: '#FAFAF8' }}>Pacienta nezíska ten, kto ho lieči, ale ten, kto ho osloví prvý.</h2>
+                    <div className="grid lg:grid-cols-2 gap-10">
+                        <div className="space-y-4 font-stolzl leading-relaxed" style={{ color: 'rgba(250,250,248,0.85)' }}>
+                            <p>Komerčné výživové poradne to vedia: majú jasný balík, cenu a objednanie cez web. Pacient, ktorý mohol ostať vo vašej ambulancii, odchádza tam. Podľa verejných cenníkov platí za takýto program stovky eur.</p>
+                            <p>Jedno však nevedia ponúknuť. <strong style={{ color: '#88D5DB' }}>Nie sú lekári.</strong></p>
+                            <p>Čo ambulancii chýba, nie je odbornosť. Chýba balík: program s jasným obsahom a cenou, objednanie bez telefonátu, nutričný terapeut po boku a kontroly, ktoré nikto nezabudne dohodnúť.</p>
+                            <p>Pacient potom nemusí platiť poradni za to, čo mu môže zabezpečiť vlastný lekár. A lekár si nechá pacienta, ktorého by inak stratil.</p>
+                        </div>
+                        <div>
+                            <p className="text-lg font-bold font-kanit mb-4" style={{ color: '#88D5DB' }}>Čo vie len lekár</p>
+                            <ul className="space-y-4">
+                                {LEKAR_VIE.map((t) => (
+                                    <li key={t} className="flex gap-3 font-stolzl leading-relaxed" style={{ color: 'rgba(250,250,248,0.85)' }}>
+                                        <Check size={20} className="shrink-0 mt-1" style={{ color: '#4CADB6' }} aria-hidden />
+                                        <span>{t}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                    <p className="text-[11px] font-stolzl mt-8" style={{ color: 'rgba(250,250,248,0.45)' }}>Porovnanie je ilustračné, vychádza z verejne dostupných cenníkov komerčných poradní.</p>
+                </div>
+            </div>
+        </section>
+    );
+}
+
 /* ---------- 2. Cesta pacienta: sedem služieb ---------- */
 
 // Obrázky: diagnostika, doplnky a partneri sú fotky, ktoré web už používa
@@ -472,6 +514,7 @@ function Lead() {
         <>
             <UvodnaVyzva />
             <PrecoHmotnost />
+            <PrecoLekar />
             <CestaPacienta />
             <Ekonomika />
             <Pravidla />
