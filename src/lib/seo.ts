@@ -467,9 +467,9 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Efektívna správa daní",
         title: "Efektívna správa daní pre lekárov a ambulancie",
         description:
-            "Vyplácanie zisku, daňová efektivita štruktúry a daňové dopady predaja praxe – s partnerskou účtovnou a daňovou kanceláriou.",
+            "Vyplácanie zisku, daňová efektivita štruktúry a daňové dopady predaja praxe – s daňovým partnerom.",
         parent: "/sprava-a-ochrana-majetku",
-        serviceName: "Daňové služby pre lekárov (v spolupráci s partnerskou účtovnou a daňovou kanceláriou)",
+        serviceName: "Daňové služby pre lekárov (v spolupráci s daňovým partnerom)",
         priority: 0.7,
         changeFrequency: "monthly",
     },

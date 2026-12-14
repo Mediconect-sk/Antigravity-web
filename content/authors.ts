@@ -40,14 +40,14 @@ export const AUTHORS = {
         sameAs: [],
     },
     /**
-     * Externý autor – partnerská účtovná a daňová kancelária (14. 11. 2026).
+     * Externý autor – partnerská účtovná kancelária (14. 11. 2026; od 14. 12. 2026 bez zmienky o daniach, BILVAO daňové poradenstvo neposkytuje).
      * Fotka dodaná Viktorom 14. 11. 2026 (výrez hlava a ramená, 400 × 400 px; súbor jakub-buchel-foto.webp).
      */
     "jakub-buchel": {
         id: `${BASE_URL}/#jakub-buchel`,
         name: "Ing. Jakub Buchel",
         jobTitle: "CEO, BILVAO s. r. o.",
-        bio: "Vedie BILVAO s. r. o., partnerskú účtovnú a daňovú kanceláriu Mediconectu. Pre lekárov a ambulancie rieši účtovníctvo, mzdy a nastavenie toho, ako sa zisk firmy dostane k lekárovi.",
+        bio: "Vedie BILVAO s. r. o., partnerskú účtovnú kanceláriu Mediconectu. Pre lekárov a ambulancie rieši účtovníctvo, mzdy, personalistiku a ekonomické analýzy.",
         image: "/images/autori/jakub-buchel-foto.webp",
         sameAs: [],
         worksFor: { name: "BILVAO s. r. o.", url: "https://www.bilvao.com" },
