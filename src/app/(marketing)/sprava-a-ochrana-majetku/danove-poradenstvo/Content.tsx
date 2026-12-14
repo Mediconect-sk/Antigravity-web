@@ -5,8 +5,9 @@ import { Coins, Network, FileText, KeyRound, TrendingUp, RefreshCw, Receipt, Use
 import { FINANCE_DISCLOSURE, trail } from '@/lib/seo';
 
 /**
- * Správa majetku → Efektívna správa daní. Daňové a účtovné služby poskytuje partnerská spoločnosť
- * BILVAO s. r. o.; Mediconect koordinuje.
+ * Správa majetku → Efektívna správa daní. Daňové služby poskytuje daňový partner; Mediconect koordinuje.
+ * BILVAO s. r. o. sa na tejto stránke neuvádza: daňové poradenstvo neposkytuje a nesmie byť s ním
+ * spájaný (zmluva o spolupráci, bod 8.3, 14. 12. 2026).
  *
  * Stránka dočasne nesľubuje „daňového poradcu – člena SKDP" (pripomienky partnera, 14. 11. 2026):
  * interne ho zatiaľ nemáme, zápis do SKDP je možný najskôr od januára 2027. Po zápise sa dá pôvodné
@@ -18,11 +19,11 @@ export default function DaneContent() {
             breadcrumbs={trail('/sprava-a-ochrana-majetku/danove-poradenstvo')}
             badge="Správa a ochrana majetku · Efektívna správa daní"
             title="Daňová efektivita v súlade so zákonom."
-            subtitle="Vyplácanie zisku, štruktúra a plánovanie s partnerskou účtovnou a daňovou kanceláriou. Koordináciu s ostatným majetkom preberáme my."
+            subtitle="Vyplácanie zisku, štruktúra a plánovanie s daňovým partnerom. Koordináciu s ostatným majetkom preberáme my."
             image={{ src: '/images/sprava-majetku/danove-poradenstvo.webp', alt: 'Ruky pri kalkulačke a klávesnici na pracovnom stole' }}
             intro={{
                 heading: <>Dane ako súčasť plánu, <span className="text-gradient">nie až v marci.</span></>,
-                text: 'Daňové rozhodnutia majú zmysel vtedy, keď sú súčasťou celého plánu – štruktúry, investícií, renty aj odovzdania praxe. Daňové a účtovné služby poskytuje partnerská účtovná a daňová kancelária. My zabezpečíme, aby jej odporúčania zapadli do vašej architektúry majetku a nikto nepracoval naslepo.',
+                text: 'Daňové rozhodnutia majú zmysel vtedy, keď sú súčasťou celého plánu – štruktúry, investícií, renty aj odovzdania praxe. Daňové služby poskytuje daňový partner. My zabezpečíme, aby jeho odporúčania zapadli do vašej architektúry majetku a nikto nepracoval naslepo.',
             }}
             audience={[
                 ['Majiteľ ambulancie', 'Rieši vyplácanie zisku a odmeny.'],
@@ -31,7 +32,7 @@ export default function DaneContent() {
             ]}
             steps={[
                 { title: 'Prehľad', detail: 'Príjmy, štruktúra, plány.', output: 'Zadanie pre partnera', who: 'Osobný partner' },
-                { title: 'Analýza', detail: 'Súčasný stav a možnosti.', output: 'Odporúčania', who: '+ daňový a účtovný partner' },
+                { title: 'Analýza', detail: 'Súčasný stav a možnosti.', output: 'Odporúčania', who: '+ daňový partner' },
                 { title: 'Nastavenie', detail: 'Štruktúra, vyplácanie, zmluvy.', output: 'Nastavené riešenie', who: '+ advokát podľa potreby' },
                 { title: 'Ročná revízia', detail: 'Zmeny zákonov aj vášho života.', output: 'Ročná kontrola', who: 'Osobný partner' },
             ]}
@@ -49,7 +50,7 @@ export default function DaneContent() {
             ]}
             example={{
                 label: 'Modelová situácia',
-                text: 'Majiteľ ambulancie si roky vypláca zisk rovnakým spôsobom a popri tom prednáša. S daňovým a účtovným partnerom prejdeme celý obraz – odmenu, dividendy, živnosť aj investície – a nastavíme vyplácanie tak, aby zapadlo do jeho plánu renty.',
+                text: 'Majiteľ ambulancie si roky vypláca zisk rovnakým spôsobom a popri tom prednáša. S daňovým partnerom prejdeme celý obraz – odmenu, dividendy, živnosť aj investície – a nastavíme vyplácanie tak, aby zapadlo do jeho plánu renty.',
             }}
             outputs={[
                 'Daňová analýza a odporúčania',
@@ -63,10 +64,10 @@ export default function DaneContent() {
                 { label: 'Architektúra majetku', text: 'Dane ako súčasť celého plánu.', href: '/sprava-a-ochrana-majetku/architektura-majetku' },
                 { label: 'Predaj kmeňa a praxe', text: 'Daňové dopady odovzdania praxe.', href: '/business-partner/predaj-kmena-a-praxe' },
             ]}
-            legal={`Daňové a účtovné služby poskytuje partnerská spoločnosť BILVAO s. r. o. Daňové poradenstvo v rozsahu zákona o daňových poradcoch poskytuje daňový poradca zapísaný v SKDP. Mediconect koordinuje, daňové služby neposkytuje. ${FINANCE_DISCLOSURE}`}
+            legal={`Daňové poradenstvo v rozsahu zákona o daňových poradcoch poskytuje daňový poradca zapísaný v SKDP. Mediconect koordinuje, daňové služby neposkytuje. ${FINANCE_DISCLOSURE}`}
             cta={{
                 title: 'Dane riešte s plánom.',
-                description: 'Prejdeme vaše príjmy a štruktúru a prepojíme vás s daňovým a účtovným partnerom, ktorý pozná situáciu lekárov.',
+                description: 'Prejdeme vaše príjmy a štruktúru a prepojíme vás s daňovým partnerom, ktorý pozná situáciu lekárov.',
             }}
         />
     );

@@ -1,3 +1,19 @@
+## 2026-12-14 – BILVAO už nie je na webe spájaný s daňami
+
+**Čo sa zmenilo**:
+- Stránka Efektívna správa daní (`/sprava-a-ochrana-majetku/danove-poradenstvo`): z právnej poznámky vypadla veta „Daňové a účtovné služby poskytuje partnerská spoločnosť BILVAO s. r. o.“. Ostáva: daňové poradenstvo poskytuje daňový poradca zapísaný v SKDP, Mediconect koordinuje + `FINANCE_DISCLOSURE`.
+- „Partnerská účtovná a daňová kancelária“ a „daňový a účtovný partner“ sú na celom webe nahradené „daňovým partnerom“ (stránka Dane, prehľad Správy majetku, `Sections.tsx`, Holdingová štruktúra, O nás, Ordinačný index, popis a názov služby v `seo.ts`).
+- Profil autora Ing. Jakuba Buchela: „partnerská účtovná kancelária“; rieši účtovníctvo, mzdy, personalistiku a ekonomické analýzy (predtým „účtovná a daňová kancelária“ a nastavenie výberu zisku).
+- Článok *Ambulancia v s.r.o.*: zo záverečného rámčeka vypadla veta, že daňové a účtovné služby poskytuje BILVAO. Text článku a autor ostali.
+
+**Prečo**: BILVAO v pripomienkach k zmluve o spolupráci (14. 12. 2026) vypustil daňové poradenstvo: neposkytuje ho a ani v najbližšom roku nebude. Mediconect ho v súvislosti s BILVAO nesmie uvádzať ani ponúkať – na webe, v článkoch, ponukách ani pri odporúčaní klientov (zmluva, bod 8.3). BILVAO ponúka len vedenie účtovníctva, mzdy, personalistiku a ekonomické analýzy. Spojenie „účtovná a daňová kancelária“ by čitateľ priradil k BILVAO, preto web hovorí len o daňovom partnerovi.
+
+**Dotknuté súbory**: `danove-poradenstvo/Content.tsx`, `sprava-a-ochrana-majetku/Sections.tsx`, `holdingova-struktura/Content.tsx`, `o-nas/Content.tsx`, `ordinacny-index/Content.tsx`, `src/components/WealthAreas.tsx`, `src/lib/seo.ts`, `content/authors.ts`, `content/blog/ambulancia-v-sro-ako-si-lekar-vybera-peniaze.mdx`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: Mediconect potrebuje daňového partnera – člena SKDP. Kým ho nemá, stránka Dane sľubuje službu bez konkrétneho poskytovateľa.
+
+**Pozor na**: BILVAO pri žiadnej daňovej téme nespomínať – ani v nových článkoch, rámčekoch či výzvach. Článok o s.r.o. ostáva pod menom autora (CEO BILVAO); ak autor požiada o zmenu, upraviť `author` v hlavičke článku.
+
 ## 2026-12-13 – Samoplatcovské služby: blok „Prečo to patrí lekárovi“
 
 **Čo sa zmenilo**: Na stránke `/business-partner/samoplatcovske-sluzby` pribudla tmavá sekcia „Pacienta nezíska ten, kto ho lieči, ale ten, kto ho osloví prvý.“ hneď za sekciou „Pacienti už platia. Otázka je, komu.“ Vľavo text o tom, že komerčné poradne majú balík a cenu, ale nie sú lekári; vpravo štyri veci, ktoré vie len lekár (posúdiť príčinu, predpísať vyšetrenia hradené poisťovňou, zodpovedať za postup a dokumentáciu, rozhodnúť o liečbe).
