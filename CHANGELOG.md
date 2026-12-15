@@ -1,3 +1,15 @@
+## 2026-12-15 – Pre lekárov: otázky zamestnaného lekára; karty pilierov aj pre zamestnaných lekárov
+
+**Čo sa zmenilo**:
+- Stránka Pre lekárov (`/pre-koho/pre-lekarov`): hneď za úvodom nová sekcia „Otázky, ktoré sa v nemocnici nepreberajú“ so štyrmi otázkami v prvej osobe (vlastná prax po atestácii, príjem, ochrana rodiny, dôchodok); každá vedie na príslušnú stránku. Úvod stránky ostal nezmenený.
+- Karty pilierov (`ServicesNebula.tsx`, úvodná stránka a karusel): Business partner „Vlastná prax od rozhodnutia po prvého pacienta.“ (predtým „Vaša ambulancia od prvého dňa…“), Správa majetku „Čo zarobíte v medicíne, má pracovať pre vás a vašu rodinu.“ (predtým „v ambulancii“).
+
+**Prečo**: Viktor chce pritiahnuť aj zamestnaných lekárov (15. 12. 2026); stránka, kam ich vedie tlačidlo z úvodu, nemala nič v ich slovách a karty hovorili len o ambulancii. Schválil len tieto tri zmeny, zvyšok stránky ostáva.
+
+**Dotknuté súbory**: `src/app/(marketing)/pre-koho/pre-lekarov/Content.tsx`, `src/components/ServicesNebula.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Otázky sú modelové, nie citácie klientov. Mediconect nemá daňového poradcu (BILVAO dane neposkytuje, zmluva bod 8.3), preto odpoveď o ochrane rodiny spomína len advokáta.
+
 ## 2026-12-15 – Predajné úpravy webu: pilier „Pacienti a reputácia“, nový nadpis, jedna cesta z úvodu, cena Indexu
 
 **Čo sa zmenilo**:
