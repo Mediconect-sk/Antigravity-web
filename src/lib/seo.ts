@@ -503,8 +503,8 @@ export const ROUTES: Record<string, RouteMeta> = {
         changeFrequency: "yearly",
     },
     "/vysledky": {
-        label: "Výsledky",
-        title: "Výsledky a prípadové štúdie",
+        label: "Výsledky a partneri",
+        title: "Výsledky, prípadové štúdie a partneri",
         description:
             "Nerobíme marketing pre dojmy, ale pre čísla. Pozrite si reálne dáta z projektov pre ambulancie, kliniky a diagnostické centrá.",
         parent: "/",

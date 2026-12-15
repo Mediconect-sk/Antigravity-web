@@ -1,3 +1,15 @@
+## 2026-12-15 – Výsledky a partneri
+
+**Čo sa zmenilo**: Stránka `/vysledky` sa volá „Výsledky a partneri“ (menu v pilieri Pacienti a reputácia, pätička, 404, titulok v `seo.ts`, nadpis stránky). Pred záverečnou výzvou pribudla sekcia „Kto robí odborné veci“ s dvoma partnermi: BILVAO s. r. o. (účtovníctvo, mzdy, personalistika, ekonomické analýzy; výslovne bez daňového poradenstva) a MyLife Slovensko, a.s. (finančné plánovanie a správa majetku, reg. č. NBS 279452, prepojená spoločnosť, s regulačnými údajmi Mediconectu). Adresa stránky sa nemení.
+
+**Prečo**: Web stál na jednom dôkaze a nemenoval nikoho, kto kryje odbornosť. Viktor 15. 12. 2026 schválil premenovať Výsledky namiesto novej položky v menu a doplniť partnerov s presným znením.
+
+**Dotknuté súbory**: `src/app/(marketing)/vysledky/Content.tsx`, `src/lib/seo.ts`, `src/components/SiteHeader.tsx`, `SiteFooter.tsx`, `src/app/not-found.tsx`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: advokát (názov a súhlas s uvedením menom) a referencie lekárov (CHIRAGO, MUDr. Čajka, dr. Makara po spustení nových webov, so súhlasom).
+
+**Pozor na**: BILVAO sa nesmie spájať s daňami (zmluva, bod 8.3). Číslo NBS 279452 pre MyLife dodal Viktor, verejne nebolo overené.
+
 ## 2026-12-15 – Web nesľubuje vlastného daňového partnera
 
 **Čo sa zmenilo**: Všade, kde web uvádzal „daňového partnera“, „partnerskú daňovú kanceláriu“ alebo „členov Slovenskej komory daňových poradcov“ ako súčasť služby Mediconectu, teraz hovorí o **vašom (klientovom) daňovom poradcovi**. Mediconect daňové služby neposkytuje a koordinuje len súvislosti s ostatným plánom. Dotknuté: Správa a ochrana majetku a jej podstránky (Efektívna správa daní, Holdingová štruktúra, Architektúra majetku, Nadačné schémy, Lifestyle property), Obchodné partnerstvo, Predaj kmeňa a praxe, O nás, Ordinačný index (tabuľka rolí, záverečný text, FAQ), Pre lekárov, karta piliera Správa majetku, `seo.ts` (popisy a názov služby), `llms.txt`. Advokát ostáva (Mediconect ho má).

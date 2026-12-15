@@ -20,7 +20,7 @@ const odkazy = [
     { href: "/sluzby", label: "Pacienti a reputácia" },
     { href: "/sluzby/crm-a-automatizacie", label: "Automatizácie a AI" },
     { href: "/sprava-a-ochrana-majetku", label: "Správa a ochrana majetku" },
-    { href: "/vysledky", label: "Výsledky" },
+    { href: "/vysledky", label: "Výsledky a partneri" },
     { href: "/blog", label: "Blog" },
 ];
 

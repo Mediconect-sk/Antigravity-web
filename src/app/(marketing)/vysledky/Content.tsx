@@ -8,6 +8,25 @@ import CaseStudyDashboard from '@/components/CaseStudyDashboard';
 import { TrendingUp, Award, Users, BarChart3, CheckCircle2 } from 'lucide-react';
 import { motion } from 'framer-motion';
 
+/* Odborní partneri (Viktor 15. 12. 2026). Pri každom len to, čo robí podľa zmluvy:
+   BILVAO iba účtovníctvo, mzdy, personalistika a ekonomické analýzy – nikdy dane (zmluva, bod 8.3).
+   MyLife je prepojená spoločnosť; regulačné údaje zhodné s FINANCE_DISCLOSURE.
+   Advokát pribudne po súhlase s uvedením menom. Referencie klientov len so súhlasom. */
+const partneri = [
+    {
+        nazov: 'BILVAO s. r. o.',
+        web: 'https://bilvao.com/',
+        uloha: 'Vedenie účtovníctva, mzdy, personalistika a ekonomické analýzy pre ambulancie.',
+        pozn: 'Službu poskytuje priamo BILVAO. Daňové poradenstvo neposkytuje.',
+    },
+    {
+        nazov: 'MyLife Slovensko, a.s.',
+        web: 'https://www.mylife.sk/',
+        uloha: 'Finančné plánovanie a správa majetku lekára (reg. č. NBS 279452).',
+        pozn: 'Prepojená spoločnosť. Mediconect je podriadený finančný agent (reg. č. NBS 287404) pod garantom UNIVERSAL maklérsky dom a.s. (reg. č. NBS 3389).',
+    },
+];
+
 const stats = [
     // Čísla sú z prípadovej štúdie nižšie (CaseStudyDashboard) – nie súhrnné
     // odhady. Nové číslo sem patrí len s meraním, ktoré ho dokladá.
@@ -22,7 +41,7 @@ export default function ResultsPage() {
         <div className="min-h-screen">
             <PageHero
                 breadcrumbs={trail("/vysledky")}
-                title="Výsledky našej práce" 
+                title="Výsledky a partneri" 
                 subtitle="Nerobíme marketing pre dojmy. Vyhodnocujeme ho podľa reálnych čísel a výsledky ukazujeme transparentne."
                 badge="Dáta a fakty"
             />
@@ -92,6 +111,27 @@ export default function ResultsPage() {
                                 </p>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Odborní partneri */}
+            <section className="pb-24 relative z-10">
+                <div className="max-w-7xl mx-auto px-6 lg:px-8">
+                    <div className="mb-12 max-w-2xl">
+                        <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-4">Partneri</p>
+                        <h2 className="text-3xl lg:text-5xl font-bold font-kanit mb-4">Kto robí <span className="text-gradient">odborné veci</span></h2>
+                        <p className="text-white/50 font-stolzl">Regulované a odborné služby poskytujú partneri s príslušným oprávnením. Mediconect ich koordinuje, aby zapadli do vášho plánu.</p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        {partneri.map((p) => (
+                            <article key={p.nazov} className="glass rounded-3xl p-8 flex flex-col gap-3">
+                                <h3 className="text-2xl font-kanit font-semibold">{p.nazov}</h3>
+                                <p className="text-white/70 font-stolzl leading-relaxed">{p.uloha}</p>
+                                <p className="text-white/40 font-stolzl text-sm leading-relaxed">{p.pozn}</p>
+                                <a href={p.web} target="_blank" rel="noopener" className="mt-auto text-teal font-semibold font-stolzl text-sm hover:underline">{p.web.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '')}</a>
+                            </article>
+                        ))}
                     </div>
                 </div>
             </section>
