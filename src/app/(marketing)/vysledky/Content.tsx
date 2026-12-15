@@ -1,6 +1,8 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
 import PageHero from '@/components/PageHero';
 import { trail } from '@/lib/seo';
 import CTABanner from '@/components/CTABanner';
@@ -24,6 +26,35 @@ const partneri = [
         web: 'https://www.mylife.sk/',
         uloha: 'Finančné plánovanie a správa majetku lekára (reg. č. NBS 279452).',
         pozn: 'Prepojená spoločnosť. Mediconect je podriadený finančný agent (reg. č. NBS 287404) pod garantom UNIVERSAL maklérsky dom a.s. (reg. č. NBS 3389).',
+    },
+];
+
+/* Odborná prítomnosť – len podujatia, kde Mediconect skutočne vystúpil (články na blogu).
+   Logá SSVPL, WONCA/EUROPREV a EURIPA sa nepoužívajú bez súhlasu organizátorov. */
+const podujatia = [
+    {
+        nazov: '47. výročná konferencia SSVPL',
+        kde: 'Vysoké Tatry · október 2026',
+        co: 'Workshop „Ekonomická imunita ambulancie“ pre všeobecných lekárov: slabé miesta, ktoré ohrozujú hodnotu praxe.',
+        href: '/blog/ssvpl-konferencia-2026-ekonomicka-imunita-ambulancie',
+        img: '/images/blog/ssvpl-2026/workshop-ekonomicka-imunita.webp',
+        alt: 'Workshop Ekonomická imunita ambulancie na konferencii SSVPL',
+    },
+    {
+        nazov: 'EURIPA Rural Health Forum 2026',
+        kde: 'Cartagena · október 2026',
+        co: 'S MUDr. Čajkom a MUDr. Molčanom: ako personalizovaná komunikácia pomáha prevencii vo vidieckej praxi.',
+        href: '/blog/euripa-rural-health-forum-2026-cartagena',
+        img: '/images/blog/euripa-2026/molcan-euripa-forum.webp',
+        alt: 'MUDr. Ľubomír Molčan na EURIPA Rural Health Forum v Cartagene',
+    },
+    {
+        nazov: 'EUROPREV Forum 2026',
+        kde: 'Madrid · jún 2026',
+        co: 'Za SSVPL koncept preventívneho ekosystému ambulancie, v ktorom komunikácia slúži edukácii pacientov.',
+        href: '/blog/europrev-forum-2026-madrid',
+        img: '/images/blog/europrev-2026/fakulta-mediciny-uam-v2.webp',
+        alt: 'Fakulta medicíny v Madride, miesto EUROPREV Fora 2026',
     },
 ];
 
@@ -136,10 +167,53 @@ export default function ResultsPage() {
                 </div>
             </section>
 
+            {/* Odborná prítomnosť (Viktor 15. 12. 2026) */}
+            <section className="pb-24 relative z-10">
+                <div className="max-w-7xl mx-auto px-6 lg:px-8">
+                    <div className="mb-12 max-w-2xl">
+                        <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-4">Odborná prítomnosť</p>
+                        <h2 className="text-3xl lg:text-5xl font-bold font-kanit mb-4">Medzi lekármi, <span className="text-gradient">nie len na webe</span></h2>
+                        <p className="text-white/50 font-stolzl">O ekonomike a prevencii v ambulancii hovoríme na odborných podujatiach doma aj v zahraničí.</p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        {podujatia.map((d) => (
+                            <Link key={d.nazov} href={d.href} className="group glass rounded-3xl overflow-hidden flex flex-col">
+                                <div className="relative aspect-[3/2]">
+                                    <Image src={d.img} alt={d.alt} fill sizes="(min-width: 768px) 380px, 90vw" className="object-cover" />
+                                </div>
+                                <div className="p-6 flex flex-col gap-2 flex-1">
+                                    <p className="text-teal text-xs font-bold uppercase tracking-widest font-kanit">{d.kde}</p>
+                                    <h3 className="text-xl font-kanit font-semibold">{d.nazov}</h3>
+                                    <p className="text-white/70 font-stolzl leading-relaxed text-sm">{d.co}</p>
+                                    <span className="mt-auto pt-2 inline-flex items-center gap-2 text-teal font-semibold font-stolzl text-sm">Čítať článok →</span>
+                                </div>
+                            </Link>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* Štandard diskrétnosti */}
+            <section className="pb-8 relative z-10">
+                <div className="max-w-4xl mx-auto px-6 lg:px-8">
+                    <div className="glass rounded-3xl p-8 lg:p-10">
+                        <h3 className="text-2xl font-kanit font-semibold mb-3">Prečo nezverejňujeme všetkých klientov</h3>
+                        <p className="text-white/70 font-stolzl leading-relaxed">
+                            V medicíne aj pri majetku je diskrétnosť základom spolupráce. Pred zdieľaním údajov podpisujeme zmluvu o&nbsp;mlčanlivosti. Meno lekára, názov ambulancie ani samotnú spoluprácu nezverejňujeme bez písomného súhlasu a&nbsp;finančné údaje klientov v&nbsp;prípadových štúdiách nepoužívame.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
             <CTABanner 
                 title="Chcete podobný prístup aj vo vašej praxi?"
-                description="Začnime auditom vašej aktuálnej situácie a navrhnime plán, ktorý vás posunie k vašim cieľom."
+                description="Začnime rozhovorom o vašej situácii, bez záväzkov a bez tlačenia do riešení, ktoré nepotrebujete."
             />
+            <div className="relative z-10 -mt-12 pb-24 text-center">
+                <Link href="/ordinacny-index" className="font-stolzl text-teal font-semibold underline underline-offset-4 hover:no-underline">
+                    Alebo si pozrite, čo mapuje Ordinačný index
+                </Link>
+            </div>
         </div>
     );
 }
