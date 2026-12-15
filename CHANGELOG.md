@@ -1,3 +1,13 @@
+## 2026-12-15 – Výsledky a partneri: odborná prítomnosť a diskrétnosť
+
+**Čo sa zmenilo**: Na `/vysledky` pribudli za partnermi: sekcia „Odborná prítomnosť“ s tromi podujatiami, kde Mediconect vystúpil (47. konferencia SSVPL – workshop „Ekonomická imunita ambulancie“, EURIPA Rural Health Forum v Cartagene s MUDr. Čajkom a MUDr. Molčanom, EUROPREV Forum v Madride za SSVPL), každé s fotkou a odkazom na článok na blogu; blok „Prečo nezverejňujeme všetkých klientov“; pod záverečnou výzvou odkaz na Ordinačný index. Text výzvy „Začnime auditom…“ nahradený „Začnime rozhovorom o vašej situácii…“ (slovo audit sa pri Indexe nepoužíva).
+
+**Prečo**: Vystúpenia na odborných podujatiach sú pre lekára najsilnejší dôkaz, no boli len v blogu. Viktor schválil 15. 12. 2026.
+
+**Dotknuté súbory**: `src/app/(marketing)/vysledky/Content.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Logá SSVPL, WONCA/EUROPREV a EURIPA sa nepoužívajú bez súhlasu organizátorov. Blok o diskrétnosti zodpovedá zmluve o mlčanlivosti (pozri FAQ Ordinačného indexu).
+
 ## 2026-12-15 – Výsledky a partneri
 
 **Čo sa zmenilo**: Stránka `/vysledky` sa volá „Výsledky a partneri“ (menu v pilieri Pacienti a reputácia, pätička, 404, titulok v `seo.ts`, nadpis stránky). Pred záverečnou výzvou pribudla sekcia „Kto robí odborné veci“ s dvoma partnermi: BILVAO s. r. o. (účtovníctvo, mzdy, personalistika, ekonomické analýzy; výslovne bez daňového poradenstva) a MyLife Slovensko, a.s. (finančné plánovanie a správa majetku, reg. č. NBS 279452, prepojená spoločnosť, s regulačnými údajmi Mediconectu). Adresa stránky sa nemení.
