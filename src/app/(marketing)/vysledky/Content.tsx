@@ -17,12 +17,14 @@ import { motion } from 'framer-motion';
 const partneri = [
     {
         nazov: 'BILVAO s. r. o.',
+        ikona: '/images/partneri/bilvao.svg',
         web: 'https://bilvao.com/',
         uloha: 'Vedenie účtovníctva, mzdy, personalistika a ekonomické analýzy pre ambulancie.',
         pozn: 'Službu poskytuje priamo BILVAO. Daňové poradenstvo neposkytuje.',
     },
     {
         nazov: 'MyLife Slovensko, a.s.',
+        ikona: '/images/partneri/mylife.svg',
         web: 'https://www.mylife.sk/',
         uloha: 'Finančné plánovanie a správa majetku lekára (reg. č. NBS 279452).',
         pozn: 'Prepojená spoločnosť. Mediconect je podriadený finančný agent (reg. č. NBS 287404) pod garantom UNIVERSAL maklérsky dom a.s. (reg. č. NBS 3389).',
@@ -157,7 +159,12 @@ export default function ResultsPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         {partneri.map((p) => (
                             <article key={p.nazov} className="glass rounded-3xl p-8 flex flex-col gap-3">
-                                <h3 className="text-2xl font-kanit font-semibold">{p.nazov}</h3>
+                                <div className="flex items-center gap-4">
+                                    {/* Ikona z webu partnera (Viktor 15. 12. 2026) */}
+                                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                                    <img src={p.ikona} alt="" width={48} height={48} className="w-12 h-12 rounded-xl object-contain shrink-0" />
+                                    <h3 className="text-2xl font-kanit font-semibold">{p.nazov}</h3>
+                                </div>
                                 <p className="text-white/70 font-stolzl leading-relaxed">{p.uloha}</p>
                                 <p className="text-white/40 font-stolzl text-sm leading-relaxed">{p.pozn}</p>
                                 <a href={p.web} target="_blank" rel="noopener" className="mt-auto text-teal font-semibold font-stolzl text-sm hover:underline">{p.web.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '')}</a>

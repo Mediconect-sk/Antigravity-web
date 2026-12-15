@@ -1,3 +1,13 @@
+## 2026-12-15 – Ikony partnerov na Výsledky a partneri
+
+**Čo sa zmenilo**: Karty BILVAO a MyLife na `/vysledky` majú pri názve ikonu z webu partnera: BILVAO – ich ikona webu (`bilvao.com/icon.svg`), MyLife – symbol vystrihnutý z ich čierneho loga (`mylife_logo_black.svg`, len symbol bez nápisu). Súbory sú v `public/images/partneri/`.
+
+**Prečo**: Viktor 15. 12. 2026: ikony z webov partnerov na kartách.
+
+**Dotknuté súbory**: `src/app/(marketing)/vysledky/Content.tsx`, `public/images/partneri/bilvao.svg`, `public/images/partneri/mylife.svg`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: písomný súhlas BILVAO s použitím ich ikony (pri MyLife ide o prepojenú spoločnosť).
+
 ## 2026-12-15 – Výsledky a partneri: odborná prítomnosť a diskrétnosť
 
 **Čo sa zmenilo**: Na `/vysledky` pribudli za partnermi: sekcia „Odborná prítomnosť“ s tromi podujatiami, kde Mediconect vystúpil (47. konferencia SSVPL – workshop „Ekonomická imunita ambulancie“, EURIPA Rural Health Forum v Cartagene s MUDr. Čajkom a MUDr. Molčanom, EUROPREV Forum v Madride za SSVPL), každé s fotkou a odkazom na článok na blogu; blok „Prečo nezverejňujeme všetkých klientov“; pod záverečnou výzvou odkaz na Ordinačný index. Text výzvy „Začnime auditom…“ nahradený „Začnime rozhovorom o vašej situácii…“ (slovo audit sa pri Indexe nepoužíva).
