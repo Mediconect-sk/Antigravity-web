@@ -81,6 +81,32 @@ const topics = [
     },
 ];
 
+/* Otázky zamestnaného lekára v prvej osobe (Viktor schválil 15. 12. 2026). Modelové otázky, nie citácie klientov;
+   odpovede nesľubujú výnos ani výsledok (FINANCE_DISCLOSURE je nižšie na stránke). Daňového poradcu Mediconect
+   zatiaľ nemá, preto sa tu spomína len advokát. */
+const otazky = [
+    {
+        q: 'Mám po atestácii zostať v nemocnici, alebo ísť do vlastnej praxe?',
+        a: 'Prejdeme obe cesty s číslami pre vašu situáciu: príjem, riziká, termíny aj to, čo by vlastná prax od vás chcela.',
+        href: '/business-partner/start-vlastnej-ambulancie',
+    },
+    {
+        q: 'Zarábam slušne. Prečo mi na konci roka takmer nič neostane?',
+        a: 'Pozrieme sa na tok peňazí a nastavíme plán, aby časť príjmu pracovala pre vás, nie len na bežné výdavky.',
+        href: '/sprava-a-ochrana-majetku',
+    },
+    {
+        q: 'Čo bude s mojou rodinou, keď nebudem môcť pracovať?',
+        a: 'Výpadok príjmu, zodpovednosť lekára a ochrana rodiny. Právnu stránku riešime s advokátom.',
+        href: '/sprava-a-ochrana-majetku',
+    },
+    {
+        q: 'Z čoho budem žiť, keď odídem z nemocnice?',
+        a: 'Dôchodok a renta tak, aby ste si úroveň života udržali aj po skončení praxe.',
+        href: '/sprava-a-ochrana-majetku',
+    },
+];
+
 export default function ForDoctorsPage() {
     return (
         <div className="min-h-screen">
@@ -145,6 +171,27 @@ export default function ForDoctorsPage() {
                                 ))}
                             </ol>
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Otázky, ktoré si lekár kladie – hneď za úvodom, v jeho slovách */}
+            <section className="pt-20 pb-4 relative z-10">
+                <div className="max-w-7xl mx-auto px-6 lg:px-8">
+                    <div className="mb-10 max-w-2xl">
+                        <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-4">Poznáte to?</p>
+                        <h2 className="text-4xl lg:text-6xl font-light font-kanit leading-[1.05]">Otázky, ktoré <span className="text-gradient">sa v nemocnici nepreberajú</span></h2>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        {otazky.map((o) => (
+                            <Link key={o.q} href={o.href} className="group glass rounded-3xl p-7 flex flex-col gap-3">
+                                <p className="font-kanit text-xl lg:text-2xl font-semibold leading-snug">„{o.q}“</p>
+                                <p className="text-white/70 font-stolzl leading-relaxed text-sm">{o.a}</p>
+                                <span className="mt-auto inline-flex items-center gap-2 text-teal font-semibold font-stolzl text-sm">
+                                    Ako to riešime <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                                </span>
+                            </Link>
+                        ))}
                     </div>
                 </div>
             </section>
