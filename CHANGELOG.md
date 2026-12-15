@@ -1,3 +1,13 @@
+## 2026-12-15 – Web nesľubuje vlastného daňového partnera
+
+**Čo sa zmenilo**: Všade, kde web uvádzal „daňového partnera“, „partnerskú daňovú kanceláriu“ alebo „členov Slovenskej komory daňových poradcov“ ako súčasť služby Mediconectu, teraz hovorí o **vašom (klientovom) daňovom poradcovi**. Mediconect daňové služby neposkytuje a koordinuje len súvislosti s ostatným plánom. Dotknuté: Správa a ochrana majetku a jej podstránky (Efektívna správa daní, Holdingová štruktúra, Architektúra majetku, Nadačné schémy, Lifestyle property), Obchodné partnerstvo, Predaj kmeňa a praxe, O nás, Ordinačný index (tabuľka rolí, záverečný text, FAQ), Pre lekárov, karta piliera Správa majetku, `seo.ts` (popisy a názov služby), `llms.txt`. Advokát ostáva (Mediconect ho má).
+
+**Prečo**: Mediconect daňového poradcu nemá. BILVAO dane neposkytuje a nesmie s nimi byť spájaný (zmluva, bod 8.3). Web teda sľuboval službu, ktorú nemá kto vykonať. Viktor rozhodol 15. 12. 2026 tvrdenia upraviť.
+
+**Dotknuté súbory**: pozri zoznam vyššie, `CHANGELOG.md`.
+
+**Pozor na**: Keď Mediconect získa daňového poradcu (zápis do SKDP najskôr od januára 2027), dá sa „váš daňový poradca“ vrátiť na „náš daňový partner“; hľadaj v kóde „vaším daňovým poradcom“, „váš daňový poradca“ a „jeho daňovým poradcom“.
+
 ## 2026-12-15 – Pre lekárov: otázky zamestnaného lekára; karty pilierov aj pre zamestnaných lekárov
 
 **Čo sa zmenilo**:

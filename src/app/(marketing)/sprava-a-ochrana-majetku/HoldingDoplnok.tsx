@@ -156,7 +156,7 @@ export function HoldingDoplnok() {
                             {[
                                 'Podmienka 24 mesiacov sa nedá „dobehnúť“ pred predajom – štruktúra musí stáť skôr.',
                                 'Pripravená štruktúra zjednoduší odovzdanie praxe rodine alebo kolegovi.',
-                                'Návrh robíme s advokátom a partnerskou daňovou kanceláriou.',
+                                'Návrh robíme s advokátom a vaším daňovým poradcom.',
                             ].map((t) => (
                                 <li key={t} className="flex gap-3 items-start text-white/70 font-stolzl text-sm leading-relaxed">
                                     <Check size={16} className="text-teal shrink-0 mt-0.5" />

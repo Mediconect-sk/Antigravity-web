@@ -52,7 +52,7 @@ export const PILLARS = [
         label: "Pilier 4",
         title: "Správa a ochrana majetku",
         claim: "Čo zarobíte v medicíne, má pracovať pre vás a vašu rodinu.",
-        desc: "Holdingová štruktúra, finančné plánovanie, investície a renta, poistenie zodpovednosti a ochrana rodiny – s advokátom a daňovým partnerom.",
+        desc: "Holdingová štruktúra, finančné plánovanie, investície a renta, poistenie zodpovednosti a ochrana rodiny – s advokátom a vaším daňovým poradcom.",
         detail: "Jasná finančná architektúra a majetok nezávislý od pracovných hodín.",
         href: "/sprava-a-ochrana-majetku",
         pos: { x: -150, y: 110, z: -30 }

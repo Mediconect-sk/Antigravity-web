@@ -22,7 +22,7 @@ const EYEBROW = 'font-stolzl text-xs uppercase tracking-[0.25em] text-teal mb-3'
 const CARD = 'bg-[#fff] border border-[#D3D9DE] rounded-3xl text-[#0A2B40]';
 
 const WHO = [
-    ['Dane a spôsob výplaty', 'Daňový partner'],
+    ['Dane a spôsob výplaty', 'Váš daňový poradca'],
     ['Spoločenská zmluva, nástupníctvo, holding', 'Advokát, v spolupráci s daňovými expertmi'],
     ['Poistenie a finančné plánovanie', 'Mediconect ako podriadený finančný agent'],
     ['Objednávanie, web, marketing ambulancie', 'Mediconect, aplikácia Ordevia'],
@@ -262,7 +262,7 @@ export default function Content() {
 
                 <footer className="flex flex-col gap-3 text-sm text-white/60 leading-relaxed">
                     <p>
-                        Ordinačný index nie je prísľubom výsledku, výnosu ani úspory. Daňové poradenstvo poskytujú členovia Slovenskej komory daňových poradcov, právne služby advokáti.
+                        Ordinačný index nie je prísľubom výsledku, výnosu ani úspory. Daňové poradenstvo Mediconect neposkytuje, rieši ho váš daňový poradca; právne služby poskytuje advokát.
                     </p>
                     <p>{FINANCE_DISCLOSURE}</p>
                 </footer>

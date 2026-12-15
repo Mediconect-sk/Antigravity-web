@@ -75,7 +75,7 @@ export function NadacieSekcia() {
                     </motion.div>
                 </div>
                 <p className="text-center text-white/40 text-xs font-stolzl mb-16">
-                    Prípustnosť, daňové dopady a hlásacie povinnosti vždy posúdi advokát a daňový partner – v oboch krajinách, ak ide o cudziu formu.
+                    Prípustnosť, daňové dopady a hlásacie povinnosti vždy posúdi advokát a váš daňový poradca – v oboch krajinách, ak ide o cudziu formu.
                 </p>
 
                 {/* 2. Tri roly + fotografia */}

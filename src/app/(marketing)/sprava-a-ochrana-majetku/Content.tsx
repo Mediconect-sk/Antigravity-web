@@ -33,17 +33,17 @@ export default function AssetContent() {
             steps={[
                 { title: 'Diagnóza', detail: 'Príjmy, záväzky, riziká.', output: 'Finančná diagnóza', who: 'Osobný partner' },
                 { title: 'Plán', detail: 'Ochrana, rast, kontinuita.', output: 'Písomný plán', who: 'Osobný partner' },
-                { title: 'Realizácia', detail: 'Štruktúra a produkty.', output: 'Štruktúra a produkty', who: '+ advokát, daňový partner' },
+                { title: 'Realizácia', detail: 'Štruktúra a produkty.', output: 'Štruktúra a produkty', who: '+ advokát, váš daňový poradca' },
                 { title: 'Revízia', detail: 'Raz ročne.', output: 'Ročná kontrola', who: 'Osobný partner' },
             ]}
             services={[
                 { icon: <Ikona name="stethoscope" size={28} />, title: 'Finančná diagnóza', text: 'Príjmy, záväzky, rodina, riziká povolania a ciele.' },
-                { icon: <Ikona name="building" size={28} />, title: 'Holdingová štruktúra', text: 'Oddelenie rizika praxe od majetku, s advokátom a daňovým partnerom.' },
+                { icon: <Ikona name="building" size={28} />, title: 'Holdingová štruktúra', text: 'Oddelenie rizika praxe od majetku, s advokátom a vaším daňovým poradcom.' },
                 { icon: <Ikona name="trending" size={28} />, title: 'Plán a investície', text: 'Dlhodobý plán podľa rizikového profilu, ročná revízia.' },
                 { icon: <Ikona name="hourglass" size={28} />, title: 'Renta a dôchodok', text: 'Príjem po skončení praxe vrátane dôchodkového sporenia.' },
                 { icon: <Ikona name="shield" size={28} />, title: 'Poistenie a ochrana', text: 'Zodpovednosť, príjem pri PN, rodina a majetok ambulancie.' },
                 { icon: <Ikona name="banknote" size={28} />, title: 'Úvery a financovanie', text: 'Hypotéky, súkromné aj podnikateľské financovanie.' },
-                { icon: <Ikona name="calculator" size={28} />, title: 'Daňová efektivita', text: 'Vyplácanie zisku a štruktúra v súlade so zákonom, s daňovým partnerom.' },
+                { icon: <Ikona name="calculator" size={28} />, title: 'Daňová efektivita', text: 'Vyplácanie zisku a štruktúra v súlade so zákonom, s vaším daňovým poradcom.' },
                 { icon: <Ikona name="repeat" size={28} />, title: 'Kontinuita a dedenie', text: 'Odovzdanie praxe a majetku bez fragmentácie.' },
             ]}
             extra={
