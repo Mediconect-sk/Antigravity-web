@@ -65,7 +65,7 @@ const topics = [
         title: 'Zabezpečenie rodiny a ochrana majetku',
         img: 'rodina-v3',
         alt: 'Rodina na prechádzke v prírode',
-        desc: 'Zodpovednosť lekára, výpadok príjmu, holdingová štruktúra a pravidlá pre rodinný majetok – s advokátom a daňovým partnerom.',
+        desc: 'Zodpovednosť lekára, výpadok príjmu, holdingová štruktúra a pravidlá pre rodinný majetok – s advokátom a vaším daňovým poradcom.',
         href: '/sprava-a-ochrana-majetku',
         label: 'Správa a ochrana majetku',
         icon: <ShieldCheck size={22} />,

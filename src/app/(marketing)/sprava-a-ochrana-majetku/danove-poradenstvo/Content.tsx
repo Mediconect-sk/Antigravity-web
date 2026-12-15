@@ -19,11 +19,11 @@ export default function DaneContent() {
             breadcrumbs={trail('/sprava-a-ochrana-majetku/danove-poradenstvo')}
             badge="Správa a ochrana majetku · Efektívna správa daní"
             title="Daňová efektivita v súlade so zákonom."
-            subtitle="Vyplácanie zisku, štruktúra a plánovanie s daňovým partnerom. Koordináciu s ostatným majetkom preberáme my."
+            subtitle="Vyplácanie zisku, štruktúra a plánovanie s vaším daňovým poradcom. Koordináciu s ostatným majetkom preberáme my."
             image={{ src: '/images/sprava-majetku/danove-poradenstvo.webp', alt: 'Ruky pri kalkulačke a klávesnici na pracovnom stole' }}
             intro={{
                 heading: <>Dane ako súčasť plánu, <span className="text-gradient">nie až v marci.</span></>,
-                text: 'Daňové rozhodnutia majú zmysel vtedy, keď sú súčasťou celého plánu – štruktúry, investícií, renty aj odovzdania praxe. Daňové služby poskytuje daňový partner. My zabezpečíme, aby jeho odporúčania zapadli do vašej architektúry majetku a nikto nepracoval naslepo.',
+                text: 'Daňové rozhodnutia majú zmysel vtedy, keď sú súčasťou celého plánu – štruktúry, investícií, renty aj odovzdania praxe. Daňové služby poskytuje váš daňový poradca. My zabezpečíme, aby jeho odporúčania zapadli do vašej architektúry majetku a nikto nepracoval naslepo.',
             }}
             audience={[
                 ['Majiteľ ambulancie', 'Rieši vyplácanie zisku a odmeny.'],
@@ -32,7 +32,7 @@ export default function DaneContent() {
             ]}
             steps={[
                 { title: 'Prehľad', detail: 'Príjmy, štruktúra, plány.', output: 'Zadanie pre partnera', who: 'Osobný partner' },
-                { title: 'Analýza', detail: 'Súčasný stav a možnosti.', output: 'Odporúčania', who: '+ daňový partner' },
+                { title: 'Analýza', detail: 'Súčasný stav a možnosti.', output: 'Odporúčania', who: '+ váš daňový poradca' },
                 { title: 'Nastavenie', detail: 'Štruktúra, vyplácanie, zmluvy.', output: 'Nastavené riešenie', who: '+ advokát podľa potreby' },
                 { title: 'Ročná revízia', detail: 'Zmeny zákonov aj vášho života.', output: 'Ročná kontrola', who: 'Osobný partner' },
             ]}
@@ -50,7 +50,7 @@ export default function DaneContent() {
             ]}
             example={{
                 label: 'Modelová situácia',
-                text: 'Majiteľ ambulancie si roky vypláca zisk rovnakým spôsobom a popri tom prednáša. S daňovým partnerom prejdeme celý obraz – odmenu, dividendy, živnosť aj investície – a nastavíme vyplácanie tak, aby zapadlo do jeho plánu renty.',
+                text: 'Majiteľ ambulancie si roky vypláca zisk rovnakým spôsobom a popri tom prednáša. S jeho daňovým poradcom prejdeme celý obraz – odmenu, dividendy, živnosť aj investície – a nastavíme vyplácanie tak, aby zapadlo do jeho plánu renty.',
             }}
             outputs={[
                 'Daňová analýza a odporúčania',
@@ -64,10 +64,10 @@ export default function DaneContent() {
                 { label: 'Architektúra majetku', text: 'Dane ako súčasť celého plánu.', href: '/sprava-a-ochrana-majetku/architektura-majetku' },
                 { label: 'Predaj kmeňa a praxe', text: 'Daňové dopady odovzdania praxe.', href: '/business-partner/predaj-kmena-a-praxe' },
             ]}
-            legal={`Daňové poradenstvo v rozsahu zákona o daňových poradcoch poskytuje daňový poradca zapísaný v SKDP. Mediconect koordinuje, daňové služby neposkytuje. ${FINANCE_DISCLOSURE}`}
+            legal={`Daňové poradenstvo v rozsahu zákona o daňových poradcoch poskytuje výlučne daňový poradca zapísaný v SKDP, ktorého si vyberáte vy. Mediconect daňové služby neposkytuje, koordinuje len ich súvislosti s ostatným plánom. ${FINANCE_DISCLOSURE}`}
             cta={{
                 title: 'Dane riešte s plánom.',
-                description: 'Prejdeme vaše príjmy a štruktúru a prepojíme vás s daňovým partnerom, ktorý pozná situáciu lekárov.',
+                description: 'Prejdeme vaše príjmy a štruktúru a výsledok zosúladíme s vaším daňovým poradcom.',
             }}
         />
     );

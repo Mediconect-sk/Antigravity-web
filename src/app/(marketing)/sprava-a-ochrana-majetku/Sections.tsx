@@ -201,7 +201,7 @@ const HOLDING_WHEN = [
 
 const HOLDING_BENEFITS = [
     { title: 'Ochrana majetku', text: 'Pomôžeme oddeliť cenný majetok od prevádzkového rizika. Oddelenie môže obmedziť dosah rizika ambulancie na váš majetok; rozsah posúdi právnik.' },
-    { title: 'Daňová efektivita', text: 'Dividendy medzi dcérskou a materskou spoločnosťou a predaj obchodného podielu po splnení časového testu (§ 13c zákona o dani z príjmov) – vždy posúdené s daňovým partnerom.' },
+    { title: 'Daňová efektivita', text: 'Dividendy medzi dcérskou a materskou spoločnosťou a predaj obchodného podielu po splnení časového testu (§ 13c zákona o dani z príjmov) – vždy posúdené s vaším daňovým poradcom.' },
     { title: 'Nástupníctvo a exit', text: 'Hladké odovzdanie praxe ďalšej generácii alebo predaj bez sporov. Pripravená štruktúra robí z generačnej výmeny príležitosť.' },
 ];
 
@@ -249,7 +249,7 @@ export function HoldingSection() {
                     </div>
                 </div>
                 <p className="text-center text-white/40 text-xs font-stolzl mt-6">
-                    Daňové výhody sa viažu na časový test – štruktúru navrhujeme individuálne s advokátom a daňovým partnerom.
+                    Daňové výhody sa viažu na časový test – štruktúru navrhujeme individuálne s advokátom a vaším daňovým poradcom.
                 </p>
             </div>
         </section>
@@ -552,7 +552,7 @@ export function StructureSection() {
                         </div>
                     </div>
                     <p className="text-center text-white/40 text-xs font-stolzl mt-4">
-                        Štruktúru navrhujeme individuálne s advokátom a daňovým partnerom.
+                        Štruktúru navrhujeme individuálne s advokátom a vaším daňovým poradcom.
                     </p>
                 </motion.div>
 

@@ -65,6 +65,6 @@ export const ORDINACNY_INDEX_FAQ: FaqItem[] = [
     {
         question: "Budete mi po Ordinačnom indexe niečo predávať?",
         answer:
-            "Začíname rozhovorom o vašej situácii, nie ponukou. Ordinačný index nie je prísľubom výsledku, výnosu ani úspory. Odborné veci robia odborníci s príslušným oprávnením: daňové poradenstvo členovia Slovenskej komory daňových poradcov a právne služby advokáti.",
+            "Začíname rozhovorom o vašej situácii, nie ponukou. Ordinačný index nie je prísľubom výsledku, výnosu ani úspory. Odborné veci robia odborníci s príslušným oprávnením: daňové poradenstvo váš daňový poradca a právne služby advokát.",
     },
 ];

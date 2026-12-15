@@ -427,7 +427,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Správa a ochrana majetku",
         title: "Správa a ochrana majetku lekára",
         description:
-            "Finančná diagnóza, oddelenie rizika praxe od rodiny, investičný plán, renta, poistenie a daňová efektivita – s advokátom a daňovým partnerom, s jedným osobným partnerom.",
+            "Finančná diagnóza, oddelenie rizika praxe od rodiny, investičný plán, renta, poistenie a daňová efektivita – s advokátom a vaším daňovým poradcom, s jedným osobným partnerom.",
         parent: "/",
         serviceName: "Správa a ochrana majetku lekára",
         priority: 0.9,
@@ -447,7 +447,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Holdingová štruktúra",
         title: "Holdingová štruktúra pre majiteľov ambulancií",
         description:
-            "Oddelenie rizika ambulancie od rodinného majetku cez holdingovú spoločnosť – návrh, založenie a riadenie s advokátom a daňovým partnerom.",
+            "Oddelenie rizika ambulancie od rodinného majetku cez holdingovú spoločnosť – návrh, založenie a riadenie s advokátom a vaším daňovým poradcom.",
         parent: "/sprava-a-ochrana-majetku",
         serviceName: "Holdingová štruktúra pre lekárov",
         priority: 0.7,
@@ -467,9 +467,9 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Efektívna správa daní",
         title: "Efektívna správa daní pre lekárov a ambulancie",
         description:
-            "Vyplácanie zisku, daňová efektivita štruktúry a daňové dopady predaja praxe – s daňovým partnerom.",
+            "Vyplácanie zisku, daňová efektivita štruktúry a daňové dopady predaja praxe – s vaším daňovým poradcom.",
         parent: "/sprava-a-ochrana-majetku",
-        serviceName: "Daňové služby pre lekárov (v spolupráci s daňovým partnerom)",
+        serviceName: "Daňová efektivita pre lekárov (v spolupráci s vaším daňovým poradcom)",
         priority: 0.7,
         changeFrequency: "monthly",
     },

@@ -50,7 +50,7 @@ export const WEALTH_AREAS: Area[] = [
         href: '/sprava-a-ochrana-majetku/danove-poradenstvo',
         label: 'Efektívna správa daní',
         claim: 'Daňová efektivita v súlade so zákonom.',
-        text: 'Vyplácanie zisku, štruktúra a plánovanie s daňovým partnerom.',
+        text: 'Vyplácanie zisku, štruktúra a plánovanie s vaším daňovým poradcom.',
         image: '/images/sprava-majetku/danove-poradenstvo.webp',
         alt: 'Ruky pri kalkulačke a klávesnici na pracovnom stole',
         icon: <Ikona name="calculator" size={28} />,
@@ -71,7 +71,7 @@ export default function WealthAreas() {
         <AreaGrid
             eyebrow="Šesť oblastí"
             title={<>Majetok, štruktúra <span className="text-gradient">a ochrana</span></>}
-            text="Od celkovej architektúry majetku cez holding, nadácie a nehnuteľnosti až po daňové a právne služby – s jedným osobným partnerom."
+            text="Od celkovej architektúry majetku cez holding, nadácie a nehnuteľnosti až po daňové a právne otázky – s jedným osobným partnerom."
             areas={WEALTH_AREAS}
         />
     );
