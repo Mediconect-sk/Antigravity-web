@@ -1,3 +1,13 @@
+## 2026-12-15 – Počet odberateľov newslettera: viac ako 240
+
+**Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 170 ľudí“ → „viac ako 240 ľudí“.
+
+**Prečo**: Aktuálny počet odberateľov na LinkedIne podľa Viktora (15. 12. 2026).
+
+**Dotknuté súbory**: `src/app/(marketing)/HomeContent.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Číslo sa neaktualizuje samo; pri ďalšom raste ho treba prepísať ručne.
+
 ## 2026-12-15 – Ikony partnerov na Výsledky a partneri
 
 **Čo sa zmenilo**: Karty BILVAO a MyLife na `/vysledky` majú pri názve ikonu z webu partnera: BILVAO – ich ikona webu (`bilvao.com/icon.svg`), MyLife – symbol vystrihnutý z ich čierneho loga (`mylife_logo_black.svg`, len symbol bez nápisu). Súbory sú v `public/images/partneri/`.
