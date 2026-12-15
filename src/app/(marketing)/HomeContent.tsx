@@ -1,6 +1,5 @@
 "use client";
 
-import PrevierkaWebuOkno from '@/components/PrevierkaWebuOkno';
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -268,25 +267,26 @@ export default function Home() {
                     <div className="relative max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
                         <div className="lg:col-span-7">
                             <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-5">Partner lekára v každej fáze kariéry</p>
-                            {/* Nadpis o prínose (schválené 11. 11. 2026; 15. 11. 2026 Viktor zmenil koniec na „a všetko ostatné") */}
+                            {/* Nadpis o prínose (11. 11. 2026; 15. 12. 2026 bez sľubu „všetko ostatné“ a pre majiteľov ambulancií aj zamestnaných lekárov – nadväzuje na newsletter a knihu „Čo vás na medicíne neučili“) */}
                             <h1 className="font-kanit font-light text-5xl lg:text-7xl leading-[1.02] mb-6">
-                                <strong>Vy liečite.</strong> O prax, pacientov a všetko ostatné sa postaráme my.
+                                <strong>Vy liečite.</strong> My sa staráme o to, čo vás medicína nenaučila.
                             </h1>
                             <p className="text-lg lg:text-xl text-white/70 font-stolzl leading-relaxed mb-8 max-w-xl">
-                                Jeden partner pre lekára od atestácie po odovzdanie praxe. Začíname diagnózou vašej situácie, nie ponukou.
+                                Pre lekárov v nemocnici aj vo vlastnej ambulancii: kariéra, prax, príjem a majetok. Jeden partner od atestácie po dôchodok. Začíname mapou vašej situácie, nie ponukou.
                             </p>
                             {/* Hlavný vstup je mapa celej ambulancie (Ordinačný index), nie previerka webu: úvod má lekára
                                 zaradiť k partnerovi pre celú ambulanciu, nie k marketingovej agentúre (Viktor, 8. 12. 2026).
-                                Previerka webu ostáva vstupom piliera Healthcare marketing nižšie na stránke a v reklame. */}
+                                Previerka webu ostáva vstupom piliera Pacienti a reputácia nižšie na stránke a v reklame. */}
                             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                                 {/* Od 8. 12. 2026 vedie na bezplatnú Rýchlu mapu ambulancie (predstupeň Ordinačného indexu) */}
                                 <Link href="/rychla-mapa-ambulancie" className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#88D5DB] text-[#041D2C] font-bold px-7 py-3.5 xl:whitespace-nowrap">
-                                    Zmapovať ambulanciu v 12 otázkach
+                                    Mám ambulanciu: zmapovať ju v 12 otázkach
                                     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
-                                <a href="/konzultacia" className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#88D5DB]/40 text-[#FAFAF8] font-semibold px-7 py-3.5 xl:whitespace-nowrap">
-                                    Bezplatná 30-minútová konzultácia
-                                </a>
+                                {/* Druhé dvere pre zamestnaných lekárov (Viktor 15. 12. 2026); konzultácia ostáva v plávajúcom tlačidle */}
+                                <Link href="/pre-koho/pre-lekarov" className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#88D5DB]/40 text-[#FAFAF8] font-semibold px-7 py-3.5 xl:whitespace-nowrap">
+                                    Pracujem v nemocnici: kariéra a majetok
+                                </Link>
                             </div>
                         </div>
 
@@ -358,15 +358,9 @@ export default function Home() {
             {/* Ordevia CRM: nástroj, ktorým ambulanciu držíme (Viktor 8. 12. 2026) */}
             <OrdeviaNastroje />
 
-            {/* Dôkaz z piliera Healthcare marketing, hneď za ním bezplatná previerka webu */}
+            {/* Dôkaz z piliera Pacienti a reputácia. Previerka webu z úvodnej stránky odišla 15. 12. 2026:
+                úvod vedie jednou cestou Rýchla mapa → Ordinačný index; previerka ostáva na /sluzby a stránkach o webe. */}
             <DokazMarketing />
-
-            {/* Bezplatná previerka webu – tlačidlo otvorí okno s formulárom (Viktor, 24. 11. 2026) */}
-            <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
-                <PrevierkaWebuOkno title="Čo vidí pacient, keď otvorí váš web?">
-                    <p>Bezplatná previerka webu ambulancie. Zmeriame ho rovnako ako weby našich klientov a správu vám pošleme e-mailom.</p>
-                </PrevierkaWebuOkno>
-            </div>
 
             {/* ═══════════════ PROCESS ═══════════════ */}
             <Section className="py-24 lg:py-32 relative z-10" id="proces">
@@ -391,13 +385,13 @@ export default function Home() {
                             },
                             {
                                 step: "02",
-                                title: "Audit",
-                                desc: "Na základe detailnej analýzy vašej situácie zmapujeme aktuálny stav praxe a východiská pre ďalší postup.",
+                                title: "Ordinačný index",
+                                desc: "Zmapujeme dvanásť oblastí vašej ambulancie ako firmy a ukážeme, ako spolu súvisia a kde začať.",
                                 image: "/images/proces/02-analyza.webp"
                             },
                             {
                                 step: "03",
-                                title: "Strategický plán",
+                                title: "Implementačný plán",
                                 desc: "Podľa priorít a vašich zámerov nastavíme postupné kroky a dohodneme ich implementáciu.",
                                 image: "/images/proces/03-plan.webp"
                             },

@@ -68,7 +68,7 @@ export default function StartContent() {
             links={[
                 { label: 'Financovanie podnikania', text: 'Úver, lízing alebo prenájom prístrojov.', href: '/business-partner/financovanie-podnikania' },
                 { label: 'Obchodné partnerstvo', text: 'Program Mediconect Štart a sieť ambulancií.', href: '/business-partner/obchodne-partnerstvo' },
-                { label: 'Healthcare marketing', text: 'Prví pacienti od otvorenia – web, Google, kampane.', href: '/sluzby' },
+                { label: 'Pacienti a reputácia', text: 'Prví pacienti od otvorenia – web, Google, kampane.', href: '/sluzby' },
                 { label: 'Automatizácie a AI', text: 'Objednávanie a komunikácia s pacientmi od prvého dňa.', href: '/sluzby/crm-a-automatizacie' },
             ]}
             cta={{

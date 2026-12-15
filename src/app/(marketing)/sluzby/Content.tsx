@@ -96,9 +96,9 @@ export default function ServicesPage() {
         <div className="min-h-screen">
             <PageHero
                 breadcrumbs={trail("/sluzby")}
-                title="Healthcare marketing"
+                title="Pacienti a reputácia"
                 subtitle="Správni pacienti, dôstojná komunikácia. Viditeľnosť, reputácia, kampane aj práca s databázou pacientov – v súlade s etikou povolania."
-                badge="Healthcare marketing"
+                badge="Pacienti a reputácia"
             />
 
             <PrevierkaWebu />

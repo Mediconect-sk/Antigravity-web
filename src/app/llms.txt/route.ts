@@ -33,7 +33,7 @@ export function GET() {
 
 > ${ROUTES["/"].description}
 
-${ORG.legalName} je Medical Business Partner – jeden partner pre lekára v troch oblastiach: (1) založenie, financovanie a rast ambulancie (Business partner), (2) healthcare marketing a technológie vrátane systému Ordevia Conect, (3) správa a ochrana majetku lekára. Klientmi sú lekári, ambulancie, kliniky, diagnostické centrá a kúpele na Slovensku a v Česku.
+${ORG.legalName} je Medical Business Partner – jeden partner pre lekára v troch oblastiach: (1) založenie, financovanie a rast ambulancie (Business partner), (2) pacienti, reputácia a technológie vrátane systému Ordevia Conect, (3) správa a ochrana majetku lekára. Klientmi sú lekári, ambulancie, kliniky, diagnostické centrá a kúpele na Slovensku a v Česku.
 
 Web: ${BASE_URL}
 Jazyk obsahu: slovenčina (sk-SK)
@@ -71,7 +71,7 @@ ${section("Správa a ochrana majetku lekára", [
 ])}
 Regulačná informácia: ${FINANCE_DISCLOSURE} Výnosy sa negarantujú.
 
-${section("Healthcare marketing a technológie", [
+${section("Pacienti, reputácia a technológie", [
     "/sluzby",
     "/sluzby/akvizicia-a-vykonnostny-marketing",
     "/sluzby/web-a-seo-pre-zdravotnictvo",

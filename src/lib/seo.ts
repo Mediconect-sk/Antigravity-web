@@ -97,7 +97,7 @@ export const FINANCE_DISCLOSURE =
  * Používa sa v Organization schéme (disambiguatingDescription) aj v llms.txt.
  */
 export const DISAMBIGUATION =
-    "MediConect s.r.o. z Liptovského Mikuláša (IČO 57016615) – Medical Business Partner pre lekárov na Slovensku: založenie a financovanie ambulancie, healthcare marketing, systém Ordevia Conect a správa majetku lekára. Nejde o iný subjekt s podobne znejúcim názvom.";
+    "MediConect s.r.o. z Liptovského Mikuláša (IČO 57016615) – Medical Business Partner pre lekárov na Slovensku: založenie a financovanie ambulancie, pacienti a reputácia ambulancie, systém Ordevia Conect a správa majetku lekára. Nejde o iný subjekt s podobne znejúcim názvom.";
 
 export const FINANCING_DISCLOSURE =
     "Financovanie sprostredkúva MediConect s.r.o. ako podriadený finančný agent (NBS 287404) na zodpovednosť UNIVERSAL maklérsky dom a.s. (NBS 3389).";
@@ -130,8 +130,8 @@ export const ROUTES: Record<string, RouteMeta> = {
 
     /* ───────────── Služby ───────────── */
     "/sluzby": {
-        label: "Healthcare marketing",
-        title: "Healthcare marketing pre lekárov a kliniky",
+        label: "Pacienti a reputácia",
+        title: "Pacienti a reputácia ambulancie",
         description:
             "Správni pacienti, dôstojná komunikácia: akvizícia pacientov, web a SEO, sociálne siete, e-mail a databáza pacientov – v súlade s etikou povolania.",
         parent: "/",
@@ -244,7 +244,7 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     // Lekár ako osoba – prvá cieľová skupina (rozhodnutie 30. 10. 2026): kariéra,
     // príjem, rodina a majetok lekára nezávisle od zariadenia, v ktorom pracuje.
-    // Osobná značka lekára je marketingový nástroj (pilier Healthcare marketing), nie cieľová skupina.
+    // Osobná značka lekára je marketingový nástroj (pilier Pacienti a reputácia), nie cieľová skupina.
     "/pre-koho/pre-lekarov": {
         label: "Pre lekárov",
         title: "Pre lekárov – partner lekára ako osoby v každej fáze kariéry",
@@ -300,7 +300,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         changeFrequency: "monthly",
     },
     // Osobná značka je marketingová služba, nie cieľová skupina – od 30. 10. 2026 patrí
-    // pod Healthcare marketing (/sluzby). Adresa ostáva kvôli odkazom a Googlu.
+    // pod Pacienti a reputácia (/sluzby). Adresa ostáva kvôli odkazom a Googlu.
     "/pre-koho/pre-osobne-znacky-lekarov": {
         label: "Osobná značka lekára",
         title: "Osobná značka lekára – personal branding",
@@ -719,7 +719,7 @@ export function serviceJsonLd(path: string) {
         description: route.description,
         url: absoluteUrl(path),
         serviceType: route.serviceName,
-        category: "Healthcare Marketing",
+        category: "Patient Acquisition and Reputation",
         provider: { "@id": `${BASE_URL}/#organization` },
         areaServed: [
             { "@type": "Country", name: "Slovakia" },

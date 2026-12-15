@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import GlowCard from '@/components/GlowCard';
 
 /**
- * „Ako prebieha spolupráca" pri Healthcare marketingu – štyri kroky od
+ * „Ako prebieha spolupráca" pri piliera Pacienti a reputácia – štyri kroky od
  * konzultácie po reporting. Presunuté z domovskej stránky na /sluzby;
  * domovská stránka má všeobecný postup „Ako spolupracujeme" podľa
  * architektúry značky (rozhovor → diagnóza → plán → starostlivosť).

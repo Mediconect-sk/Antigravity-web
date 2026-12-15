@@ -19,7 +19,7 @@ export const ZAUJMY: { pilier: string; moznosti: string[] }[] = [
     ],
   },
   {
-    pilier: "Healthcare marketing",
+    pilier: "Pacienti a reputácia",
     moznosti: [
       "Zvýšiť kapitáciu a počet pacientov",
       "Nový web ambulancie",

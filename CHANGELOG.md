@@ -1,3 +1,25 @@
+## 2026-12-15 – Predajné úpravy webu: pilier „Pacienti a reputácia“, nový nadpis, jedna cesta z úvodu, cena Indexu
+
+**Čo sa zmenilo**:
+- Pilier „Healthcare marketing“ sa na celom webe volá **„Pacienti a reputácia“**: hlavné menu, pätička, `/sluzby` (nadpis, štítok, titulok v `seo.ts`), štyri piliere na úvodnej a O nás, diagram partnera, Cesta lekára, Rýchla mapa, mapa vzťahov Ordinačného indexu, formulár záujmov, `llms.txt`, OG obrázok, stránka 404. Kategória v štruktúrovaných dátach služieb: „Patient Acquisition and Reputation“. Stránka pre kliniky má nadpis „Viac pacientov pre kliniky a polikliniky“.
+- Úvodná stránka: nadpis „Vy liečite. My sa staráme o to, čo vás medicína nenaučila.“; podnadpis pre lekárov v nemocnici aj vo vlastnej ambulancii, „Začíname mapou vašej situácie, nie ponukou.“ (predtým „diagnózou“). Dve tlačidlá podľa situácie: „Mám ambulanciu: zmapovať ju v 12 otázkach“ (Rýchla mapa) a „Pracujem v nemocnici: kariéra a majetok“ (`/pre-koho/pre-lekarov`); konzultácia ostáva v plávajúcom tlačidle.
+- Úvodná stránka: odišiel blok bezplatnej previerky webu; v procese spolupráce krok 02 „Audit“ → „Ordinačný index“, krok 03 „Strategický plán“ → „Implementačný plán“.
+- Ordinačný index: nová otázka „Koľko Ordinačný index stojí?“ a veta v záverečnej výzve o pevnej jednorazovej cene, ktorú lekár pozná pred začiatkom, bez záväzku ďalšej spolupráce.
+
+**Prečo**: Analýza predajného potenciálu webu (15. 12. 2026), Viktor schválil body 1, 2, 4 a 5:
+- „Healthcare marketing“ v menu a nadpisoch zaraďoval Mediconect k marketingovým agentúram, čomu sa Viktor chce vyhnúť.
+- Úvod ponúkal priveľa rôznych krokov; majiteľa ambulancie vedie cestou Rýchla mapa → Ordinačný index, zamestnaného lekára na stránku Pre lekárov (Viktor chce osloviť aj zamestnaných lekárov, nadpis preto nesmie hovoriť len o ambulancii).
+- „Všetko ostatné“ skeptický lekár číta ako prázdny sľub a „diagnóza“ ide proti slovníku Ordinačného indexu (11. 11. 2026); „audit“ sa pri Indexe tiež nepoužíva.
+- Bez akejkoľvek informácie o cene lekár do rozhovoru nejde. Suma sa na webe ďalej neuvádza (5. 12. 2026).
+
+**Dotknuté súbory**: `src/lib/seo.ts`, `src/components/SiteHeader.tsx`, `SiteFooter.tsx`, `ServicesNebula.tsx`, `PartnerDiagram.tsx`, `CestaLekara.tsx`, `DokazATvar.tsx`, `src/app/(marketing)/HomeContent.tsx`, `sluzby/Content.tsx`, `ordinacny-index/Content.tsx`, `ordinacny-index/faq.ts`, `ordinacny-index/RelationMap.tsx`, `rychla-mapa-ambulancie/oblasti.ts`, `src/lib/zaujmy.ts`, `src/app/llms.txt/route.ts`, `src/lib/og.ts`, `CHANGELOG.md`.
+
+**Pozor na**:
+- Adresa `/sluzby` ostáva (odkazy a Google).
+- SEO titulky stránok „Marketing pre …“ (ambulancie, kliniky, diagnostika, kúpele) sú zámerne nezmenené, ľudia tak hľadajú.
+- Kľúčové slovo „healthcare marketing Slovakia“ v metadátach a „Healthcare Marketing“ v `knowsAbout` ostávajú (neviditeľné, pre vyhľadávače).
+- `zaujmy.ts`: zmenil sa len nadpis skupiny vo formulári; možnosti, ktoré idú do CRM Ordevia, ostali rovnaké.
+
 ## 2026-12-14 – BILVAO už nie je na webe spájaný s daňami
 
 **Čo sa zmenilo**:

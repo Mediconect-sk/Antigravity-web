@@ -47,7 +47,7 @@ const PILLARS: Pillar[] = [
         ],
     },
     {
-        no: '02', title: 'Healthcare marketing', icon: 'target', href: '/sluzby', x: 670, y: 185, side: 'right',
+        no: '02', title: 'Pacienti a reputácia', icon: 'target', href: '/sluzby', x: 670, y: 185, side: 'right',
         items: [
             { label: 'Značka a web', href: '/sluzby/web-a-seo-pre-zdravotnictvo' },
             { label: 'Lokálne SEO a recenzie', href: '/sluzby/web-a-seo-pre-zdravotnictvo' },
@@ -122,7 +122,7 @@ export default function PartnerDiagram() {
                         Vy ovládate medicínu. <span className="text-[#4CADB6]">O všetko ostatné sa postaráme my.</span>
                     </h2>
                     <p className="font-stolzl leading-relaxed" style={{ color: 'rgba(250,250,248,0.65)' }}>
-                        Business partner. Healthcare marketing. Prevádzka a manažment. Majetok a jeho ochrana. Štyri oblasti,
+                        Business partner. Pacienti a reputácia. Prevádzka a manažment. Majetok a jeho ochrana. Štyri oblasti,
                         ktoré sa navzájom ovplyvňujú – preto ich riešime komplexne, s dôrazom na individuálne potreby a špecifiká
                         medicínskej praxe. Pre lekárov pred atestáciou, v zamestnaní aj majiteľov ambulancií či manažérov kliník.
                     </p>

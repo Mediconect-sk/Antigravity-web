@@ -27,7 +27,7 @@ const principles = [
 
 // „Pre koho pracujeme" – od 13. 10. 2026 súčasť O nás (predtým samostatná stránka /pre-koho).
 // Prvá skupina je lekár ako osoba (30. 10. 2026); osobná značka lekára je marketingový
-// nástroj v pilieri Healthcare marketing, preto medzi cieľovými skupinami nie je.
+// nástroj v pilieri Pacienti a reputácia, preto medzi cieľovými skupinami nie je.
 const segments = [
     { title: 'Lekár', desc: 'Pre lekára ako osobu – pred atestáciou, v zamestnaní aj s vlastnou praxou: kariéra, príjem, zabezpečenie rodiny a majetok, nezávisle od zariadenia, v ktorom pracuje.', icon: <UserCircle size={24} />, image: '/images/segmenty/lekar.webp', href: '/pre-koho/pre-lekarov' },
     { title: 'Ambulancie', desc: 'Pre samostatných lekárov a malé ambulancie, ktorí chcú stabilný kmeň pacientov a profesionálny imidž.', icon: <Stethoscope size={24} />, image: '/images/segmenty/ambulancie.webp', href: '/pre-koho/pre-ambulancie' },
@@ -228,7 +228,7 @@ export default function AboutUsPage({ collaboration = [] }: { collaboration?: Co
                 <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
                     <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">Vy ovládate medicínu. <span className="text-gradient">O všetko ostatné sa postaráme my.</span></h2>
                     <p className="text-white/55 font-stolzl leading-relaxed mb-10">
-                        Business partner. Healthcare marketing. Prevádzka a manažment. Majetok a jeho ochrana. Štyri oblasti, ktoré sa navzájom ovplyvňujú – preto ich riešime spolu, s&nbsp;jedným osobným partnerom. Pre lekárov pred atestáciou, zamestnaných lekárov aj majiteľov ambulancií.
+                        Business partner. Pacienti a reputácia. Prevádzka a manažment. Majetok a jeho ochrana. Štyri oblasti, ktoré sa navzájom ovplyvňujú – preto ich riešime spolu, s&nbsp;jedným osobným partnerom. Pre lekárov pred atestáciou, zamestnaných lekárov aj majiteľov ambulancií.
                     </p>
                     <div className="space-y-4 text-left">
                         {principles.map((item, i) => (

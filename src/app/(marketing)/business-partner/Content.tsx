@@ -57,7 +57,7 @@ export default function BusinessPartnerContent() {
                 'Ambulancia pripravená na prvých pacientov',
             ]}
             links={[
-                { label: 'Healthcare marketing', text: 'Prví pacienti od otvorenia – web, Google, kampane.', href: '/sluzby' },
+                { label: 'Pacienti a reputácia', text: 'Prví pacienti od otvorenia – web, Google, kampane.', href: '/sluzby' },
                 { label: 'Automatizácie a AI', text: 'Objednávanie, pripomienky a komunikácia s pacientmi od prvého dňa.', href: '/sluzby/crm-a-automatizacie' },
                 { label: 'Správa a ochrana majetku', text: 'Holding a ochrana rodinného majetku od začiatku.', href: '/sprava-a-ochrana-majetku' },
                 { label: 'MyMedical', text: 'Osobný partner a komunita lekárov.', href: MYMEDICAL.url, external: true },

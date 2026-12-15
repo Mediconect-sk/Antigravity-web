@@ -7,7 +7,7 @@
  * Priority a poradie krokov patria do plateného Implementačného plánu.
  */
 
-export type Pilier = 'Business partner' | 'Healthcare marketing' | 'Prevádzka a manažment' | 'Majetok a štruktúra';
+export type Pilier = 'Business partner' | 'Pacienti a reputácia' | 'Prevádzka a manažment' | 'Majetok a štruktúra';
 
 export type Oblast = {
     key: string;
@@ -19,7 +19,7 @@ export type Oblast = {
     href: string;
 };
 
-export const PILIERE: Pilier[] = ['Business partner', 'Healthcare marketing', 'Prevádzka a manažment', 'Majetok a štruktúra'];
+export const PILIERE: Pilier[] = ['Business partner', 'Pacienti a reputácia', 'Prevádzka a manažment', 'Majetok a štruktúra'];
 
 export const OBLASTI: Oblast[] = [
     {
@@ -41,13 +41,13 @@ export const OBLASTI: Oblast[] = [
         href: '/business-partner/efektivna-a-ziskova-ambulancia',
     },
     {
-        key: 'G', pilier: 'Healthcare marketing', nazov: 'Značka, web a marketing',
+        key: 'G', pilier: 'Pacienti a reputácia', nazov: 'Značka, web a marketing',
         otazka: 'Viete, odkiaľ k vám prichádzajú noví pacienti a koľko ich bolo za posledný mesiac?',
         suvislost: 'Bez prehľadu o zdrojoch pacientov sa nedá zmerať, či sa marketing vracia.',
         href: '/sluzby/web-a-seo-pre-zdravotnictvo',
     },
     {
-        key: 'D', pilier: 'Healthcare marketing', nazov: 'Doplnkové služby',
+        key: 'D', pilier: 'Pacienti a reputácia', nazov: 'Doplnkové služby',
         otazka: 'Má ambulancia príjem, ktorý nezávisí od úhrad zdravotných poisťovní?',
         suvislost: 'Príjem mimo poisťovní zvyšuje rezervu ambulancie a nezávislosť od zmlúv.',
         href: '/business-partner/samoplatcovske-sluzby',

@@ -15,7 +15,7 @@ const IMG = '/images/pre-lekarov';
  * a majetok, nezávisle od toho, kde pracuje. Texty vychádzajú zo sekcie
  * „Cesta lekára" na domovskej stránke a z architektúry značky (žiadne nové
  * tvrdenia ani čísla). Osobná značka lekára je marketingový nástroj a má
- * vlastnú stránku pod Healthcare marketingom.
+ * vlastnú stránku pod pilierom Pacienti a reputácia.
  */
 
 const audiences = [
@@ -163,7 +163,7 @@ export default function ForDoctorsPage() {
                             </p>
                             <p className="text-lg text-white/70 font-stolzl leading-relaxed">
                                 Osobná značka lekára – meno a&nbsp;autorita v&nbsp;odbore – je nástroj, ktorý k&nbsp;tomu môže patriť. Nájdete ju v&nbsp;pilieri{' '}
-                                <Link href="/pre-koho/pre-osobne-znacky-lekarov" className="text-teal hover:text-teal/80 transition-colors">Healthcare marketing</Link>.
+                                <Link href="/pre-koho/pre-osobne-znacky-lekarov" className="text-teal hover:text-teal/80 transition-colors">Pacienti a reputácia</Link>.
                             </p>
                         
                     </div>
