@@ -57,6 +57,12 @@ export const ORDINACNY_INDEX_FAQ: FaqItem[] = [
             "Na vašu písomnú žiadosť, najneskôr do 30 dní od skončenia spolupráce, údaje vrátime alebo bezpečne a nevratne zlikvidujeme vrátane kópií a odvodených dokumentov. Zostanú len kópie, ktoré musíme uchovávať podľa zákona, a tie ďalej chráni mlčanlivosť.",
     },
     {
+        // Cena sa na webe neuvádza (Viktor 5. 12. 2026); 15. 12. 2026 schválil vetu o pevnej cene vopred.
+        question: "Koľko Ordinačný index stojí?",
+        answer:
+            "Ordinačný index má pevnú jednorazovú cenu. Povieme vám ju v úvodnom rozhovore, ešte predtým, ako sa rozhodnete. Aktualizácia najmenej raz ročne je v cene. Ordinačný index vás nezaväzuje k ďalšej spolupráci.",
+    },
+    {
         question: "Budete mi po Ordinačnom indexe niečo predávať?",
         answer:
             "Začíname rozhovorom o vašej situácii, nie ponukou. Ordinačný index nie je prísľubom výsledku, výnosu ani úspory. Odborné veci robia odborníci s príslušným oprávnením: daňové poradenstvo členovia Slovenskej komory daňových poradcov a právne služby advokáti.",

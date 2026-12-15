@@ -10,7 +10,7 @@ import { ArrowRight } from 'lucide-react';
  *   (nevymýšľať nový bez schválenia).
  *
  * `DokazMarketing` – merané čísla jednej kampane (Klient A, anonymizované). Zámerne až pri
- *   pilieri Healthcare marketing a nie v úvode: dôkaz z jednej oblasti v úvode by Mediconect
+ *   pilieri Pacienti a reputácia a nie v úvode: dôkaz z jednej oblasti v úvode by Mediconect
  *   zaradil medzi marketingové agentúry (rozhodnutie Viktora 8. 12. 2026). Čísla musia ostať
  *   zhodné so stránkou /vysledky a s článkom strategicka-reaktivacia-pacientskej-databazy.
  *
@@ -75,7 +75,7 @@ export function DokazMarketing() {
             <div className="max-w-7xl mx-auto px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center rounded-3xl border border-[#E6E6E6] bg-[#fff] p-7 sm:p-10 lg:p-12">
                     <div className="lg:col-span-6">
-                        <p className="font-kanit text-xs font-bold uppercase tracking-[0.2em] text-[#2E8F99] mb-4">Healthcare marketing · výsledok z praxe</p>
+                        <p className="font-kanit text-xs font-bold uppercase tracking-[0.2em] text-[#2E8F99] mb-4">Pacienti a reputácia · výsledok z praxe</p>
                         <h2 id="dokaz-marketing-nadpis" className="font-kanit font-light text-3xl lg:text-4xl leading-tight text-balance !text-[#041D2C]">
                             Jedna e-mailová kampaň. <strong className="font-semibold">O&nbsp;42&nbsp;% viac rezervácií na prevenciu.</strong>
                         </h2>

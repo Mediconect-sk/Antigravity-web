@@ -28,7 +28,7 @@ export const PILLARS = [
         id: "marketing",
         icon: <Ikona name="target" size={36} />,
         label: "Pilier 2",
-        title: "Healthcare marketing",
+        title: "Pacienti a reputácia",
         claim: "Správni pacienti, dôstojná komunikácia.",
         desc: "Značka ambulancie a web, lokálna viditeľnosť a recenzie, preventívne kampane, e-mail a databáza pacientov – v súlade s etickým kódexom.",
         detail: "Plná kapacita pacientmi, ktorých chcete liečiť, a reputácia, ktorá rastie roky.",

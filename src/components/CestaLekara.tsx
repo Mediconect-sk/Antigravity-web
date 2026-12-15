@@ -49,7 +49,7 @@ const OWNER: Step[] = [
         title: "Prví pacienti",
         icon: "target",
         text: "Web, profil na Google a prvé kampane – dôstojne a v súlade s etikou.",
-        cta: "Healthcare marketing",
+        cta: "Pacienti a reputácia",
         action: { href: "/sluzby/akvizicia-a-vykonnostny-marketing" },
     },
     {

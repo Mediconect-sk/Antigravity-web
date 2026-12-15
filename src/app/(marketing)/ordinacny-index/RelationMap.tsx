@@ -41,7 +41,7 @@ const PILLARS: { name: string; tone: string; head: string; areas: Area[] }[] = [
         ],
     },
     {
-        name: 'Healthcare marketing',
+        name: 'Pacienti a reputácia',
         tone: '#1D6B78',
         head: 'lg:col-start-2 lg:row-start-1',
         areas: [

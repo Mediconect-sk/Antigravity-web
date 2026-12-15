@@ -249,7 +249,7 @@ export default function Content() {
                 <section className="rounded-3xl bg-[#0A2B40] text-[#F2F6F8] p-8 md:p-14 flex flex-col gap-5">
                     <h2 className="font-kanit font-light text-3xl md:text-5xl text-balance !text-[#F2F6F8]">Zmapujte celú ambulanciu skôr, než sa rozhodnete</h2>
                     <p className="text-[#A9BFCC] max-w-2xl">
-                        Začíname rozhovorom o vašej situácii, nie ponukou. Dotazník vyplníte vo vlastnom tempe a môžete ho kedykoľvek prerušiť.
+                        Začíname rozhovorom o vašej situácii, nie ponukou. Dotazník vyplníte vo vlastnom tempe a môžete ho kedykoľvek prerušiť. Ordinačný index má pevnú jednorazovú cenu, poznáte ju pred začiatkom a nezaväzuje vás k ďalšej spolupráci.
                     </p>
                     <Link
                         href="/konzultacia"

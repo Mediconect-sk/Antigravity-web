@@ -19,7 +19,7 @@ export default function ForClinicsPage() {
         <div className="min-h-screen">
             <PageHero
                 breadcrumbs={trail("/pre-koho/pre-kliniky-a-polikliniky")}
-                title="Marketing pre kliniky a polikliniky" 
+                title="Viac pacientov pre kliniky a polikliniky" 
                 subtitle="Škálovateľné riešenia pre veľké zdravotnícke zariadenia, ktoré potrebujú systém, dáta a efektívnu správu viacerých špecializácií."
                 badge="Pre veľké subjekty"
             />

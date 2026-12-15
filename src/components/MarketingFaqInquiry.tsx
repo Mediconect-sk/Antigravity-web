@@ -8,7 +8,7 @@ import { FAQ_CATEGORIES, FAQ_GROUPS, type FaqCategory, type FaqItemData } from "
 
 /**
  * FAQ o marketingu a výzva „Vyplňte nezáväzný dopyt" (#faq, #dopyt).
- * Presunuté z domovskej stránky na /sluzby (Healthcare marketing) 13. 10. 2026.
+ * Presunuté z domovskej stránky na /sluzby (Pacienti a reputácia) 13. 10. 2026.
  * FAQPage schema sa generuje v /sluzby/page.tsx.
  */
 

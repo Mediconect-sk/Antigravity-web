@@ -21,8 +21,8 @@ export const OG_SECTIONS = {
         alt: "Mediconect – medical business partner",
     },
     "healthcare-marketing": {
-        subtitle: "Healthcare marketing",
-        alt: "Mediconect – Healthcare marketing pre lekárov a kliniky",
+        subtitle: "Pacienti a reputácia",
+        alt: "Mediconect – pacienti a reputácia ambulancie",
     },
     "business-partner": {
         subtitle: "Business partner pre ambulancie",
