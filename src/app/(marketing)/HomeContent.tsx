@@ -569,7 +569,7 @@ export default function Home() {
                                 className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-white/15 px-3.5 py-2 text-sm font-stolzl text-white/70 hover:text-teal hover:border-teal/40 transition-colors"
                             >
                                 <Linkedin size={18} className="shrink-0 text-[#0A66C2]" />
-                                <span>Na LinkedIne ho odoberá <strong className="text-white font-semibold">viac ako 170&nbsp;ľudí</strong> · vychádza každé 2&nbsp;týždne</span>
+                                <span>Na LinkedIne ho odoberá <strong className="text-white font-semibold">viac ako 240&nbsp;ľudí</strong> · vychádza každé 2&nbsp;týždne</span>
                             </a>
                         </div>
 
