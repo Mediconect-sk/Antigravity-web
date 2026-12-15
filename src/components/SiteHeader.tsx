@@ -55,7 +55,7 @@ const marketingGroup: NavGroup = {
         // Osobná značka je marketingový nástroj, nie cieľová skupina (30. 10. 2026)
         { label: 'Osobná značka lekára', href: '/pre-koho/pre-osobne-znacky-lekarov' },
         // Výsledky sú dôkaz marketingu, preto patria sem, nie do „O nás" (Viktor 12. 11. 2026)
-        { label: 'Výsledky', href: '/vysledky' },
+        { label: 'Výsledky a partneri', href: '/vysledky' },
     ],
     cta: { label: 'Dopyt', href: '/sluzby#dopyt' },
 };

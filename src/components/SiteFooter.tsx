@@ -157,7 +157,7 @@ export default function SiteFooter() {
                         <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
                             {[
                                 { href: '/o-nas', label: 'O nás' },
-                                { href: '/vysledky', label: 'Výsledky' },
+                                { href: '/vysledky', label: 'Výsledky a partneri' },
                                 { href: '/blog', label: 'Blog' },
                                 { href: '/newsletter', label: 'Newsletter' },
                                 { href: '/kontakt', label: 'Kontakt' },
