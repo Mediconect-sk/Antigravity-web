@@ -1,3 +1,13 @@
+## 2026-12-16 – MyMedical je pre lekárov v nemocnici aj v súkromnej praxi
+
+**Čo sa zmenilo**: V sekcii „Cesta lekára“ (domovská stránka a Pre lekárov) pribudla pod úvodom veta „Na celej ceste, v nemocnici aj vo vlastnej praxi, je s vami komunita lekárov MyMedical“ s odkazom. V `llms.txt` má MyMedical výslovne uvedené, pre koho je: lekári v nemocnici aj v súkromnej praxi, od rezidentúry po odovzdanie praxe.
+
+**Prečo**: Google v AI odpovedi opisoval MyMedical ako „komunitu pre lekárov pracujúcich v nemocniciach (od rezidentúry až po dôchodok)“. Dôvod: v Ceste lekára bolo tlačidlo MyMedical iba pri ceste zamestnaného lekára (Rezidentúra – „prvé roky v nemocnici“, Špecialista, Primár, dôchodok „po odchode z nemocnice“) a nikde nebolo napísané, pre koho MyMedical je. Viktor 16. 12. 2026: MyMedical je pre všetkých lekárov.
+
+**Dotknuté súbory**: `src/components/CestaLekara.tsx`, `src/app/llms.txt/route.ts`, `CHANGELOG.md`. Súvisiaca zmena popisu na www.mymedical.sk je v repozitári `anketa-lekari`.
+
+**Pozor na**: Google prevezme nový opis až po ďalšom prechode stránok. Pri nových textoch o MyMedical vždy uvádzať obe skupiny lekárov, nie len jednu.
+
 ## 2026-12-15 – Počet odberateľov newslettera: viac ako 240
 
 **Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 170 ľudí“ → „viac ako 240 ľudí“.
