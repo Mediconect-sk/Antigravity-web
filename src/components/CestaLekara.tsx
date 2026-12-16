@@ -215,6 +215,8 @@ export default function CestaLekara() {
                     <h2 className="text-3xl lg:text-4xl font-bold font-kanit mb-4">V ktorej etape sa nachádzate vy?</h2>
                     <p className="text-white/55 max-w-2xl mx-auto">
                         Od rezidentúry po odovzdanie praxe. Vyberte si, čo je vám bližšie – a pozrite sa, s čím vám pomôžeme práve teraz.
+                        Na celej ceste, v nemocnici aj vo vlastnej praxi, je s vami komunita lekárov{' '}
+                        <a href={MYMEDICAL.url} className="text-teal hover:text-teal/80 transition-colors">{MYMEDICAL.name}</a>.
                     </p>
                 </div>
 

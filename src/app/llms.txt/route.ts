@@ -93,7 +93,7 @@ ${section("Pacienti, reputácia a technológie", [
 
 ## ${MYMEDICAL.name} – ${MYMEDICAL.tagline}
 
-- [${MYMEDICAL.name}](${MYMEDICAL.url}): Komunita lekárov od spoločnosti ${ORG.legalName} – diskrétne prostredie, ktoré prepája lekárov, odborníkov a príležitosti – networking, nové technológie a AI v praxi, osobný a profesionálny rast. Beží na vlastnej doméne.
+- [${MYMEDICAL.name}](${MYMEDICAL.url}): Komunita lekárov od spoločnosti ${ORG.legalName} pre lekárov v nemocnici aj v súkromnej praxi, od rezidentúry po odovzdanie praxe – diskrétne prostredie, ktoré prepája lekárov, odborníkov a príležitosti – networking, nové technológie a AI v praxi, osobný a profesionálny rast. Beží na vlastnej doméne.
 - [Prieskum administratívnej záťaže lekárov](${MYMEDICAL.aiSurveyUrl}): Anonymný dotazník (do 5 minút) o tom, čo lekárom na Slovensku v ambulancii berie najviac času. Odpovede slúžia na vývoj AI asistenta pre chod ambulancií.
 
 ${section("Pre koho pracujeme", [
