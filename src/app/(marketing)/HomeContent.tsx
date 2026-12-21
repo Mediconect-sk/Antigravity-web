@@ -561,7 +561,7 @@ export default function Home() {
                             <p className="text-white/60 text-sm md:text-base font-stolzl leading-relaxed">
                                 To, čo vás na medicíne neučili. Podnikanie, riadenie ambulancie, marketing, AI, financie a ochrana majetku.
                             </p>
-                            {/* Počet odberateľov newslettra Efektívna ambulancia na LinkedIne (174 k 30. 11. 2026, overené v LinkedIne); zaokrúhlené nadol, aby údaj platil aj neskôr. */}
+                            {/* Počet odberateľov newslettra Efektívna ambulancia na LinkedIne (174 k 30. 11. 2026 overené v LinkedIne; 15. 12. 2026 viac ako 240 a 21. 12. 2026 viac ako 250 podľa Viktora); zaokrúhlené nadol, aby údaj platil aj neskôr. */}
                             <a
                                 href="https://www.linkedin.com/newsletters/efekt%C3%ADvna-ambulancia-7531028963905884160/"
                                 target="_blank"
@@ -569,7 +569,7 @@ export default function Home() {
                                 className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-white/15 px-3.5 py-2 text-sm font-stolzl text-white/70 hover:text-teal hover:border-teal/40 transition-colors"
                             >
                                 <Linkedin size={18} className="shrink-0 text-[#0A66C2]" />
-                                <span>Na LinkedIne ho odoberá <strong className="text-white font-semibold">viac ako 240&nbsp;ľudí</strong> · vychádza každé 2&nbsp;týždne</span>
+                                <span>Na LinkedIne ho odoberá <strong className="text-white font-semibold">viac ako 250&nbsp;ľudí</strong> · vychádza každé 2&nbsp;týždne</span>
                             </a>
                         </div>
 

@@ -1,3 +1,13 @@
+## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
+
+**Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 240 ľudí“ → „viac ako 250 ľudí“.
+
+**Prečo**: Aktuálny počet odberateľov na LinkedIne podľa Viktora (21. 12. 2026).
+
+**Dotknuté súbory**: `src/app/(marketing)/HomeContent.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Číslo sa neaktualizuje samo; pri ďalšom raste ho treba prepísať ručne. Stránka `/newsletter` počet neuvádza.
+
 ## 2026-12-16 – MyMedical je pre lekárov v nemocnici aj v súkromnej praxi
 
 **Čo sa zmenilo**: V sekcii „Cesta lekára“ (domovská stránka a Pre lekárov) pribudla pod úvodom veta „Na celej ceste, v nemocnici aj vo vlastnej praxi, je s vami komunita lekárov MyMedical“ s odkazom. V `llms.txt` má MyMedical výslovne uvedené, pre koho je: lekári v nemocnici aj v súkromnej praxi, od rezidentúry po odovzdanie praxe.
