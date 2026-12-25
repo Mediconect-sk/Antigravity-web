@@ -1,3 +1,11 @@
+## 2026-12-25 – Článok o DPH: e-faktúra namiesto reklamy na začiatku
+
+**Čo sa zmenilo**: Nadpis „Lekári a DPH od roku 2027: e-faktúra, oslobodenie a na čo sa zabúda“ (predtým „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“). Článok začína e-faktúrou, ktorá sa týka každého lekára, ktorý podniká; poradie: e-faktúra → čo je oslobodené → čo nie je → reklama a softvér zo zahraničia (s modelovým príkladom 300 €) → kedy sa stanete platiteľom. Upravený popis pre Google a poradie FAQ (e-faktúra prvá, reklama posledná). V zhrnutí je registrácia vopred spomenutá len pri softvéri z EÚ (pri softvéri mimo EÚ sa registrácia podľa § 7a nepodáva).
+
+**Prečo**: Viktor 25. 12. 2026 – reklamu na Googli si platí len málo lekárov, nadpis a úvod nesmú stáť na nej.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
 ## 2026-12-25 – Článok o DPH: nadpis pre lekárov
 
 **Čo sa zmenilo**: Nadpis článku `/blog/dph-v-ambulancii` je „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“ (predtým „… DPH sa týka aj vašej ambulancie“), titulok pre Google „DPH pre lekárov 2027: čo je oslobodené a kedy sa registrovať“ (predtým „DPH v ambulancii 2027…“).
