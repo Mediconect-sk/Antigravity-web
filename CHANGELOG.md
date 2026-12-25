@@ -1,3 +1,13 @@
+## 2026-12-25 – Článok o DPH: digitálny poštár pri e-faktúre
+
+**Čo sa zmenilo**: V časti „Od 1. januára 2027: e-faktúra aj pre neplatiteľov“ veta „Spôsob prijímania si dohodnite s účtovníkom.“ nahradená vetou „Na prijímanie potrebujete zmluvu s certifikovaným digitálnym poštárom (doručovacou službou). Výber prejdite s účtovníkom.“
+
+**Prečo**: Bez zmluvy s digitálnym poštárom ambulancia e-faktúru neprijme; pôvodná veta to nepovedala. Návrh z pripomienok k článku, 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `CHANGELOG.md`.
+
+**Pozor na**: Do článku sa zámerne nepísala výška pokuty. Zdroje uvádzajú pokutu do 10 000 € (pri opakovaní do 100 000 €) za neoznámenie údajov z e-faktúr, čo sa týka platiteľov DPH; dolná hranica 100 € ani sankcia práve za chýbajúceho poštára u neplatiteľa overené neboli.
+
 ## 2026-12-25 – Článok o DPH: fotka a grafika
 
 **Čo sa zmenilo**: Do článku `/blog/dph-v-ambulancii` pribudla fotka estetického zákroku z fotobanky Unsplash (aj ako titulná fotka pre zdieľanie), graf „Reklama za 300 € mesačne stojí 369 €“ (modelový príklad z úvodu článku) a infografika „Čo je od DPH oslobodené a čo nie“ zladená s opravami z predchádzajúceho zápisu (nájom priestorov nie je v zozname neoslobodených, predaj liekov a pomôcok s výnimkou pri ošetrení).
