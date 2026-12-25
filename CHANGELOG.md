@@ -1,3 +1,15 @@
+## 2026-12-25 – Článok „DPH v ambulancii: oslobodenie neplatí na všetko“ (Jakub Buchel)
+
+**Čo sa zmenilo**: Nový článok na blogu `/blog/dph-v-ambulancii`, autor Ing. Jakub Buchel (BILVAO), kategória Dane a majetok lekára, formát návod. Text podľa dodaného Wordu (myMedical – článok 2), doplnené: zhrnutie na začiatku, upozornenie k registrácii pred prvou kampaňou, odkazy na zákon o DPH pri každom paragrafe, tri otázky FAQ (schéma pre Google) a odkaz na službu Efektívna správa daní.
+
+**Prečo**: Druhý článok partnera BILVAO pre lekárov; Viktor 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: Titulná fotka (`cover`) zatiaľ nie je – náhľad pri zdieľaní sa vygeneruje automaticky z názvu článku.
+
+**Pozor na**: Článok vychádza z právnej úpravy k novembru 2026; pri zmene hraníc obratu alebo termínu e-fakturácie ho treba aktualizovať (`updated`).
+
 ## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
 
 **Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 240 ľudí“ → „viac ako 250 ľudí“.
