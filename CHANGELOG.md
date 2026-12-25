@@ -1,3 +1,13 @@
+## 2026-12-25 – Článok o DPH: nadpis pre lekárov
+
+**Čo sa zmenilo**: Nadpis článku `/blog/dph-v-ambulancii` je „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“ (predtým „… DPH sa týka aj vašej ambulancie“), titulok pre Google „DPH pre lekárov 2027: čo je oslobodené a kedy sa registrovať“ (predtým „DPH v ambulancii 2027…“).
+
+**Prečo**: Viktor 25. 12. 2026 – z nadpisu musí byť jasné, že článok je pre lekárov; slovo „ambulancia“ sa v nadpisoch opakuje príliš často.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Pozor na**: Adresa článku (`dph-v-ambulancii`) sa zámerne nemenila.
+
 ## 2026-12-25 – Článok o DPH: digitálny poštár pri e-faktúre
 
 **Čo sa zmenilo**: V časti „Od 1. januára 2027: e-faktúra aj pre neplatiteľov“ veta „Spôsob prijímania si dohodnite s účtovníkom.“ nahradená vetou „Na prijímanie potrebujete zmluvu s certifikovaným digitálnym poštárom (doručovacou službou). Výber prejdite s účtovníkom.“
