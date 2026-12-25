@@ -16,7 +16,7 @@
 
 **Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
 
-**Čo treba doplniť ručne**: Pred vydaním má finálne znenie potvrdiť autor Ing. Jakub Buchel.
+**Čo treba doplniť ručne**: Pred vydaním má finálne znenie potvrdiť autor Ing. Jakub Buchel. Pri metodickom pokyne k § 29 zámerne nie je rok: v texte je február 2012, zverejnený je pod dátumom jún 2016.
 
 **Pozor na**: Text vychádza z právnej úpravy účinnej od 1. 1. 2027 vrátane zákona č. 335/2026 Z. z. (príležitostný nájom sa do obratu nezapočítava). Pri zmene hraníc obratu, sadzby alebo pravidiel e-faktúry článok aktualizovať.
 
