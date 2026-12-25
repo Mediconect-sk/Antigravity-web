@@ -1,4 +1,4 @@
-## 2026-12-25 – Článok „DPH v ambulancii: oslobodenie neplatí na všetko“ (Jakub Buchel)
+## 2026-12-25 – Článok „DPH u lekára: oslobodenie neplatí na všetko“ (Jakub Buchel)
 
 **Čo sa zmenilo**: Nový článok na blogu `/blog/dph-v-ambulancii`, autor Ing. Jakub Buchel (BILVAO), kategória Dane a majetok lekára, formát návod. Text podľa dodaného Wordu (myMedical – článok 2), doplnené: zhrnutie na začiatku, upozornenie k registrácii pred prvou kampaňou, odkazy na zákon o DPH pri každom paragrafe, tri otázky FAQ (schéma pre Google) a odkaz na službu Efektívna správa daní.
 

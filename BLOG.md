@@ -23,7 +23,7 @@
 | 12. 9. 2026 | Prvý nový článok: *Kde dnes pacienti hľadajú lekára?* (formát otázka, kategória Web a SEO). | `content/blog/kde-dnes-pacienti-hladaju-lekara.mdx` |
 | 1. 11. 2026 | Článok *Marketing v zdravotníctve: čo smie ambulancia na Slovensku a čo v praxi funguje* (otázka, Akvizícia, autor Víťazoslav Struhár na vlastný pokyn) – cieli na dopyty zo Search Console; vlastný `cover` pre LinkedIn. | `content/blog/marketing-v-zdravotnictve.mdx` |
 | 14. 11. 2026 | Článok *Ambulancia v s.r.o.: ako si lekár vyberá peniaze z vlastnej firmy* (návod, nová kategória Dane a majetok lekára, externý autor Ing. Jakub Buchel, BILVAO s. r. o., na pokyn Viktora) – prepojený obojsmerne so stránkou Efektívna správa daní. | `content/blog/ambulancia-v-sro-ako-si-lekar-vybera-peniaze.mdx` |
-| 25. 12. 2026 | Článok *DPH v ambulancii: oslobodenie neplatí na všetko* (návod, Dane a majetok, autor Ing. Jakub Buchel – BILVAO, druhý článok partnera); FAQ schéma, bez vlastného `cover`. | `content/blog/dph-v-ambulancii.mdx` |
+| 25. 12. 2026 | Článok *DPH u lekára: oslobodenie neplatí na všetko* (návod, Dane a majetok, autor Ing. Jakub Buchel – BILVAO, druhý článok partnera); FAQ schéma, bez vlastného `cover`. | `content/blog/dph-v-ambulancii.mdx` |
 
 ### Ako pridať článok
 
