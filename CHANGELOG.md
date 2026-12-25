@@ -1,3 +1,15 @@
+## 2026-12-25 – Článok o DPH: oprava vecných chýb, nový nadpis a poradie
+
+**Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` má nový nadpis „Platíte reklamu na Googli? DPH sa týka aj vašej ambulancie“, začína modelovým príkladom v eurách a reklama je hneď prvá časť. Opravené: nájom priestorov (spravidla oslobodený, ale vstupuje do obratu), e-faktúra (prijímať ju musí aj neplatiteľ), dôvod, prečo sa DPH z reklamy neodpočíta (registrácia podľa § 7a). Doplnené: softvér mimo EÚ, lieky použité pri ošetrení, lehota piatich pracovných dní, výnimka pre časť vzdelávania, päť otázok na kontrolu (`AuditCheck`) a otázka FAQ k e-faktúre. Blok Ordinačného indexu pod článkom je vo variante `marketing`.
+
+**Prečo**: Pôvodný text mal nájom priestorov medzi zdaniteľnými službami, e-faktúru opisoval len pre platiteľov a výzva „DPH a dane ambulancie nastavujeme“ odporovala stránke Efektívna správa daní, kde je uvedené, že Mediconect daňové služby neposkytuje. Schválil Viktor 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: Pred vydaním má finálne znenie potvrdiť autor Ing. Jakub Buchel.
+
+**Pozor na**: Text vychádza z právnej úpravy účinnej od 1. 1. 2027 vrátane zákona č. 335/2026 Z. z. (príležitostný nájom sa do obratu nezapočítava). Pri zmene hraníc obratu, sadzby alebo pravidiel e-faktúry článok aktualizovať.
+
 ## 2026-12-25 – Článok „DPH u lekára: oslobodenie neplatí na všetko“ (Jakub Buchel)
 
 **Čo sa zmenilo**: Nový článok na blogu `/blog/dph-v-ambulancii`, autor Ing. Jakub Buchel (BILVAO), kategória Dane a majetok lekára, formát návod. Text podľa dodaného Wordu (myMedical – článok 2), doplnené: zhrnutie na začiatku, upozornenie k registrácii pred prvou kampaňou, odkazy na zákon o DPH pri každom paragrafe, tri otázky FAQ (schéma pre Google) a odkaz na službu Efektívna správa daní.
