@@ -1,3 +1,65 @@
+## 2026-12-25 – Článok o DPH: e-faktúra namiesto reklamy na začiatku
+
+**Čo sa zmenilo**: Nadpis „Lekári a DPH od roku 2027: e-faktúra, oslobodenie a na čo sa zabúda“ (predtým „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“). Článok začína e-faktúrou, ktorá sa týka každého lekára, ktorý podniká; poradie: e-faktúra → čo je oslobodené → čo nie je → reklama a softvér zo zahraničia (s modelovým príkladom 300 €) → kedy sa stanete platiteľom. Upravený popis pre Google a poradie FAQ (e-faktúra prvá, reklama posledná). V zhrnutí je registrácia vopred spomenutá len pri softvéri z EÚ (pri softvéri mimo EÚ sa registrácia podľa § 7a nepodáva).
+
+**Prečo**: Viktor 25. 12. 2026 – reklamu na Googli si platí len málo lekárov, nadpis a úvod nesmú stáť na nej.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+## 2026-12-25 – Článok o DPH: nadpis pre lekárov
+
+**Čo sa zmenilo**: Nadpis článku `/blog/dph-v-ambulancii` je „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“ (predtým „… DPH sa týka aj vašej ambulancie“), titulok pre Google „DPH pre lekárov 2027: čo je oslobodené a kedy sa registrovať“ (predtým „DPH v ambulancii 2027…“).
+
+**Prečo**: Viktor 25. 12. 2026 – z nadpisu musí byť jasné, že článok je pre lekárov; slovo „ambulancia“ sa v nadpisoch opakuje príliš často.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Pozor na**: Adresa článku (`dph-v-ambulancii`) sa zámerne nemenila.
+
+## 2026-12-25 – Článok o DPH: digitálny poštár pri e-faktúre
+
+**Čo sa zmenilo**: V časti „Od 1. januára 2027: e-faktúra aj pre neplatiteľov“ veta „Spôsob prijímania si dohodnite s účtovníkom.“ nahradená vetou „Na prijímanie potrebujete zmluvu s certifikovaným digitálnym poštárom (doručovacou službou). Výber prejdite s účtovníkom.“
+
+**Prečo**: Bez zmluvy s digitálnym poštárom ambulancia e-faktúru neprijme; pôvodná veta to nepovedala. Návrh z pripomienok k článku, 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `CHANGELOG.md`.
+
+**Pozor na**: Do článku sa zámerne nepísala výška pokuty. Zdroje uvádzajú pokutu do 10 000 € (pri opakovaní do 100 000 €) za neoznámenie údajov z e-faktúr, čo sa týka platiteľov DPH; dolná hranica 100 € ani sankcia práve za chýbajúceho poštára u neplatiteľa overené neboli.
+
+## 2026-12-25 – Článok o DPH: fotka a grafika
+
+**Čo sa zmenilo**: Do článku `/blog/dph-v-ambulancii` pribudla fotka estetického zákroku z fotobanky Unsplash (aj ako titulná fotka pre zdieľanie), graf „Reklama za 300 € mesačne stojí 369 €“ (modelový príklad z úvodu článku) a infografika „Čo je od DPH oslobodené a čo nie“ zladená s opravami z predchádzajúceho zápisu (nájom priestorov nie je v zozname neoslobodených, predaj liekov a pomôcok s výnimkou pri ošetrení).
+
+**Prečo**: Viktor 25. 12. 2026 – článok bol len text; fotka musí byť z fotobanky, nie generovaná AI.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `public/images/blog/dph-v-ambulancii/` (estetika-zakrok.webp, estetika-zakrok-og.jpg, reklama.webp, oslobodene.webp), `CHANGELOG.md`.
+
+**Pozor na**: Fotka je z Unsplash (licencia Unsplash – komerčné použitie bez poplatku, uvedenie zdroja nepovinné, uvádzame ho v popise). Grafiky sú obrázky – pri zmene čísel v texte ich treba prekresliť.
+
+## 2026-12-25 – Článok o DPH: oprava vecných chýb, nový nadpis a poradie
+
+**Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` má nový nadpis „Platíte reklamu na Googli? DPH sa týka aj vašej ambulancie“, začína modelovým príkladom v eurách a reklama je hneď prvá časť. Opravené: nájom priestorov (spravidla oslobodený, ale vstupuje do obratu), e-faktúra (prijímať ju musí aj neplatiteľ), dôvod, prečo sa DPH z reklamy neodpočíta (registrácia podľa § 7a). Doplnené: softvér mimo EÚ, lieky použité pri ošetrení, lehota piatich pracovných dní, výnimka pre časť vzdelávania, päť otázok na kontrolu (`AuditCheck`) a otázka FAQ k e-faktúre. Blok Ordinačného indexu pod článkom je vo variante `marketing`.
+
+**Prečo**: Pôvodný text mal nájom priestorov medzi zdaniteľnými službami, e-faktúru opisoval len pre platiteľov a výzva „DPH a dane ambulancie nastavujeme“ odporovala stránke Efektívna správa daní, kde je uvedené, že Mediconect daňové služby neposkytuje. Schválil Viktor 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: Pred vydaním má finálne znenie potvrdiť autor Ing. Jakub Buchel. Pri metodickom pokyne k § 29 zámerne nie je rok: v texte je február 2012, zverejnený je pod dátumom jún 2016.
+
+**Pozor na**: Text vychádza z právnej úpravy účinnej od 1. 1. 2027 vrátane zákona č. 335/2026 Z. z. (príležitostný nájom sa do obratu nezapočítava). Pri zmene hraníc obratu, sadzby alebo pravidiel e-faktúry článok aktualizovať.
+
+## 2026-12-25 – Článok „DPH u lekára: oslobodenie neplatí na všetko“ (Jakub Buchel)
+
+**Čo sa zmenilo**: Nový článok na blogu `/blog/dph-v-ambulancii`, autor Ing. Jakub Buchel (BILVAO), kategória Dane a majetok lekára, formát návod. Text podľa dodaného Wordu (myMedical – článok 2), doplnené: zhrnutie na začiatku, upozornenie k registrácii pred prvou kampaňou, odkazy na zákon o DPH pri každom paragrafe, tri otázky FAQ (schéma pre Google) a odkaz na službu Efektívna správa daní.
+
+**Prečo**: Druhý článok partnera BILVAO pre lekárov; Viktor 25. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Čo treba doplniť ručne**: Titulná fotka (`cover`) zatiaľ nie je – náhľad pri zdieľaní sa vygeneruje automaticky z názvu článku.
+
+**Pozor na**: Článok vychádza z právnej úpravy k novembru 2026; pri zmene hraníc obratu alebo termínu e-fakturácie ho treba aktualizovať (`updated`).
+
 ## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
 
 **Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 240 ľudí“ → „viac ako 250 ľudí“.
