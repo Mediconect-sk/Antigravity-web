@@ -1,3 +1,13 @@
+## 2026-12-25 – Článok o DPH: fotka a grafika
+
+**Čo sa zmenilo**: Do článku `/blog/dph-v-ambulancii` pribudla fotka estetického zákroku z fotobanky Unsplash (aj ako titulná fotka pre zdieľanie), graf „Reklama za 300 € mesačne stojí 369 €“ (modelový príklad z úvodu článku) a infografika „Čo je od DPH oslobodené a čo nie“ zladená s opravami z predchádzajúceho zápisu (nájom priestorov nie je v zozname neoslobodených, predaj liekov a pomôcok s výnimkou pri ošetrení).
+
+**Prečo**: Viktor 25. 12. 2026 – článok bol len text; fotka musí byť z fotobanky, nie generovaná AI.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `public/images/blog/dph-v-ambulancii/` (estetika-zakrok.webp, estetika-zakrok-og.jpg, reklama.webp, oslobodene.webp), `CHANGELOG.md`.
+
+**Pozor na**: Fotka je z Unsplash (licencia Unsplash – komerčné použitie bez poplatku, uvedenie zdroja nepovinné, uvádzame ho v popise). Grafiky sú obrázky – pri zmene čísel v texte ich treba prekresliť.
+
 ## 2026-12-25 – Článok o DPH: oprava vecných chýb, nový nadpis a poradie
 
 **Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` má nový nadpis „Platíte reklamu na Googli? DPH sa týka aj vašej ambulancie“, začína modelovým príkladom v eurách a reklama je hneď prvá časť. Opravené: nájom priestorov (spravidla oslobodený, ale vstupuje do obratu), e-faktúra (prijímať ju musí aj neplatiteľ), dôvod, prečo sa DPH z reklamy neodpočíta (registrácia podľa § 7a). Doplnené: softvér mimo EÚ, lieky použité pri ošetrení, lehota piatich pracovných dní, výnimka pre časť vzdelávania, päť otázok na kontrolu (`AuditCheck`) a otázka FAQ k e-faktúre. Blok Ordinačného indexu pod článkom je vo variante `marketing`.
