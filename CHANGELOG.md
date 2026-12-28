@@ -10,7 +10,9 @@
 
 **Čo treba doplniť ručne**: Článok nemá titulnú fotku (`cover`). Náhľad pre LinkedIn a Facebook sa vygeneruje automaticky. Vlastnú fotku je možné doplniť neskôr (WebP + JPG 1200 × 630 `-og.jpg`).
 
-**Pozor na**: Článok neuvádza úrokové sadzby ani sumy a tak to má zostať. Ponuky bánk sa menia a web nesmie sľubovať schválenie ani podmienky. Nový článok o financovaní dostane informáciu o NBS automaticky iba v kategórii `financovanie`.
+**Doplnenie (28. 12. 2026, na pokyn Viktora)**: Nová časť 3 „Ktoré banky majú úver na kúpu ambulancie“ s tabuľkou VÚB (Úver na Odkup lekárskej praxe), ČSOB (investičný úver pre zdravotníkov) a Slovenská sporiteľňa (Program pre lekárov a lekárky). Pribudla aj otázka do FAQ. Údaje sú overené doslovne na weboch bánk 28. 12. 2026 a zdroje sú pod tabuľkou. UniCredit (stránka produktu je označená ako zrušená) a Tatra banka (bez osobitnej ponuky pre lekárov) v tabuľke nie sú. Nový MDX blok `<NeutralTable>` (`src/components/blog/MdxComponents.tsx`, štýl `.table-neutral` v `globals.css`) vypína pri porovnávacích tabuľkách zvýraznenie posledného stĺpca. Inak by Slovenská sporiteľňa a pri formách financovania prenájom pôsobili ako odporúčaná voľba.
+
+**Pozor na**: Tabuľka bánk platí k dátumu overenia (28. 12. 2026). Pri každej kontrole článku ju treba porovnať s webmi bánk, pri zmene upraviť a posunúť `updated`. Úrokové sadzby článok neuvádza, a tak to má zostať. Ponuky bánk sa menia a web nesmie sľubovať schválenie ani podmienky. Nový článok o financovaní dostane informáciu o NBS automaticky iba v kategórii `financovanie`.
 
 ## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
 

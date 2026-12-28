@@ -301,6 +301,11 @@ export function KonzultaciaCta({
     );
 }
 
+/** Porovnávacia tabuľka bez zvýrazneného posledného stĺpca (banky, formy financovania) – aby žiadna možnosť nepôsobila ako odporúčanie. */
+export function NeutralTable({ children }: { children: React.ReactNode }) {
+    return <div className="table-neutral">{children}</div>;
+}
+
 export const mdxComponents: MDXComponents = {
     h2: ({ children }) => <Heading level={2}>{children}</Heading>,
     h3: ({ children }) => <Heading level={3}>{children}</Heading>,
@@ -318,6 +323,7 @@ export const mdxComponents: MDXComponents = {
     Figure,
     FigureRow,
     AuditCheck,
+    NeutralTable,
     // Tabuľka v obale, ktorý sa na mobile posúva vodorovne – tabuľka nesmie pretiecť stránku.
     table: (props) => (
         <div className="article-table-wrap">
