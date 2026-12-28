@@ -14,6 +14,19 @@
 
 **Pozor na**: Tabuľka bánk platí k dátumu overenia (28. 12. 2026). Pri každej kontrole článku ju treba porovnať s webmi bánk, pri zmene upraviť a posunúť `updated`. Úrokové sadzby článok neuvádza, a tak to má zostať. Ponuky bánk sa menia a web nesmie sľubovať schválenie ani podmienky. Nový článok o financovaní dostane informáciu o NBS automaticky iba v kategórii `financovanie`.
 
+## 2026-12-28 – Jednoznačná identifikácia firmy pre Google a AI
+
+**Čo sa zmenilo**:
+- Popis domovskej stránky (meta description aj `description` v Organization schéme) nesie schválený nadpis a podnadpis z 11. 11. 2026 a obchodné meno so sídlom: „Vy liečite. O prax, pacientov a majetok sa postaráme my. MediConect s.r.o. z Liptovského Mikuláša – jeden partner lekára od atestácie po odovzdanie praxe.“
+- `sameAs` v štruktúrovaných dátach (Organization aj LocalBusiness) obsahuje aj výpis z obchodného registra (nové pole `REGISTRY_PROFILES` v `src/lib/seo.ts`, do pätičky nejde).
+- Na stránke O nás pribudla pod textom veta s obchodným menom, adresou a IČO.
+
+**Prečo**: Týždenná kontrola 28. 12. 2026: Prehľad od AI v Googli na dopyt „MediConect“ opisoval inú, podobne znejúcu značku a Mediconect nespomenul. Google navyše pri domovskej stránke ukazoval starý podnadpis („Vy sa venujete medicíne, my všetkému okolo“), lebo meta description ostal z času pred zmenou nadpisu. Viktor schválil úpravu 28. 12. 2026 („2. ano“).
+
+**Dotknuté súbory**: `src/lib/seo.ts`, `src/app/(marketing)/o-nas/Content.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Meno inej značky sa na web zámerne nepíše (pravidlo webu); odlíšenie robia identifikátory. Google zmenu prevezme až po ďalšom prechode stránok – po nasadení vyžiadať indexovanie domovskej stránky a /o-nas.
+
 ## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
 
 **Čo sa zmenilo**: Na úvodnej stránke pri newsletteri Efektívna ambulancia „viac ako 240 ľudí“ → „viac ako 250 ľudí“.
