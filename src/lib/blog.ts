@@ -54,6 +54,11 @@ export const CATEGORIES = {
         label: "Dane a majetok lekára",
         servicePath: "/sprava-a-ochrana-majetku/danove-poradenstvo",
     },
+    /** Úvery, lízing a financovanie ambulancie – odkazuje na Business partner → Financovanie podnikania; pod článkom sa zobrazí FINANCE_DISCLOSURE (28. 12. 2026). */
+    financovanie: {
+        label: "Financovanie ambulancie",
+        servicePath: "/business-partner/financovanie-podnikania",
+    },
     /** Konferencie, odborné podujatia a spolupráca doma aj v zahraničí – zobrazujú sa aj na /o-nas. */
     spolupraca: {
         label: "Medzinárodná a odborná spolupráca",

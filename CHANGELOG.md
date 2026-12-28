@@ -1,3 +1,19 @@
+## 2026-12-28 – Nový článok: Úver pre lekára (úvery pre lekárov)
+
+**Čo sa zmenilo**: Pribudol článok `/blog/uvery-pre-lekarov` „Úver pre lekára: ako financovať ambulanciu, prístroje a prevzatie praxe“ (návod, autor PhDr. Víťazoslav Struhár). Titulok pre Google: „Úvery pre lekárov: financovanie ambulancie a prístrojov“. Obsah: kedy lekár potrebuje úver, porovnanie úveru, lízingu a prenájmu, podklady pre banku, fyzická osoba vs. s.r.o., prevzatie praxe, časté chyby, FAQ. Bez sadzieb, súm a sľubu schválenia; daňový dopad odkazuje na daňového poradcu klienta. Blog má novú kategóriu **Financovanie ambulancie** (`financovanie`, odkaz na Business partner → Financovanie podnikania). Pod každým článkom tejto kategórie sa automaticky zobrazuje `FINANCE_DISCLOSURE` (informácia o NBS), rovnako ako na stránkach Business partner.
+
+**Prečo**: Podľa SEO autopilota (Search Console, 30. 11. – 27. 12. 2026) sa web zobrazoval pri výraze „úvery pre lekárov“ na priemernej pozícii 20,3, s 12 zobrazeniami a 0 kliknutiami. Na túto tému web nemal článok, iba stránku služby. Téma je aj v pláne obsahu (balík E2, „Financovanie ambulancie“). Viktor zadal článok 28. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/uvery-pre-lekarov.mdx`, `src/lib/blog.ts` (kategória), `src/app/(marketing)/blog/[slug]/page.tsx` (informácia o NBS), `BLOG.md`, `CHANGELOG.md`.
+
+**Ako vyhodnotiť**: Po 4 týždňoch od zlúčenia (okolo 25. 1. 2027) porovnať v Search Console výraz „úvery pre lekárov“ (pozícia, zobrazenia, kliknutia) a stránku `/blog/uvery-pre-lekarov`. Cieľ: prvá strana výsledkov (pozícia 10 alebo lepšia).
+
+**Čo treba doplniť ručne**: Článok nemá titulnú fotku (`cover`). Náhľad pre LinkedIn a Facebook sa vygeneruje automaticky. Vlastnú fotku je možné doplniť neskôr (WebP + JPG 1200 × 630 `-og.jpg`).
+
+**Doplnenie (28. 12. 2026, na pokyn Viktora)**: Nová časť 3 „Ktoré banky majú úver na kúpu ambulancie“ s tabuľkou VÚB (Úver na Odkup lekárskej praxe), ČSOB (investičný úver pre zdravotníkov) a Slovenská sporiteľňa (Program pre lekárov a lekárky). Pribudla aj otázka do FAQ. Údaje sú overené doslovne na weboch bánk 28. 12. 2026 a zdroje sú pod tabuľkou. UniCredit (stránka produktu je označená ako zrušená) a Tatra banka (bez osobitnej ponuky pre lekárov) v tabuľke nie sú. Nový MDX blok `<NeutralTable>` (`src/components/blog/MdxComponents.tsx`, štýl `.table-neutral` v `globals.css`) vypína pri porovnávacích tabuľkách zvýraznenie posledného stĺpca. Inak by Slovenská sporiteľňa a pri formách financovania prenájom pôsobili ako odporúčaná voľba.
+
+**Pozor na**: Tabuľka bánk platí k dátumu overenia (28. 12. 2026). Pri každej kontrole článku ju treba porovnať s webmi bánk, pri zmene upraviť a posunúť `updated`. Úrokové sadzby článok neuvádza, a tak to má zostať. Ponuky bánk sa menia a web nesmie sľubovať schválenie ani podmienky. Nový článok o financovaní dostane informáciu o NBS automaticky iba v kategórii `financovanie`.
+
 ## 2026-12-28 – Jednoznačná identifikácia firmy pre Google a AI
 
 **Čo sa zmenilo**:

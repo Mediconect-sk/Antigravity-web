@@ -19,6 +19,7 @@ import NewsletterPrihlasenie from "@/components/NewsletterPrihlasenie";
 import { FaqBlock, MetricGrid, mdxComponents } from "@/components/blog/MdxComponents";
 import {
     BASE_URL,
+    FINANCE_DISCLOSURE,
     ORG,
     absoluteUrl,
     breadcrumbJsonLdFor,
@@ -197,6 +198,11 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
                             <div className="article-prose">{content}</div>
 
                             {post.faq && post.faq.length > 0 && <FaqBlock items={post.faq} />}
+
+                            {/* Články o financovaní: povinná informácia o registrácii v NBS, rovnako ako na stránkach Business partner (28. 12. 2026). */}
+                            {post.category === "financovanie" && (
+                                <p className="mt-10 text-xs text-white/40 font-stolzl leading-relaxed">{FINANCE_DISCLOSURE}</p>
+                            )}
 
                             <div className="mt-12 flex flex-wrap items-center justify-between gap-6">
                                 <div className="flex flex-wrap gap-2">

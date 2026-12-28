@@ -541,3 +541,11 @@ html {
   font-family: var(--font-kanit);
   font-weight: 600;
 }
+
+/* Porovnávacie tabuľky (napr. banky, formy financovania): žiadny stĺpec sa nezvýrazňuje, aby nepôsobil ako odporúčanie.
+   V MDX: tabuľku obaliť do <NeutralTable> … </NeutralTable> (s prázdnym riadkom okolo tabuľky). */
+.article-prose .table-neutral td:last-child {
+  color: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}

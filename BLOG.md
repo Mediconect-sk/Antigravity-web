@@ -23,6 +23,7 @@
 | 12. 9. 2026 | Prvý nový článok: *Kde dnes pacienti hľadajú lekára?* (formát otázka, kategória Web a SEO). | `content/blog/kde-dnes-pacienti-hladaju-lekara.mdx` |
 | 1. 11. 2026 | Článok *Marketing v zdravotníctve: čo smie ambulancia na Slovensku a čo v praxi funguje* (otázka, Akvizícia, autor Víťazoslav Struhár na vlastný pokyn) – cieli na dopyty zo Search Console; vlastný `cover` pre LinkedIn. | `content/blog/marketing-v-zdravotnictve.mdx` |
 | 14. 11. 2026 | Článok *Ambulancia v s.r.o.: ako si lekár vyberá peniaze z vlastnej firmy* (návod, nová kategória Dane a majetok lekára, externý autor Ing. Jakub Buchel, BILVAO s. r. o., na pokyn Viktora) – prepojený obojsmerne so stránkou Efektívna správa daní. | `content/blog/ambulancia-v-sro-ako-si-lekar-vybera-peniaze.mdx` |
+| 28. 12. 2026 | Článok *Úver pre lekára: ako financovať ambulanciu, prístroje a prevzatie praxe* (návod, nová kategória Financovanie ambulancie s automatickou informáciou o NBS pod článkom, autor Víťazoslav Struhár) – cieli na výraz „úvery pre lekárov“ zo Search Console (pozícia 20,3); obsahuje tabuľku bánk s úverom na kúpu ambulancie, stav k 28. 12. 2026 – pravidelne overovať. | `content/blog/uvery-pre-lekarov.mdx` |
 
 ### Ako pridať článok
 
@@ -33,7 +34,7 @@
    Vzor je v existujúcich článkoch.
 3. Písať Markdown. K dispozícii sú bloky `<Callout kind="tip|warning|answer">`,
    `<MetricGrid items={[…]}>`, `<Quote by="…">`, `<Steps><Step title="…">…</Step></Steps>`,
-   `<Source href="…">názov zdroja, rok</Source>` pod každým číslom, interaktívny
+   `<Source href="…">názov zdroja, rok</Source>` pod každým číslom, `<NeutralTable>` okolo porovnávacej tabuľky (bez zvýrazneného posledného stĺpca), interaktívny
    samo-audit `<AuditCheck questions={[…]} threshold={3} ok="…" warn="…" />` a fotografie
    `<Figure src="…" alt="…" caption="…" width={…} height={…} />` (s `zoom` sa dá otvoriť v plnom rozlíšení – na postery a dokumenty) – dve vedľa seba
    obaľte do `<FigureRow>…</FigureRow>`. Fotky patria do
@@ -166,6 +167,9 @@ Kategórie kopírujú služby, aby každý článok mal kam interne odkazovať:
    blogu zobrazujú aj na stránke **O nás** v sekcii „Medzinárodná a odborná
    spolupráca" (`/o-nas#spolupraca`, posledných 6). Kým nie je žiadny článok,
    sekcia sa na O nás nezobrazuje.
+8. **Financovanie ambulancie** (`category: financovanie`) – úvery, lízing, prenájom
+   vybavenia, prevzatie praxe. Pod článkom sa automaticky zobrazí `FINANCE_DISCLOSURE`
+   (informácia o NBS). Sadzby ani sumy sa neuvádzajú (28. 12. 2026).
 
 ### Prvých 20 tém
 
