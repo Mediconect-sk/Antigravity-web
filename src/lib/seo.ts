@@ -38,7 +38,17 @@ export const SOCIAL_LINKS: { name: string; label: string; url: string }[] = [
     { name: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/company/145515169/" },
 ];
 
-export const SOCIAL_PROFILES: string[] = SOCIAL_LINKS.map((s) => s.url);
+/**
+ * Úradné záznamy o firme – len pre `sameAs` v štruktúrovaných dátach, nie do
+ * pätičky. Google aj AI vyhľadávače cez ne overia, že web patrí práve
+ * MediConect s.r.o. (IČO 57016615), a nezamieňajú ho s podobne znejúcou značkou
+ * (Google AI prehľad 28. 12. 2026). Adresa výpisu z ORSR je trvalá.
+ */
+export const REGISTRY_PROFILES: string[] = [
+    "https://www.orsr.sk/vypis.asp?ID=725204&SID=5&P=1",
+];
+
+export const SOCIAL_PROFILES: string[] = [...SOCIAL_LINKS.map((s) => s.url), ...REGISTRY_PROFILES];
 
 /**
  * Ordevia Connect – náš produkt pre kliniky a ich pacientov (objednávanie,
@@ -123,7 +133,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Domov",
         title: "Mediconect | Biznis partner pre lekárov",
         description:
-            "Partner lekára v každej fáze kariéry. Vy sa venujete medicíne, my všetkému okolo: štart a financovanie praxe, marketing, efektívna ambulancia aj ochrana majetku.",
+            "Vy liečite. O prax, pacientov a majetok sa postaráme my. MediConect s.r.o. z Liptovského Mikuláša – jeden partner lekára od atestácie po odovzdanie praxe.",
         priority: 1,
         changeFrequency: "monthly",
     },
