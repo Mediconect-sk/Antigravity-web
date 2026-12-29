@@ -16,7 +16,7 @@ export default function PravneContent() {
             image={{ src: '/images/sprava-majetku/pravne-sluzby.webp', alt: 'Stretnutie pri podpise zmluvy' }}
             intro={{
                 heading: <>Advokát, ktorý vidí <span className="text-gradient">celý obraz.</span></>,
-                text: 'Právne kroky lekára sa zriedka týkajú len jednej zmluvy – holding, nájom priestorov, prevod praxe aj dedičstvo spolu súvisia. Právne služby poskytujú overení advokáti; my im pripravíme podklady a zabezpečíme, aby ich práca zapadla do vášho plánu majetku aj praxe.',
+                text: 'Právne kroky lekára sa zriedka týkajú len jednej zmluvy – holding, nájom priestorov, prevod praxe aj dedičstvo spolu súvisia. Právne služby poskytujú advokáti zapísaní v Slovenskej advokátskej komore; my im pripravíme podklady a zabezpečíme, aby ich práca zapadla do vášho plánu majetku aj praxe.',
             }}
             audience={[
                 ['Majiteľ ambulancie', 'Zakladá spoločnosti, uzatvára nájmy a zmluvy.'],

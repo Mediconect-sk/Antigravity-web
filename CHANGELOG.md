@@ -6,7 +6,7 @@
 
 **Dotknuté súbory**: `src/app/(marketing)/sprava-a-ochrana-majetku/pravne-sluzby/` (`Content.tsx`, `PravneExtra.tsx`, `faq.ts`, `page.tsx`), `src/lib/seo.ts`, `CHANGELOG.md`.
 
-**Finálny text**: 30. 12. 2026 nahradený znením z Wordu od Viktora („finálny text na web“). Oblasti posúdenia sú v dvoch skupinách, pribudla otázka „Kto uvidí moje zmluvy?“, zmluvu s advokátom uzatvára klient priamo a Mediconect za odporučenie advokáta neprijíma ani neposkytuje odmenu.
+**Finálny text**: 30. 12. 2026 nahradený znením z Wordu od Viktora („finálny text na web“). Oblasti posúdenia sú v dvoch skupinách, pribudla otázka „Kto uvidí moje zmluvy?“, zmluvu s advokátom uzatvára klient priamo a Mediconect za odporučenie advokáta neprijíma ani neposkytuje odmenu. V úvode stránky je „overení advokáti“ nahradené znením „advokáti zapísaní v Slovenskej advokátskej komore“.
 
 **Čo treba doplniť ručne**: pred zlúčením mať súhlas advokáta s tým, ako stránka opisuje jeho prácu; mať vzor zmluvy o mlčanlivosti a spracúvaní osobných údajov, lebo prehľad zmlúv zostavuje Mediconect.
 
