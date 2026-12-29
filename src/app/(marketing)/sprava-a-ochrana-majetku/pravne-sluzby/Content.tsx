@@ -12,7 +12,7 @@ export default function PravneContent() {
             breadcrumbs={trail('/sprava-a-ochrana-majetku/pravne-sluzby')}
             badge="Správa a ochrana majetku · Právne služby"
             title="Zmluvy a štruktúry, ktoré obstoja."
-            subtitle="Holding, zmluvy, prevody praxe a dedičské plánovanie s overenými advokátmi. A pravidelná kontrola toho, čo ste už podpísali. Koordináciu s ostatnými oblasťami preberáme my."
+            subtitle="Holding, zmluvy, prevody praxe a dedičské plánovanie s advokátmi zapísanými v Slovenskej advokátskej komore. A pravidelná kontrola toho, čo ste už podpísali. Koordináciu s ostatnými oblasťami preberáme my."
             image={{ src: '/images/sprava-majetku/pravne-sluzby.webp', alt: 'Stretnutie pri podpise zmluvy' }}
             intro={{
                 heading: <>Advokát, ktorý vidí <span className="text-gradient">celý obraz.</span></>,
@@ -34,7 +34,7 @@ export default function PravneContent() {
                 { icon: <FileSignature size={22} />, title: 'Zmluvy ambulancie', text: 'Nájom priestorov, dodávatelia, spolupráce a zamestnanci.' },
                 { icon: <ArrowRightLeft size={22} />, title: 'Prevod praxe', text: 'Predaj prevádzky alebo podielu, zmluvy s nástupcom.' },
                 { icon: <ScrollText size={22} />, title: 'Dedičské plánovanie', text: 'Závet, nadačné a zverenecké schémy, pravidlá pre rodinu.' },
-                { icon: <ShieldAlert size={22} />, title: 'Ochrana práv a nároky', text: 'Prevencia sporov, upomienky a zastúpenie, keď nastanú.' },
+                { icon: <ShieldAlert size={22} />, title: 'Ochrana práv a nároky', text: 'Prevencia sporov, upomienky a zastúpenie advokátom, keď nastanú.' },
                 { icon: <Lock size={22} />, title: 'GDPR v ambulancii', text: 'Ochrana osobných údajov pacientov a dokumentácia.' },
             ]}
             extra={<PravneExtra />}
@@ -53,10 +53,10 @@ export default function PravneContent() {
                 { label: 'Nadačné a zverenecké schémy', text: 'Pravidlá pre rodinný majetok.', href: '/sprava-a-ochrana-majetku/nadacne-a-zverenecke-schemy' },
                 { label: 'Predaj kmeňa a praxe', text: 'Prevod praxe na nástupcu.', href: '/business-partner/predaj-kmena-a-praxe' },
             ]}
-            legal="Právne služby poskytujú advokáti zapísaní v Slovenskej advokátskej komore. Mediconect koordinuje, právne služby neposkytuje."
+            legal="Právne služby poskytujú advokáti zapísaní v Slovenskej advokátskej komore. Mediconect koordinuje, právne služby neposkytuje. Zmluvu o poskytovaní právnych služieb uzatvára klient priamo s advokátom. Mediconect za odporučenie advokáta odmenu neprijíma ani neposkytuje."
             cta={{
                 title: 'Viete, čo všetko ste podpísali?',
-                description: 'Opíšte nám situáciu. Zoznam zmlúv zostavíme spolu a prepojíme vás s overeným advokátom.',
+                description: 'Opíšte nám situáciu. Zoznam zmlúv zostavíme spolu a predstavíme vám advokáta, s ktorým sa dohodnete priamo.',
             }}
         />
     );

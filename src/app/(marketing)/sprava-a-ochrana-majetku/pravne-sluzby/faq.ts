@@ -9,12 +9,17 @@ export const PRAVNE_FAQ: FaqItem[] = [
     {
         question: "Posudzuje zmluvy Mediconect?",
         answer:
-            "Nie. Právne posúdenie robí advokát zapísaný v Slovenskej advokátskej komore. Mediconect zostaví prehľad zmlúv a termínov, pripraví podklady a koordinuje prácu advokáta s ostatnými oblasťami vašej praxe.",
+            "Nie. Posudzuje ich advokát zapísaný v Slovenskej advokátskej komore, s ktorým máte zmluvu priamo vy a ktorý sa riadi vašimi pokynmi. Mediconect zostaví zoznam zmlúv, vypíše z nich termíny tak, ako sú v zmluvách napísané, a pripraví podklady. Výklad zmlúv patrí advokátovi.",
     },
     {
         question: "Čo mám poskytnúť na začiatok?",
         answer:
-            "Kópie zmlúv, ktoré chcete posúdiť. Stačí začať tromi najdôležitejšími, napríklad nájmom priestorov, zmluvou s poisťovňou a spoločenskou zmluvou. Zmluvy obsahujú osobné údaje, preto sa pred odovzdaním dohodne mlčanlivosť a spracúvanie údajov.",
+            "Kópie zmlúv, ktoré chcete posúdiť. Stačí začať tromi najdôležitejšími, napríklad nájmom priestorov, zmluvou s poisťovňou a spoločenskou zmluvou.",
+    },
+    {
+        question: "Kto uvidí moje zmluvy?",
+        answer:
+            "Advokát, ktorého viaže mlčanlivosť zo zákona, a Mediconect, s ktorým pred odovzdaním uzatvoríte dohodu o mlčanlivosti a zmluvu o spracúvaní osobných údajov. Advokát s Mediconectom o vašej veci komunikuje len s vaším súhlasom. Údaje zo zmlúv Mediconect použije len na tento účel; inú ponuku vám na ich základe pripraví, iba ak o ňu požiadate. Zmluvy môžete odovzdať aj priamo advokátovi.",
     },
     {
         question: "Dá sa zmluva po posúdení zmeniť?",
@@ -22,9 +27,9 @@ export const PRAVNE_FAQ: FaqItem[] = [
             "Advokát navrhne zmeny a pripraví dodatok. Zmena však vyžaduje súhlas druhej strany, preto výsledok rokovania nikto nemôže zaručiť. Posúdenie vám ukáže, kde sú rizikové miesta a čo sa oplatí vyjednávať.",
     },
     {
-        question: "Posúdite aj zmluvy so zdravotnými poisťovňami?",
+        question: "Posúdi advokát aj zmluvy so zdravotnými poisťovňami?",
         answer:
-            "Posúdi sa, čo z nich vyplýva pre ambulanciu: lehoty, povinnosti a dôsledky ich porušenia. Čo sa dá vyjednať, závisí od druhej strany.",
+            "Áno. Advokát posúdi, čo z nich vyplýva pre ambulanciu: lehoty, povinnosti a dôsledky ich porušenia. Čo sa dá vyjednať, závisí od druhej strany.",
     },
     {
         question: "Čo znamená posúdenie obchodných podmienok a webu?",
@@ -44,6 +49,6 @@ export const PRAVNE_FAQ: FaqItem[] = [
     {
         question: "Koľko to stojí?",
         answer:
-            "Cenu dohodneme po úvodnom rozhovore, ešte pred začiatkom práce. Závisí od počtu zmlúv a od toho, čo sa má posúdiť. Úvodný rozhovor je bezplatný a k ničomu vás nezaväzuje.",
+            "Cenu poznáte pred začiatkom práce. Odmenu advokáta si dohodnete priamo s ním, podľa počtu zmlúv a rozsahu posúdenia. Mediconect si účtuje len prípravu prehľadu a podkladov a jej cenu vám oznámi vopred. Za odporučenie advokáta neplatíte nič. Úvodný rozhovor s Mediconectom je bezplatný, k ničomu vás nezaväzuje a nie je právnou radou.",
     },
 ];
