@@ -12,12 +12,19 @@ export function AuditCheck({
     threshold = 3,
     ok,
     warn,
+    warnCta,
 }: {
     questions: string[];
     /** Od koľkých „Neviem“ sa zobrazí varovné vyhodnotenie. */
     threshold?: number;
     ok: string;
     warn: string;
+    /**
+     * Tlačidlo pod varovným vyhodnotením (napr. na bezplatnú konzultáciu).
+     * Lekár, ktorý odpovie „Neviem“, je najteplejší záujemca – ide rovno
+     * na formulár, nie k vlastnému účtovníkovi (Viktor 29. 12. 2026).
+     */
+    warnCta?: { text: string; href: string };
 }) {
     const [answers, setAnswers] = useState<Record<number, "viem" | "neviem">>({});
     const answered = Object.keys(answers).length;
@@ -64,7 +71,19 @@ export function AuditCheck({
                         </strong>{" "}
                         {unknown >= threshold ? warn : ok}
                     </p>
-                ) : (
+                ) : null}
+                {done && unknown >= threshold && warnCta ? (
+                    // Obyčajný odkaz (nie next/link): celé načítanie stránky, aby zdroj
+                    // návštevy zachytil UTM značky a dopyt bol v CRM pri tomto článku.
+                    <a
+                        href={warnCta.href}
+                        className="mt-4 inline-block rounded-xl bg-teal px-5 py-3 text-sm font-semibold text-[#ffffff] no-underline hover:opacity-90"
+                        style={{ color: "#ffffff", textDecoration: "none" }}
+                    >
+                        {warnCta.text}&nbsp;→
+                    </a>
+                ) : null}
+                {done ? null : (
                     <p className="text-white/50">
                         Odpovedzte na všetkých {questions.length} otázok a dostanete vyhodnotenie.
                     </p>

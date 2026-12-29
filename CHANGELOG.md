@@ -1,3 +1,13 @@
+## 2026-12-29 – Kvíz v článku o DPH: pri „Neviem“ tlačidlo na konzultáciu
+
+**Čo sa zmenilo**: Komponent `AuditCheck` má voliteľné tlačidlo `warnCta` pod varovným vyhodnotením. V článku `/blog/dph-v-ambulancii` je pri aspoň jednom „Neviem“ text „Tieto otázky s vami prejdeme na bezplatnej konzultácii s naším daňovým partnerom BILVAO.“ (predtým odporúčanie obrátiť sa na vlastného účtovníka) a tlačidlo „Rezervovať bezplatnú konzultáciu“ na `/konzultacia` s UTM `blog / clanok / dph-v-ambulancii / kviz`.
+
+**Prečo**: Viktor 29. 12. 2026 („konzultácia“) – lekár, ktorý odpovie „Neviem“, je najteplejší záujemca; nemá ísť k vlastnému účtovníkovi, ale na konzultáciu. UTM ukáže v CRM, že dopyt prišiel z kvízu v tomto článku.
+
+**Dotknuté súbory**: `src/components/blog/AuditCheck.tsx`, `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Pozor na**: tlačidlo je obyčajný `<a>`, nie `next/link` – celé načítanie stránky je potrebné, aby `ZachytZdroja` uložil UTM značky. Bez `warnCta` sa komponent správa ako doteraz (článok o zubnej ambulancii sa nemení).
+
 ## 2026-12-25 – Článok o DPH: e-faktúra namiesto reklamy na začiatku
 
 **Čo sa zmenilo**: Nadpis „Lekári a DPH od roku 2027: e-faktúra, oslobodenie a na čo sa zabúda“ (predtým „Lekári a DPH: platíte reklamu na Googli? Týka sa to aj vás“). Článok začína e-faktúrou, ktorá sa týka každého lekára, ktorý podniká; poradie: e-faktúra → čo je oslobodené → čo nie je → reklama a softvér zo zahraničia (s modelovým príkladom 300 €) → kedy sa stanete platiteľom. Upravený popis pre Google a poradie FAQ (e-faktúra prvá, reklama posledná). V zhrnutí je registrácia vopred spomenutá len pri softvéri z EÚ (pri softvéri mimo EÚ sa registrácia podľa § 7a nepodáva).
