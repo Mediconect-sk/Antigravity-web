@@ -485,9 +485,9 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/sprava-a-ochrana-majetku/pravne-sluzby": {
         label: "Právne služby",
-        title: "Právne služby pre lekárov a ambulancie",
+        title: "Právne služby pre lekárov: kontrola zmlúv a ochrana práv ambulancie",
         description:
-            "Holding, zmluvy, prevody praxe a dedičské plánovanie s overenými advokátmi. Mediconect koordinuje, právne služby poskytuje advokát.",
+            "Zmluvy ambulancie, obchodné podmienky, web a softvér: prehľad záväzkov a posúdenie advokátom. Holding, prevod praxe, dedičstvo. Mediconect koordinuje, právne služby poskytuje advokát.",
         parent: "/sprava-a-ochrana-majetku",
         serviceName: "Právne služby pre lekárov (v spolupráci s advokátmi)",
         priority: 0.7,
