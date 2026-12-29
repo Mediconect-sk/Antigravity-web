@@ -1,3 +1,17 @@
+## 2026-12-29 – Právne služby: Právna imunita ambulancie
+
+**Čo sa zmenilo**: Na stránke `/sprava-a-ochrana-majetku/pravne-sluzby` pribudla sekcia „Právna imunita ambulancie“ (kotva `#pravna-imunita`): úvod s upresnením, že nejde o beztrestnosť ani záruku výsledku, mapa dvanástich zmluvných vzťahov ambulancie (vrátane obchodných podmienok, obsahu webu a dodávateľov softvéru), deväť oblastí, ktoré posudzuje advokát, blok „Čo dostanete / Na rovinu“ a deväť častých otázok s FAQPage JSON-LD. V hlavičke je v podnadpise veta o kontrole už podpísaných zmlúv, karta „Zodpovednosť a nároky“ sa volá „Ochrana práv a nároky“, záverečná výzva je „Viete, čo všetko ste podpísali?“. Titulok a popis stránky pre Google sú prepísané.
+
+**Prečo**: Viktor 29. 12. 2026: doplniť tému „Právna imunita“ – posúdenie existujúcich zmlúv a vzťahov a ochrana práv klienta, vrátane obchodných podmienok, obsahu webu a dodávateľov softvéru. Názov nadväzuje na „Ekonomickú imunitu ambulancie“. Slovo „audit“ sa nepoužíva (rozhodnutie z 11. 11. 2026).
+
+**Dotknuté súbory**: `src/app/(marketing)/sprava-a-ochrana-majetku/pravne-sluzby/` (`Content.tsx`, `PravneExtra.tsx`, `faq.ts`, `page.tsx`), `src/lib/seo.ts`, `CHANGELOG.md`.
+
+**Finálny text**: 30. 12. 2026 nahradený znením z Wordu od Viktora („finálny text na web“). Oblasti posúdenia sú v dvoch skupinách, pribudla otázka „Kto uvidí moje zmluvy?“, zmluvu s advokátom uzatvára klient priamo a Mediconect za odporučenie advokáta neprijíma ani neposkytuje odmenu. V úvode stránky je „overení advokáti“ nahradené znením „advokáti zapísaní v Slovenskej advokátskej komore“.
+
+**Čo treba doplniť ručne**: pred zlúčením mať súhlas advokáta s tým, ako stránka opisuje jeho prácu; mať vzor zmluvy o mlčanlivosti a spracúvaní osobných údajov, lebo prehľad zmlúv zostavuje Mediconect.
+
+**Pozor na**: „imunita“ v práve znamená výnimku z právnej zodpovednosti, preto musí upresnenie pod úvodom (nie beztrestnosť, nie záruka výsledku) zostať. Na stránke nesmú byť ceny, čísla ani sľub výsledku sporu; právne služby poskytuje advokát, Mediconect koordinuje.
+
 ## 2026-12-28 – Jednoznačná identifikácia firmy pre Google a AI
 
 **Čo sa zmenilo**:
