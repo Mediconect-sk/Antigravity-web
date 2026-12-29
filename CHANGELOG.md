@@ -1,3 +1,11 @@
+## 2026-12-29 – Článok o DPH: aplikácia BILVAO a výber poštára na portáli FS
+
+**Čo sa zmenilo**: Pri digitálnom poštárovi pribudol odkaz na aplikáciu partnera BILVAO online (https://online.bilvao.com/, pre neplatiteľov DPH prijímanie e-faktúr zadarmo). Veta o tolerancii uvádza ako prvý krok aj výber poštára na portáli finančnej správy („vyberte si ho na portáli finančnej správy alebo pošlite objednávku…“).
+
+**Prečo**: Viktor 29. 12. 2026 („pridaj, doplň poštára“) – ponuka autora; finančná správa viaže toleranciu do 28. 2. 2027 na výber poštára na portáli do 31. 12. 2026.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `CHANGELOG.md`.
+
 ## 2026-12-29 – Článok o DPH: pripomienky autora (Ing. Jakub Buchel)
 
 **Čo sa zmenilo**: Päť úprav podľa autora článku `/blog/dph-v-ambulancii`: tolerancia pri e-faktúre (prvý krok k zmluve s digitálnym poštárom do 31. 12. 2026, prijímanie do 28. 2. 2027 bez pokuty); úvod „…nesplní zákonnú povinnosť a e-faktúry od platiteľov DPH mu nemusia prísť“; zdroj pri e-faktúre doplnený o § 71 ods. 5; do obratu sa počíta aj predaj tovaru (lieky, pomôcky, kozmetika); lehota na registráciu päť pracovných dní odo dňa prekročenia, aj pri hranici 50 000 €.
