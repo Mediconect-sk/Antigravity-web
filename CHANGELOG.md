@@ -1,3 +1,13 @@
+## 2026-12-29 – Článok o DPH: pripomienky autora (Ing. Jakub Buchel)
+
+**Čo sa zmenilo**: Päť úprav podľa autora článku `/blog/dph-v-ambulancii`: tolerancia pri e-faktúre (prvý krok k zmluve s digitálnym poštárom do 31. 12. 2026, prijímanie do 28. 2. 2027 bez pokuty); úvod „…nesplní zákonnú povinnosť a e-faktúry od platiteľov DPH mu nemusia prísť“; zdroj pri e-faktúre doplnený o § 71 ods. 5; do obratu sa počíta aj predaj tovaru (lieky, pomôcky, kozmetika); lehota na registráciu päť pracovných dní odo dňa prekročenia, aj pri hranici 50 000 €.
+
+**Prečo**: odborná kontrola autora pred zverejnením (29. 12. 2026).
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Pozor na**: veta o tolerancii platí v tomto znení len pri zverejnení do 31. 12. 2026. Pri zverejnení v januári 2027 ju treba nahradiť: „Kto do konca roka 2026 preukázateľne začal vybavovať zmluvu s digitálnym poštárom a prijímanie spustí do 28. februára 2027, pokutu nedostane. Ostatní by to mali vybaviť čo najskôr.“
+
 ## 2026-12-29 – Kvíz v článku o DPH: pri „Neviem“ tlačidlo na konzultáciu
 
 **Čo sa zmenilo**: Komponent `AuditCheck` má voliteľné tlačidlo `warnCta` pod varovným vyhodnotením. V článku `/blog/dph-v-ambulancii` je pri aspoň jednom „Neviem“ text „Tieto otázky s vami prejdeme na bezplatnej konzultácii s naším daňovým partnerom BILVAO.“ (predtým odporúčanie obrátiť sa na vlastného účtovníka) a tlačidlo „Rezervovať bezplatnú konzultáciu“ na `/konzultacia` s UTM `blog / clanok / dph-v-ambulancii / kviz`.

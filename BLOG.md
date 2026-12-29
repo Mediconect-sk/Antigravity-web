@@ -24,6 +24,7 @@
 | 1. 11. 2026 | Článok *Marketing v zdravotníctve: čo smie ambulancia na Slovensku a čo v praxi funguje* (otázka, Akvizícia, autor Víťazoslav Struhár na vlastný pokyn) – cieli na dopyty zo Search Console; vlastný `cover` pre LinkedIn. | `content/blog/marketing-v-zdravotnictve.mdx` |
 | 14. 11. 2026 | Článok *Ambulancia v s.r.o.: ako si lekár vyberá peniaze z vlastnej firmy* (návod, nová kategória Dane a majetok lekára, externý autor Ing. Jakub Buchel, BILVAO s. r. o., na pokyn Viktora) – prepojený obojsmerne so stránkou Efektívna správa daní. | `content/blog/ambulancia-v-sro-ako-si-lekar-vybera-peniaze.mdx` |
 | 25. 12. 2026 | Článok *Lekári a DPH od roku 2027: e-faktúra, oslobodenie a na čo sa zabúda* (návod, Dane a majetok, autor Ing. Jakub Buchel – BILVAO, druhý článok partnera); FAQ schéma, bez vlastného `cover`. | `content/blog/dph-v-ambulancii.mdx` |
+| 29. 12. 2026 | Článok o DPH: päť pripomienok autora (tolerancia e-faktúry do 28. 2. 2027, § 71 ods. 5, tovar v obrate, lehota registrácie). Pri zverejnení v januári zmeniť vetu o tolerancii (pozri CHANGELOG). | `content/blog/dph-v-ambulancii.mdx` |
 | 29. 12. 2026 | Kvíz „Päť otázok“ v článku o DPH: pri „Neviem“ tlačidlo na bezplatnú konzultáciu (UTM `kviz`); `AuditCheck` má voliteľné `warnCta`. | `src/components/blog/AuditCheck.tsx`, `content/blog/dph-v-ambulancii.mdx` |
 
 ### Ako pridať článok
