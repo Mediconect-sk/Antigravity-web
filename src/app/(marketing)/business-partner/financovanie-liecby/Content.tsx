@@ -16,7 +16,7 @@ export default function FinancovanieLiecbyContent() {
             breadcrumbs={trail('/business-partner/financovanie-liecby')}
             badge="Business partner · Financovanie liečby"
             title="Financovanie liečby, ktorú si pacient nemôže hneď zaplatiť."
-            subtitle="Pacient dostane riešenie. Klinika dostane pacienta. Celý proces zabezpečíme my – vrátane online vybavenia do 24 hodín."
+            subtitle="Pacient dostane riešenie. Klinika dostane pacienta. Celý proces zabezpečíme my – online a bez papierovania pre vašu kliniku."
             image={{ src: '/images/business-partner/financovanie-liecby.webp', alt: 'Moderná zubná ambulancia s ošetrovacím kreslom' }}
             intro={{
                 heading: <>Pacient chce liečbu. <span className="text-gradient">Nemá celú sumu naraz.</span></>,
@@ -31,22 +31,22 @@ export default function FinancovanieLiecbyContent() {
                 { title: 'Ponuku predstavíte pacientovi', detail: 'Ako súčasť konzultácie alebo plánu liečby.', output: 'Informovaný pacient', who: 'Klinika' },
                 { title: 'Žiadosť online', detail: 'Pacient vyplní žiadosť sám alebo s pomocou poradcu.', output: 'Kompletná žiadosť', who: 'Pacient + poradca' },
                 { title: 'Posúdenie partnerom', detail: 'Rozhodnutie o schválení prislúcha finančnému partnerovi s licenciou.', output: 'Rozhodnutie partnera', who: 'MyLife / UNIVERSAL' },
-                { title: 'Vybavenie a platba', detail: 'Podpisy, dokumenty a výplata sumy klinike. Online do 24 hodín.', output: 'Liečba môže začať', who: 'My + klinika' },
+                { title: 'Vybavenie a platba', detail: 'Podpisy, dokumenty a výplata sumy klinike – online.', output: 'Liečba môže začať', who: 'My + klinika' },
             ]}
             services={[
                 { icon: <Stethoscope size={22} />, title: 'Financovanie liečby pre pacienta', text: 'Riešenie na celú sumu liečby. Klinika dostane platbu po schválení a pacient ju splácava partnerovi podľa zmluvy.' },
                 { icon: <CreditCard size={22} />, title: 'Financovanie prístrojov', text: 'Nákup technológie pre prax. Prístroj pracuje pre vašu ambulanciu a splácate ho z jeho výnosov.' },
                 { icon: <ClipboardCheck size={22} />, title: 'Kompletný proces', text: 'Administratívu, dokumenty a komunikáciu s partnerom vybavíme my. Vaša klinika má jedného kontaktného človeka.' },
-                { icon: <Wallet size={22} />, title: 'Vybavenie do 24 hodín', text: 'Online riešenie žiadostí do 24 hodín od ich prijatia.' },
+                { icon: <Wallet size={22} />, title: 'Online vybavenie', text: 'Žiadosť aj dokumenty sa riešia online, bez návštevy pobočky.' },
             ]}
             example={{
                 label: 'Modelová situácia',
-                text: 'Zubná ambulancia navrhne pacientovi implantáty za sumu, ktorú naraz nezaplatí. Pacient dostane žiadosť, partner ju posúdi a do 24 hodín je riešenie vybavené. Klinika dostane platbu a liečba môže začať. O administratívu sa klinika nestará.',
+                text: 'Zubná ambulancia navrhne pacientovi implantáty za sumu, ktorú naraz nezaplatí. Pacient dostane žiadosť, partner ju posúdi a po schválení je riešenie vybavené online. Klinika dostane platbu a liečba môže začať. O administratívu sa klinika nestará.',
             }}
             outputs={[
                 'Riešenie financovania pre pacienta alebo prístroj',
                 'Jeden kontaktný človek pre celý proces',
-                'Online vybavenie žiadosti do 24 hodín',
+                'Online vybavenie žiadosti bez papierovania',
                 'Bez vlastného financovacieho oddelenia',
             ]}
             links={[
@@ -54,7 +54,7 @@ export default function FinancovanieLiecbyContent() {
                 { label: 'Efektívna a zisková ambulancia', text: 'Procesy, tím a stabilná ekonomika praxe.', href: '/business-partner/efektivna-a-ziskova-ambulancia' },
                 { label: 'Správa podnikateľských rizík', text: 'Ochrana ambulancie, ktorá zafunguje.', href: '/business-partner/sprava-podnikatelskych-rizik' },
             ]}
-            legal={`Financovanie nie je zaručené. Schválenie závisí od posúdenia finančného partnera a jeho podmienok. Údaje o zdravotnom stave spracúvame len v rozsahu nevyhnutnom na vybavenie žiadosti. ${FINANCE_DISCLOSURE}`}
+            legal={`Financovanie nie je zaručené. Schválenie závisí od posúdenia finančného partnera a jeho podmienok. Na vybavenie žiadosti údaje o zdravotnom stave pacienta nepotrebujeme a nespracúvame ich; uvádza sa len účel financovania. Financovanie liečby pre pacienta má formu úveru alebo splátok od licencovaného veriteľa. Pozor! Požičanie peňazí stojí peniaze. ${FINANCE_DISCLOSURE}`}
             cta={{
                 title: 'Ukážeme vám, ako by to fungovalo vo vašej ambulancii.',
                 description: 'Ozvite sa nám na konzultáciu. Prejdeme vaše výkony, prístroje a pacientov, ktorým dnes liečbu nemôžete ponúknuť.',
