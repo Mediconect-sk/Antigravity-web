@@ -1,3 +1,16 @@
+## 30. 12. 2026 – Oprava pravnych udajov v zasadach OOU, cookies a paticke
+
+**Co sa zmenilo:**
+- Zasady OOU: adresa dozorneho organu zmenena z Hranicna 12 na Galvaniho 7/B, 821 04 Bratislava (UOOU sidli na novej adrese od 1. 6. 2026); oznacenie "Zodpovedna osoba" zmenene na "Kontaktna osoba" (konatel nemoze byt zodpovednou osobou podla cl. 37 GDPR - konflikt zaujmov); veta o prenosoch do tretich krajin formulovana pozitivne (GA a Meta Pixel prenasaju do USA na zaklade EU-US DPF); aktualizacny riadok doplneny.
+- Zasady cookies: rovnaka oprava adresy UOOU; kontaktna osoba zjednotena na PhDr. Vitazoslava Struhara (predtym rozpor: cookies uvadzali Tomasa Kuchtu, zasady OOU Struhara); poznamka o aktualizacii.
+- Paticka (SiteFooter): doplnene DIC 2122534216 a zapis v OR (OS Zilina, oddiel Sro, vlozka c. 87941/L) - povinne udaje podla par. 4 zakona c. 22/2004 Z. z.
+
+**Preco:** nalezy pravneho posudenia webu z 30. 12. 2026 (projekt Pravny asistent, dokument Posudenie_Web_Mediconect_cely_obsah). Schvalil Vito.
+
+**Dotknute subory:** src/app/(marketing)/ochrana-osobnych-udajov/Content.tsx, src/app/(marketing)/zasady-cookies/Content.tsx, src/components/SiteFooter.tsx.
+
+**Co treba doplnit rucne:** rozhodnutie o zodpovednej osobe (DPO) - stanovisko sa pripravuje; ak sa DPO urci, texty sa upravia znova.
+
 ## 2026-12-29 – Právne služby: Právna imunita ambulancie
 
 **Čo sa zmenilo**: Na stránke `/sprava-a-ochrana-majetku/pravne-sluzby` pribudla sekcia „Právna imunita ambulancie“ (kotva `#pravna-imunita`): úvod s upresnením, že nejde o beztrestnosť ani záruku výsledku, mapa dvanástich zmluvných vzťahov ambulancie (vrátane obchodných podmienok, obsahu webu a dodávateľov softvéru), deväť oblastí, ktoré posudzuje advokát, blok „Čo dostanete / Na rovinu“ a deväť častých otázok s FAQPage JSON-LD. V hlavičke je v podnadpise veta o kontrole už podpísaných zmlúv, karta „Zodpovednosť a nároky“ sa volá „Ochrana práv a nároky“, záverečná výzva je „Viete, čo všetko ste podpísali?“. Titulok a popis stránky pre Google sú prepísané.
