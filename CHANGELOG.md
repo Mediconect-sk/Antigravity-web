@@ -1,3 +1,18 @@
+## 30. 12. 2026 (vecer) - Zapracovanie overenych nalezov externeho pravneho auditu
+
+**Co sa zmenilo:**
+- Financovanie liecby: odstraneny prislub vybavenia do 24 hodin (novy zakon c. 312/2025 Z. z. o spotrebitelskych uveroch, ucinny 20. 11. 2026, obmedzuje reklamu zdoraznujucu rychlost ziskania uveru); veta o spracuvani zdravotnych udajov nahradena opacnou (zdravotne udaje sa pri ziadosti nespracuvaju - CCD II zakazuje ich pouzitie pri posudzovani uverovej schopnosti); doplnene povinne varovanie "Pozor! Pozicanie penazi stoji peniaze." a oznacenie, ze ide o uver od licencovaneho veritela.
+- Affiliate: odstranena veta "Prepojime vas s pacientmi tak, aby ste profitovali vdaka svojej autorite." (konflikt s etickym kodexom zdravotnickeho pracovnika) a vyradena kategoria "Poskytovatel diagnostiky" (lekar s proviziou za odporucane vysetrenia = indukovana starostlivost). Rozhodol Vito.
+- Zamestnanecke benefity: dochodkove sporenie preformulovane na sluzbu partnera MyLife (sektor DDS Mediconectu zanikol 12. 5. 2026 - overene v registri NBS).
+- Naborovy management: sluzba zuzena na poradenstvo, inzerciu a nastroje - predvyber, uvodne rozhovory a odporucanie kandidatov odstranene (cinnosti naplnali definiciu sprostredkovania zamestnania za uhradu podla par. 25 zak. c. 5/2004 Z. z., na ktore Mediconect nema opravnenie); disclaimer nahradeny pravdivym popisom. Rozhodol Vito (variant zuzenia namiesto viazanej zivnosti).
+- Blog (strategicka-reaktivacia-pacientskej-databazy): titulok opraveny z "prehliadok" na "rezervacii na preventivne prehliadky" (meral sa pocet rezervacii) a doplnena veta o autorstve kampane (februar 2025, pred zalozenim spolocnosti v juni 2025).
+
+**Preco:** nalezy externeho pravneho auditu z 30. 12. 2026, nezavisle overene v ramci pravneho posudenia webu (projekt Pravny asistent). Schvalil Vito.
+
+**Dotknute subory:** src/app/(marketing)/business-partner/financovanie-liecby/Content.tsx, src/app/(marketing)/sluzby/affiliate-spolupraca/Content.tsx, src/app/(marketing)/business-partner/zamestnanecke-benefity/Content.tsx, src/app/(marketing)/business-partner/naborovy-management/Content.tsx, content/blog/strategicka-reaktivacia-pacientskej-databazy.mdx.
+
+**Pozor na:** ak sa sluzba naboru v buducnosti rozsiri spat o vyber kandidatov, treba najprv viazanu zivnost "sprostredkovanie zamestnania za uhradu".
+
 ## 30. 12. 2026 – Oprava pravnych udajov v zasadach OOU, cookies a paticke
 
 **Co sa zmenilo:**

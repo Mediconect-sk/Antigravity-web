@@ -18,7 +18,6 @@ const IMG = '/images/affiliate';
 
 const PARTNERS = [
     { Icon: Package, img: 'produkty', alt: 'Fľaštičky s doplnkami výživy na kamennej doske', t: 'Výrobca produktov', d: 'Doplnky výživy a dietetické potraviny, ktoré súvisia so starostlivosťou o zdravie.' },
-    { Icon: Microscope, img: 'diagnostika', alt: 'Laboratórium so skúmavkami a mikroskopom', t: 'Poskytovateľ diagnostiky', d: 'Laboratóriá, CT, magnetická rezonancia a špeciálne vyšetrenia.' },
     { Icon: ShoppingBag, img: 'tovar', alt: 'Detské a hygienické potreby na poličke', t: 'Predajca tovaru', d: 'Detské výrobky, hygienické potreby a zdravotnícke pomôcky.' },
 ];
 
@@ -129,11 +128,11 @@ export default function AffiliateSpolupracaPage() {
                             V praxi stretávame lekárov, ktorí si neuvedomujú, aký potenciál je ukrytý v dôvere ich pacientov. Osloviť pacienta s ponukou im pripadá neetické a na komunikáciu nemajú čas.
                         </p>
                         <p className="text-lg text-white/70 mt-4 font-stolzl leading-relaxed">
-                            Pacienti preto služby a tovar úzko súvisiaci so zdravotnou starostlivosťou kupujú inde. Profitujú najmä lekárne, drogérie, poskytovatelia diagnostiky a terapeutického poradenstva. Pacient tieto služby vyhľadáva a vy môžete byť jeho odborným poradcom.
+                            Pacienti preto služby a tovar úzko súvisiaci so zdravotnou starostlivosťou kupujú inde. Profitujú najmä lekárne, drogérie a predajcovia zdravotníckeho tovaru. Pacient tieto služby vyhľadáva a vy môžete byť jeho odborným poradcom.
                         </p>
                     </div>
                     <blockquote className="rounded-3xl bg-[#0A2B40] text-[#fff] p-10 text-2xl font-kanit font-light leading-snug text-balance">
-                        Prepojíme vás s pacientmi tak, aby ste profitovali vďaka svojej autorite.
+                        Prepojíme vašu ambulanciu s preverenými partnermi – transparentne, so súhlasom pacienta a v súlade s etikou povolania.
                     </blockquote>
                 </div>
             </section>
@@ -141,7 +140,7 @@ export default function AffiliateSpolupracaPage() {
             <section className="pb-24 relative z-10">
                 <div className="max-w-6xl mx-auto px-6 lg:px-8">
                     <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-4">Partneri</p>
-                    <h2 className="text-4xl lg:text-6xl font-light font-kanit leading-[1.05] text-balance">Tri typy <span className="text-gradient">partnerov</span></h2>
+                    <h2 className="text-4xl lg:text-6xl font-light font-kanit leading-[1.05] text-balance">Typy <span className="text-gradient">partnerov</span></h2>
                     <p className="text-white/70 mt-4 max-w-3xl font-stolzl leading-relaxed">
                         Naša stratégia stojí na prepojení lekárov, ich pacientov a dodávateľov, ktorí poskytujú služby v jednotlivých segmentoch zdravotnej starostlivosti. Využívame rôzne marketingové nástroje, ktoré tieto príležitosti sprostredkujú pacientom citlivo a elegantne.
                     </p>

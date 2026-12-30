@@ -37,7 +37,7 @@ export default function ZamestnaneckeBenefityContent() {
                 { icon: <Home size={22} />, title: 'Bývanie a nehnuteľnosti', text: 'Kúpa, predaj a prenájom nehnuteľnosti a financovanie bývania s partnerom TUreality – vrátane sledovania úrokových sadzieb počas splácania.' },
                 { icon: <Landmark size={22} />, title: 'Bankové produkty', text: 'Účty a úvery za zvýhodnených podmienok u zmluvných bánk.' },
                 { icon: <Umbrella size={22} />, title: 'Poistenie majetku a osôb', text: 'Domácnosť a nehnuteľnosť, zodpovednosť, úraz a cestovanie – u zmluvných poisťovní.' },
-                { icon: <PiggyBank size={22} />, title: 'Dôchodok a sporenie', text: 'Zvýhodnené podmienky dôchodkového sporenia a možnosť príspevku zamestnávateľa.' },
+                { icon: <PiggyBank size={22} />, title: 'Dôchodok a sporenie', text: 'Dôchodkové produkty a sporenie zabezpečuje partner MyLife Slovensko a.s. podľa vlastných oprávnení.' },
                 { icon: <GraduationCap size={22} />, title: 'Finančné vzdelávanie', text: 'Workshop pre tím priamo na pracovisku – rozpočet, sporenie a rozumné rozhodnutia o peniazoch.' },
                 { icon: <LifeBuoy size={22} />, title: 'Pomoc, keď sa niečo stane', text: 'Podpora pri poistnej udalosti a revízia existujúcich zmlúv zamestnancov.' },
             ]}
