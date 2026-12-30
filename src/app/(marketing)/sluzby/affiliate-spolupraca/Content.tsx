@@ -60,7 +60,7 @@ export default function AffiliateSpolupracaPage() {
                         <div>
                             <p className="text-teal uppercase tracking-widest text-xs font-bold font-kanit mb-5">Doplnkové zdroje príjmu</p>
                             <h1 className="font-kanit font-light text-5xl lg:text-7xl leading-[1.02] mb-6">
-                                Dôvera pacientov, <strong>ktorá má aj ekonomický prínos</strong>
+                                Spolupráca s partnermi, <strong>otvorene a so súhlasom pacienta</strong>
                             </h1>
                             <p className="text-lg text-white/70 font-stolzl leading-relaxed mb-8 max-w-xl">
                                 Pacienti hľadajú služby a produkty súvisiace so zdravím. Spojíme vás s overenými partnermi citlivo a podľa jasných pravidiel.
