@@ -144,7 +144,9 @@ export default function SiteFooter() {
                                 <p>Lounská 629/2</p>
                                 <p>031 04 Liptovský Mikuláš</p>
                                 <p>IČO: 57016615</p>
+                                <p>DIČ: 2122534216</p>
                                 <p>IČ DPH: SK2122534216</p>
+                                <p>Zapísaná v OR Okresného súdu Žilina, oddiel Sro, vložka č. 87941/L</p>
                             </address>
                         </div>
                     </div>
