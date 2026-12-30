@@ -1,3 +1,11 @@
+## 30. 12. 2026 (neskoro vecer) - Dokoncenie zapracovania externeho auditu
+
+**Co sa zmenilo:** meta popis stranky Financovanie liecby uz neobsahuje prislub vybavenia do 24 hodin; na stranke Affiliate a v jej meta popise odstranene formulacie o ekonomickom prinose z dovery pacientov (nadpis a ROUTES popis) - rovnaky dovod ako veta o autorite v predoslom zazname.
+
+**Preco:** dokoncenie zmien schvalenych Vitom (PR #254) - formulacie ostali v metadatach (src/lib/seo.ts) a v jednom nadpise.
+
+**Dotknute subory:** src/lib/seo.ts, src/app/(marketing)/sluzby/affiliate-spolupraca/Content.tsx.
+
 ## 30. 12. 2026 (vecer) - Zapracovanie overenych nalezov externeho pravneho auditu
 
 **Co sa zmenilo:**

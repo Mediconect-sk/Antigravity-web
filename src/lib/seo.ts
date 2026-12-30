@@ -152,7 +152,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Affiliate spolupráca",
         title: "Affiliate spolupráca pre lekárov a ambulancie",
         description:
-            "Prepojíme vás s overenými partnermi v oblasti zdravia tak, aby ste z dôvery pacientov mali aj ekonomický prínos. Len so súhlasom pacienta, otvorene a bez prísľubu výnosu.",
+            "Prepojíme vašu ambulanciu s overenými partnermi v oblasti zdravia – transparentne, len so súhlasom pacienta a bez prísľubu výnosu.",
         parent: "/sluzby",
         serviceName: "Affiliate spolupráca pre lekárov a ambulancie",
         priority: 0.7,
@@ -397,7 +397,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Financovanie liečby",
         title: "Financovanie liečby pre kliniky a pacientov",
         description:
-            "Pomôžeme pacientom dostať financovanie nákladnej liečby a klinikám financovanie prístrojov. Celý proces zabezpečíme, online vybavenie do 24 hodín.",
+            "Pomôžeme pacientom dostať financovanie nákladnej liečby a klinikám financovanie prístrojov. Celý proces zabezpečíme online, bez papierovania pre kliniku.",
         parent: "/business-partner",
         serviceName: "Financovanie liečby a prístrojov pre zdravotnícke zariadenia",
         priority: 0.7,
