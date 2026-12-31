@@ -205,7 +205,7 @@ export default function GDPRPage() {
                             <li>účtovným a právnym poradcom (ak je to nevyhnutné)</li>
                         </ul>
                         <p className="mt-6 text-white/60 text-sm">
-                            Údaje sa neprenášajú do tretích krajín mimo EÚ, pokiaľ konkrétny nástroj nevyžaduje prenos. V takom prípade sa prenos uskutočňuje na základe primeraných záruk podľa čl. 46 GDPR.
+                            Pri nástrojoch Google Analytics a Meta Pixel sa údaje môžu prenášať do USA; prenos sa uskutočňuje na základe rozhodnutia Európskej komisie o primeranosti (rámec EU-US Data Privacy Framework), v ktorom sú Google aj Meta certifikované, inak na základe štandardných zmluvných doložiek podľa čl. 46 GDPR. Ostatné údaje sa mimo EÚ neprenášajú.
                         </p>
                         <p className="mt-4 text-white/60 text-sm">
                             Pre ukážku softvéru Ordevia a pre dotazníky s osobným odkazom využívame sprostredkovateľov: Supabase (databáza a prihlasovanie, dátové centrum
@@ -234,8 +234,8 @@ export default function GDPRPage() {
                             <p className="text-white font-bold mb-4">Máte právo podať sťažnosť dozornému orgánu:</p>
                             <address className="not-italic text-sm text-white/60 space-y-1">
                                 Úrad na ochranu osobných údajov SR<br />
-                                Hraničná 12<br />
-                                820 07 Bratislava 27<br />
+                                Galvaniho 7/B<br />
+                                821 04 Bratislava<br />
                                 <a href="https://www.dataprotection.gov.sk" className="text-teal hover:underline">www.dataprotection.gov.sk</a>
                             </address>
                             <p className="text-[10px] text-white/30 mt-2">(v súlade s čl. 77 GDPR)</p>
@@ -263,7 +263,7 @@ export default function GDPRPage() {
                         <div className="glass-strong p-6 rounded-xl border border-white/5">
                             <h2 className="text-lg font-bold mb-2 text-white">10. Kontaktná osoba pre ochranu osobných údajov</h2>
                             <div className="text-white/60 text-sm">
-                                <p className="font-bold text-white uppercase text-xs tracking-wider mb-2">Zodpovedná osoba:</p>
+                                <p className="font-bold text-white uppercase text-xs tracking-wider mb-2">Kontaktná osoba:</p>
                                 <p>PhDr. Víťazoslav Struhár</p>
                                 <p>Email: info@mediconect.sk</p>
                                 <p>Tel.: +421 948 220 845</p>
@@ -284,7 +284,7 @@ export default function GDPRPage() {
                     <div className="pt-12 text-center text-white/30 text-xs italic">
                         Liptovský Mikuláš 20.2.2026
                         <br />
-                        Posledná aktualizácia 29.10.2026 – doplnené dotazníky s osobným odkazom (predtým 24.9.2026 – prístup do ukážky softvéru Ordevia)
+                        Posledná aktualizácia 30.12.2026 – nová adresa dozorného orgánu, spresnenie prenosov do tretích krajín a označenia kontaktnej osoby (predtým 29.10.2026 – dotazníky s osobným odkazom; 24.9.2026 – prístup do ukážky softvéru Ordevia)
                     </div>
                 </motion.div>
             </div>

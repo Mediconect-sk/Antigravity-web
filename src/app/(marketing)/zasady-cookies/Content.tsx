@@ -59,7 +59,7 @@ export default function CookiePolicyPage() {
                                 <p>Email: info@mediconect.sk<br />Tel.: +421 948 220 845</p>
                             </div>
                             <p className="mt-4 pt-4 border-t border-white/10">
-                                <span className="text-white/40 uppercase text-xs tracking-wider">Zodpovedná osoba:</span> <span className="text-white font-medium">Tomáš Kuchta</span>
+                                <span className="text-white/40 uppercase text-xs tracking-wider">Kontaktná osoba:</span> <span className="text-white font-medium">PhDr. Víťazoslav Struhár</span>
                             </p>
                         </div>
                     </div>
@@ -221,7 +221,7 @@ export default function CookiePolicyPage() {
                                 <p className="text-white/40 text-xs mb-2">Dozorný orgán:</p>
                                 <address className="not-italic text-sm text-white/60">
                                     Úrad na ochranu osobných údajov SR<br />
-                                    Hraničná 12, 820 07 Bratislava 27<br />
+                                    Galvaniho 7/B, 821 04 Bratislava<br />
                                     <a href="https://www.dataprotection.gov.sk" className="text-teal hover:underline">www.dataprotection.gov.sk</a>
                                 </address>
                             </div>
@@ -231,7 +231,7 @@ export default function CookiePolicyPage() {
                     <div className="glass-strong p-8 rounded-2xl border border-white/5">
                         <h2 className="text-xl font-bold mb-4 text-white">9. Záverečné ustanovenia</h2>
                         <p className="text-white/60 text-sm leading-relaxed">
-                            Tieto Zásady používania cookies sú platné a účinné dňom ich zverejnenia. Prevádzkovateľ si vyhradzuje právo na ich aktualizáciu v prípade legislatívnych zmien alebo zmien používaných nástrojov.
+                            Tieto Zásady používania cookies sú platné a účinné dňom ich zverejnenia; posledná aktualizácia 30.12.2026 (nová adresa dozorného orgánu, zjednotenie kontaktnej osoby). Prevádzkovateľ si vyhradzuje právo na ich aktualizáciu v prípade legislatívnych zmien alebo zmien používaných nástrojov.
                         </p>
                     </div>
 

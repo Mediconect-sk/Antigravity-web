@@ -2,7 +2,7 @@
 
 import React from 'react';
 import PageHero from '@/components/PageHero';
-import { MYMEDICAL, trail } from '@/lib/seo';
+import { MYMEDICAL, ORG, trail } from '@/lib/seo';
 import CTABanner from '@/components/CTABanner';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -74,6 +74,10 @@ export default function AboutUsPage({ collaboration = [] }: { collaboration?: Co
                             <blockquote className="border-l-2 border-teal pl-5 mb-8 text-xl lg:text-2xl text-white font-kanit leading-snug">
                                 Vy sa staráte o naše zdravie. My sa postaráme o prosperitu vašej lekárskej praxe aj vášho firemného a rodinného majetku.
                             </blockquote>
+                            {/* GEO: jednoznačná identifikácia firmy (28. 12. 2026) – AI prehľad Google zamieňal Mediconect s podobne znejúcou značkou */}
+                            <p className="text-sm text-white/50 font-stolzl leading-relaxed" data-identifikacia-firmy>
+                                {ORG.name} prevádzkuje spoločnosť {ORG.legalName}, {ORG.street}, {ORG.postalCode} {ORG.city}, IČO {ORG.ico}.
+                            </p>
                         </div>
                         <div className="relative">
                             <div className="absolute inset-0 bg-teal/5 blur-[120px] rounded-full" />

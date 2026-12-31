@@ -1,3 +1,13 @@
+## 2026-12-31 – Zverejnený článok o DPH pre lekárov (autor Ing. Jakub Buchel, BILVAO)
+
+**Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` je zverejnený, dátum 31. 12. 2026. Obsahuje všetky pripomienky autora, odkaz na aplikáciu BILVAO online a kvíz s tlačidlom na konzultáciu.
+
+**Prečo**: Viktor 31. 12. 2026 12:56 („Zverejni dnes na blogu“), po súhlase autora.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `BLOG.md`, `CHANGELOG.md`.
+
+**Pozor na**: od 1. 1. 2027 je veta o tolerancii („urobte prvý krok do 31. decembra 2026“) neaktuálna – nahradiť januárovým znením autora (pozri záznam z 29. 12.).
+
 ## 2026-12-29 – Článok o DPH: aplikácia BILVAO a výber poštára na portáli FS
 
 **Čo sa zmenilo**: Pri digitálnom poštárovi pribudol odkaz na aplikáciu partnera BILVAO online (https://online.bilvao.com/, pre neplatiteľov DPH prijímanie e-faktúr zadarmo). Veta o tolerancii uvádza ako prvý krok aj výber poštára na portáli finančnej správy („vyberte si ho na portáli finančnej správy alebo pošlite objednávku…“).
@@ -87,6 +97,68 @@
 **Čo treba doplniť ručne**: Titulná fotka (`cover`) zatiaľ nie je – náhľad pri zdieľaní sa vygeneruje automaticky z názvu článku.
 
 **Pozor na**: Článok vychádza z právnej úpravy k novembru 2026; pri zmene hraníc obratu alebo termínu e-fakturácie ho treba aktualizovať (`updated`).
+## 30. 12. 2026 (neskoro vecer) - Dokoncenie zapracovania externeho auditu
+
+**Co sa zmenilo:** meta popis stranky Financovanie liecby uz neobsahuje prislub vybavenia do 24 hodin; na stranke Affiliate a v jej meta popise odstranene formulacie o ekonomickom prinose z dovery pacientov (nadpis a ROUTES popis) - rovnaky dovod ako veta o autorite v predoslom zazname.
+
+**Preco:** dokoncenie zmien schvalenych Vitom (PR #254) - formulacie ostali v metadatach (src/lib/seo.ts) a v jednom nadpise.
+
+**Dotknute subory:** src/lib/seo.ts, src/app/(marketing)/sluzby/affiliate-spolupraca/Content.tsx.
+
+## 30. 12. 2026 (vecer) - Zapracovanie overenych nalezov externeho pravneho auditu
+
+**Co sa zmenilo:**
+- Financovanie liecby: odstraneny prislub vybavenia do 24 hodin (novy zakon c. 312/2025 Z. z. o spotrebitelskych uveroch, ucinny 20. 11. 2026, obmedzuje reklamu zdoraznujucu rychlost ziskania uveru); veta o spracuvani zdravotnych udajov nahradena opacnou (zdravotne udaje sa pri ziadosti nespracuvaju - CCD II zakazuje ich pouzitie pri posudzovani uverovej schopnosti); doplnene povinne varovanie "Pozor! Pozicanie penazi stoji peniaze." a oznacenie, ze ide o uver od licencovaneho veritela.
+- Affiliate: odstranena veta "Prepojime vas s pacientmi tak, aby ste profitovali vdaka svojej autorite." (konflikt s etickym kodexom zdravotnickeho pracovnika) a vyradena kategoria "Poskytovatel diagnostiky" (lekar s proviziou za odporucane vysetrenia = indukovana starostlivost). Rozhodol Vito.
+- Zamestnanecke benefity: dochodkove sporenie preformulovane na sluzbu partnera MyLife (sektor DDS Mediconectu zanikol 12. 5. 2026 - overene v registri NBS).
+- Naborovy management: sluzba zuzena na poradenstvo, inzerciu a nastroje - predvyber, uvodne rozhovory a odporucanie kandidatov odstranene (cinnosti naplnali definiciu sprostredkovania zamestnania za uhradu podla par. 25 zak. c. 5/2004 Z. z., na ktore Mediconect nema opravnenie); disclaimer nahradeny pravdivym popisom. Rozhodol Vito (variant zuzenia namiesto viazanej zivnosti).
+- Blog (strategicka-reaktivacia-pacientskej-databazy): titulok opraveny z "prehliadok" na "rezervacii na preventivne prehliadky" (meral sa pocet rezervacii) a doplnena veta o autorstve kampane (februar 2025, pred zalozenim spolocnosti v juni 2025).
+
+**Preco:** nalezy externeho pravneho auditu z 30. 12. 2026, nezavisle overene v ramci pravneho posudenia webu (projekt Pravny asistent). Schvalil Vito.
+
+**Dotknute subory:** src/app/(marketing)/business-partner/financovanie-liecby/Content.tsx, src/app/(marketing)/sluzby/affiliate-spolupraca/Content.tsx, src/app/(marketing)/business-partner/zamestnanecke-benefity/Content.tsx, src/app/(marketing)/business-partner/naborovy-management/Content.tsx, content/blog/strategicka-reaktivacia-pacientskej-databazy.mdx.
+
+**Pozor na:** ak sa sluzba naboru v buducnosti rozsiri spat o vyber kandidatov, treba najprv viazanu zivnost "sprostredkovanie zamestnania za uhradu".
+
+## 30. 12. 2026 – Oprava pravnych udajov v zasadach OOU, cookies a paticke
+
+**Co sa zmenilo:**
+- Zasady OOU: adresa dozorneho organu zmenena z Hranicna 12 na Galvaniho 7/B, 821 04 Bratislava (UOOU sidli na novej adrese od 1. 6. 2026); oznacenie "Zodpovedna osoba" zmenene na "Kontaktna osoba" (konatel nemoze byt zodpovednou osobou podla cl. 37 GDPR - konflikt zaujmov); veta o prenosoch do tretich krajin formulovana pozitivne (GA a Meta Pixel prenasaju do USA na zaklade EU-US DPF); aktualizacny riadok doplneny.
+- Zasady cookies: rovnaka oprava adresy UOOU; kontaktna osoba zjednotena na PhDr. Vitazoslava Struhara (predtym rozpor: cookies uvadzali Tomasa Kuchtu, zasady OOU Struhara); poznamka o aktualizacii.
+- Paticka (SiteFooter): doplnene DIC 2122534216 a zapis v OR (OS Zilina, oddiel Sro, vlozka c. 87941/L) - povinne udaje podla par. 4 zakona c. 22/2004 Z. z.
+
+**Preco:** nalezy pravneho posudenia webu z 30. 12. 2026 (projekt Pravny asistent, dokument Posudenie_Web_Mediconect_cely_obsah). Schvalil Vito.
+
+**Dotknute subory:** src/app/(marketing)/ochrana-osobnych-udajov/Content.tsx, src/app/(marketing)/zasady-cookies/Content.tsx, src/components/SiteFooter.tsx.
+
+**Co treba doplnit rucne:** rozhodnutie o zodpovednej osobe (DPO) - stanovisko sa pripravuje; ak sa DPO urci, texty sa upravia znova.
+
+## 2026-12-29 – Právne služby: Právna imunita ambulancie
+
+**Čo sa zmenilo**: Na stránke `/sprava-a-ochrana-majetku/pravne-sluzby` pribudla sekcia „Právna imunita ambulancie“ (kotva `#pravna-imunita`): úvod s upresnením, že nejde o beztrestnosť ani záruku výsledku, mapa dvanástich zmluvných vzťahov ambulancie (vrátane obchodných podmienok, obsahu webu a dodávateľov softvéru), deväť oblastí, ktoré posudzuje advokát, blok „Čo dostanete / Na rovinu“ a deväť častých otázok s FAQPage JSON-LD. V hlavičke je v podnadpise veta o kontrole už podpísaných zmlúv, karta „Zodpovednosť a nároky“ sa volá „Ochrana práv a nároky“, záverečná výzva je „Viete, čo všetko ste podpísali?“. Titulok a popis stránky pre Google sú prepísané.
+
+**Prečo**: Viktor 29. 12. 2026: doplniť tému „Právna imunita“ – posúdenie existujúcich zmlúv a vzťahov a ochrana práv klienta, vrátane obchodných podmienok, obsahu webu a dodávateľov softvéru. Názov nadväzuje na „Ekonomickú imunitu ambulancie“. Slovo „audit“ sa nepoužíva (rozhodnutie z 11. 11. 2026).
+
+**Dotknuté súbory**: `src/app/(marketing)/sprava-a-ochrana-majetku/pravne-sluzby/` (`Content.tsx`, `PravneExtra.tsx`, `faq.ts`, `page.tsx`), `src/lib/seo.ts`, `CHANGELOG.md`.
+
+**Finálny text**: 30. 12. 2026 nahradený znením z Wordu od Viktora („finálny text na web“). Oblasti posúdenia sú v dvoch skupinách, pribudla otázka „Kto uvidí moje zmluvy?“, zmluvu s advokátom uzatvára klient priamo a Mediconect za odporučenie advokáta neprijíma ani neposkytuje odmenu. V úvode stránky je „overení advokáti“ nahradené znením „advokáti zapísaní v Slovenskej advokátskej komore“.
+
+**Čo treba doplniť ručne**: pred zlúčením mať súhlas advokáta s tým, ako stránka opisuje jeho prácu; mať vzor zmluvy o mlčanlivosti a spracúvaní osobných údajov, lebo prehľad zmlúv zostavuje Mediconect.
+
+**Pozor na**: „imunita“ v práve znamená výnimku z právnej zodpovednosti, preto musí upresnenie pod úvodom (nie beztrestnosť, nie záruka výsledku) zostať. Na stránke nesmú byť ceny, čísla ani sľub výsledku sporu; právne služby poskytuje advokát, Mediconect koordinuje.
+
+## 2026-12-28 – Jednoznačná identifikácia firmy pre Google a AI
+
+**Čo sa zmenilo**:
+- Popis domovskej stránky (meta description aj `description` v Organization schéme) nesie schválený nadpis a podnadpis z 11. 11. 2026 a obchodné meno so sídlom: „Vy liečite. O prax, pacientov a majetok sa postaráme my. MediConect s.r.o. z Liptovského Mikuláša – jeden partner lekára od atestácie po odovzdanie praxe.“
+- `sameAs` v štruktúrovaných dátach (Organization aj LocalBusiness) obsahuje aj výpis z obchodného registra (nové pole `REGISTRY_PROFILES` v `src/lib/seo.ts`, do pätičky nejde).
+- Na stránke O nás pribudla pod textom veta s obchodným menom, adresou a IČO.
+
+**Prečo**: Týždenná kontrola 28. 12. 2026: Prehľad od AI v Googli na dopyt „MediConect“ opisoval inú, podobne znejúcu značku a Mediconect nespomenul. Google navyše pri domovskej stránke ukazoval starý podnadpis („Vy sa venujete medicíne, my všetkému okolo“), lebo meta description ostal z času pred zmenou nadpisu. Viktor schválil úpravu 28. 12. 2026 („2. ano“).
+
+**Dotknuté súbory**: `src/lib/seo.ts`, `src/app/(marketing)/o-nas/Content.tsx`, `CHANGELOG.md`.
+
+**Pozor na**: Meno inej značky sa na web zámerne nepíše (pravidlo webu); odlíšenie robia identifikátory. Google zmenu prevezme až po ďalšom prechode stránok – po nasadení vyžiadať indexovanie domovskej stránky a /o-nas.
 
 ## 2026-12-21 – Počet odberateľov newslettera: viac ako 250
 

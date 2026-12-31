@@ -38,7 +38,17 @@ export const SOCIAL_LINKS: { name: string; label: string; url: string }[] = [
     { name: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/company/145515169/" },
 ];
 
-export const SOCIAL_PROFILES: string[] = SOCIAL_LINKS.map((s) => s.url);
+/**
+ * Úradné záznamy o firme – len pre `sameAs` v štruktúrovaných dátach, nie do
+ * pätičky. Google aj AI vyhľadávače cez ne overia, že web patrí práve
+ * MediConect s.r.o. (IČO 57016615), a nezamieňajú ho s podobne znejúcou značkou
+ * (Google AI prehľad 28. 12. 2026). Adresa výpisu z ORSR je trvalá.
+ */
+export const REGISTRY_PROFILES: string[] = [
+    "https://www.orsr.sk/vypis.asp?ID=725204&SID=5&P=1",
+];
+
+export const SOCIAL_PROFILES: string[] = [...SOCIAL_LINKS.map((s) => s.url), ...REGISTRY_PROFILES];
 
 /**
  * Ordevia Connect – náš produkt pre kliniky a ich pacientov (objednávanie,
@@ -123,7 +133,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Domov",
         title: "Mediconect | Biznis partner pre lekárov",
         description:
-            "Partner lekára v každej fáze kariéry. Vy sa venujete medicíne, my všetkému okolo: štart a financovanie praxe, marketing, efektívna ambulancia aj ochrana majetku.",
+            "Vy liečite. O prax, pacientov a majetok sa postaráme my. MediConect s.r.o. z Liptovského Mikuláša – jeden partner lekára od atestácie po odovzdanie praxe.",
         priority: 1,
         changeFrequency: "monthly",
     },
@@ -142,7 +152,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Affiliate spolupráca",
         title: "Affiliate spolupráca pre lekárov a ambulancie",
         description:
-            "Prepojíme vás s overenými partnermi v oblasti zdravia tak, aby ste z dôvery pacientov mali aj ekonomický prínos. Len so súhlasom pacienta, otvorene a bez prísľubu výnosu.",
+            "Prepojíme vašu ambulanciu s overenými partnermi v oblasti zdravia – transparentne, len so súhlasom pacienta a bez prísľubu výnosu.",
         parent: "/sluzby",
         serviceName: "Affiliate spolupráca pre lekárov a ambulancie",
         priority: 0.7,
@@ -387,7 +397,7 @@ export const ROUTES: Record<string, RouteMeta> = {
         label: "Financovanie liečby",
         title: "Financovanie liečby pre kliniky a pacientov",
         description:
-            "Pomôžeme pacientom dostať financovanie nákladnej liečby a klinikám financovanie prístrojov. Celý proces zabezpečíme, online vybavenie do 24 hodín.",
+            "Pomôžeme pacientom dostať financovanie nákladnej liečby a klinikám financovanie prístrojov. Celý proces zabezpečíme online, bez papierovania pre kliniku.",
         parent: "/business-partner",
         serviceName: "Financovanie liečby a prístrojov pre zdravotnícke zariadenia",
         priority: 0.7,
@@ -475,9 +485,9 @@ export const ROUTES: Record<string, RouteMeta> = {
     },
     "/sprava-a-ochrana-majetku/pravne-sluzby": {
         label: "Právne služby",
-        title: "Právne služby pre lekárov a ambulancie",
+        title: "Právne služby advokátov pre lekárov: kontrola zmlúv ambulancie",
         description:
-            "Holding, zmluvy, prevody praxe a dedičské plánovanie s overenými advokátmi. Mediconect koordinuje, právne služby poskytuje advokát.",
+            "Kontrola zmlúv ambulancie advokátom: nájom, poisťovne, zamestnanci, softvér aj web. Mediconect pripraví prehľad, právne služby poskytuje advokát.",
         parent: "/sprava-a-ochrana-majetku",
         serviceName: "Právne služby pre lekárov (v spolupráci s advokátmi)",
         priority: 0.7,
