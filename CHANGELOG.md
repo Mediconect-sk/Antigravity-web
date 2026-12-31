@@ -1,3 +1,13 @@
+## 2026-12-31 – Článok o DPH: vlastná titulná fotka
+
+**Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` má novú titulnú fotku: fonendoskop na kalkulačke (Unsplash, Marek Studzinski, photo-1708449903767-c4e97772c26e, licencia Unsplash). Súbory `public/images/blog/dph-v-ambulancii/cover.webp` (1600 × 900) a `cover-og.jpg` (1200 × 630 pre zdieľanie). Fotka estetického zákroku zostáva v texte článku pri časti o estetike.
+
+**Prečo**: Viktor 31. 12. 2026 („Fotka“). Titulnou fotkou bola fotka injekcie do pier, ktorá sa pri zdieľaní na LinkedIne a Facebooku ukazovala ako náhľad článku o DPH a k téme sa nehodí.
+
+**Dotknuté súbory**: `content/blog/dph-v-ambulancii.mdx`, `public/images/blog/dph-v-ambulancii/cover.webp`, `public/images/blog/dph-v-ambulancii/cover-og.jpg`, `CHANGELOG.md`.
+
+**Pozor na**: LinkedIn a Facebook si náhľad ukladajú. Príspevky zverejnené pred touto zmenou si ponechajú starý obrázok; nové zdieľania ukážu novú fotku. `estetika-zakrok-og.jpg` sa už nepoužíva, ostáva v repozitári (súbory sa bez súhlasu nemažú).
+
 ## 2026-12-31 – Zverejnený článok o DPH pre lekárov (autor Ing. Jakub Buchel, BILVAO)
 
 **Čo sa zmenilo**: Článok `/blog/dph-v-ambulancii` je zverejnený, dátum 31. 12. 2026. Obsahuje všetky pripomienky autora, odkaz na aplikáciu BILVAO online a kvíz s tlačidlom na konzultáciu.
