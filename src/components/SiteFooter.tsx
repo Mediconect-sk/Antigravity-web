@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Mail, Phone, Smartphone, ExternalLink, Facebook, Instagram, MapPin, Linkedin } from 'lucide-react';
@@ -58,7 +58,12 @@ function LinkColumn({
     );
 }
 
-export default function SiteFooter() {
+const subscribeToYear = () => () => {};
+const currentYear = () => new Date().getFullYear();
+
+export default function SiteFooter({ initialYear }: { initialYear: number }) {
+    // Statické HTML môže prežiť prelom roka. Pri hydratácii použijeme rok z HTML.
+    const year = useSyncExternalStore(subscribeToYear, currentYear, () => initialYear);
     // Pätička je jeden z dvoch tmavých blokov redizajnu – trieda mc-dark vracia tokeny na tmavú paletu
     return (
         <footer className="mc-dark relative z-10 border-t border-white/5">
@@ -154,7 +159,7 @@ export default function SiteFooter() {
 
                 {/* Bottom bar */}
                 <div className="border-t border-white/5 pt-8 flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-white/65 font-stolzl">
-                    <p>© {new Date().getFullYear()} Mediconect. Všetky práva vyhradené.</p>
+                    <p>© {year} Mediconect. Všetky práva vyhradené.</p>
                     <nav aria-label="Doplnkové odkazy">
                         <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
                             {[

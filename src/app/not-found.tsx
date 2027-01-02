@@ -69,7 +69,7 @@ export default function NotFound() {
                     </div>
                 </section>
             </main>
-            <SiteFooter />
+            <SiteFooter initialYear={new Date().getFullYear()} />
         </>
     );
 }
